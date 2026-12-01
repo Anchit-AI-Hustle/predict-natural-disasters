@@ -1,55 +1,55 @@
 {
  "note": "How each published model forecast turned out, from data/model-ledger.json, data/model-runs.json, data/climatology.json and data/model-measured.json by forecast-models.js gradeModelRecord (run by tools/run-models.js daily, reproducible with tools/rebuild-model-grades.js). Correct if its weather line was crossed on at least one day of its window, a false alarm if not, pending until every day of the window has a settled NASA POWER measurement (one at least 14 days old when fetched). Verdicts and misses are both recomputed on every run from settled days only. A miss is a day the line was crossed at a place a published run was watching, with no forecast for it. \"events\" merges forecasts at one place for one hazard whose windows overlap or touch; \"days\" scores every watched place-day, as the backtest does.",
- "generatedAt": "2026-11-30T16:10:08.090Z",
+ "generatedAt": "2026-12-01T23:09:05.381Z",
  "settleDays": 14,
- "measuredThrough": "2026-11-16",
+ "measuredThrough": "2026-11-17",
  "counts": {
-  "issued": 695,
-  "correct": 182,
-  "falseAlarms": 258,
-  "pending": 255,
-  "missedDays": 141,
-  "expectedByChance": 64.5
+  "issued": 708,
+  "correct": 188,
+  "falseAlarms": 268,
+  "pending": 252,
+  "missedDays": 145,
+  "expectedByChance": 65.9
  },
  "events": {
-  "total": 390,
-  "correct": 63,
-  "falseAlarms": 171,
-  "pending": 156
+  "total": 398,
+  "correct": 66,
+  "falseAlarms": 177,
+  "pending": 155
  },
  "days": {
   "heat": {
-   "days": 3151,
-   "hits": 150,
-   "falseAlarms": 190,
-   "misses": 68,
-   "correctNegatives": 2743,
-   "baseRate": 0.0692,
-   "pod": 0.6881,
-   "far": 0.5588,
-   "frequencyBias": 1.5596
+   "days": 3249,
+   "hits": 152,
+   "falseAlarms": 195,
+   "misses": 71,
+   "correctNegatives": 2831,
+   "baseRate": 0.0686,
+   "pod": 0.6816,
+   "far": 0.562,
+   "frequencyBias": 1.5561
   },
   "rain": {
-   "days": 3151,
-   "hits": 62,
-   "falseAlarms": 290,
-   "misses": 61,
-   "correctNegatives": 2738,
-   "baseRate": 0.039,
-   "pod": 0.5041,
-   "far": 0.8239,
-   "frequencyBias": 2.8618
+   "days": 3249,
+   "hits": 64,
+   "falseAlarms": 303,
+   "misses": 62,
+   "correctNegatives": 2820,
+   "baseRate": 0.0388,
+   "pod": 0.5079,
+   "far": 0.8256,
+   "frequencyBias": 2.9127
   },
   "fire": {
-   "days": 3151,
-   "hits": 15,
+   "days": 3249,
+   "hits": 16,
    "falseAlarms": 39,
    "misses": 12,
-   "correctNegatives": 3085,
+   "correctNegatives": 3182,
    "baseRate": 0.0086,
-   "pod": 0.5556,
-   "far": 0.7222,
-   "frequencyBias": 2
+   "pod": 0.5714,
+   "far": 0.7091,
+   "frequencyBias": 1.9643
   }
  },
  "outlooks": [
@@ -70,7 +70,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-15",
@@ -103,7 +103,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-19",
@@ -142,7 +142,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-17",
@@ -181,7 +181,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-10-18",
@@ -267,7 +267,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-15",
@@ -334,7 +334,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-10-17",
@@ -385,7 +385,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-15",
@@ -418,7 +418,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-16",
@@ -451,7 +451,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-10-15",
@@ -574,7 +574,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-20",
@@ -607,7 +607,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-20",
@@ -730,7 +730,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-15",
@@ -793,7 +793,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-18",
@@ -829,7 +829,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-19",
@@ -865,7 +865,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-20",
@@ -902,7 +902,7 @@
     8
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-10-19",
@@ -958,7 +958,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-16",
@@ -1079,7 +1079,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-15",
@@ -1157,7 +1157,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-16",
@@ -1290,7 +1290,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-15",
@@ -1353,7 +1353,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-10-15",
@@ -1432,7 +1432,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-10-18",
@@ -1483,7 +1483,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-18",
@@ -1546,7 +1546,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-18",
@@ -1588,7 +1588,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-19",
@@ -1627,7 +1627,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-23",
@@ -1660,7 +1660,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-22",
@@ -1693,7 +1693,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-10-21",
@@ -1850,7 +1850,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-22",
@@ -1886,7 +1886,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-22",
@@ -1923,7 +1923,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-10-21",
@@ -1970,7 +1970,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-20",
@@ -2003,7 +2003,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-22",
@@ -2050,7 +2050,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-18",
@@ -2266,7 +2266,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-18",
@@ -2367,7 +2367,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-10-19",
@@ -2418,7 +2418,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-19",
@@ -2485,7 +2485,7 @@
     8
    ],
    "alert": "High",
-   "chance": 0.212,
+   "chance": 0.211,
    "measured": [
     {
      "day": "2026-10-21",
@@ -2554,7 +2554,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-20",
@@ -2616,7 +2616,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-21",
@@ -2649,7 +2649,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-23",
@@ -2722,7 +2722,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-10-20",
@@ -2884,7 +2884,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-21",
@@ -2925,7 +2925,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-19",
@@ -3049,7 +3049,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.212,
+   "chance": 0.211,
    "measured": [
     {
      "day": "2026-10-20",
@@ -3158,7 +3158,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-19",
@@ -3264,7 +3264,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-21",
@@ -3300,7 +3300,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-25",
@@ -3340,7 +3340,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-20",
@@ -3403,7 +3403,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-22",
@@ -3438,7 +3438,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-20",
@@ -3474,7 +3474,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-23",
@@ -3515,7 +3515,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-20",
@@ -3607,7 +3607,7 @@
     8
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-10-24",
@@ -3667,7 +3667,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-20",
@@ -3739,7 +3739,7 @@
     8
    ],
    "alert": "High",
-   "chance": 0.273,
+   "chance": 0.271,
    "measured": [
     {
      "day": "2026-10-20",
@@ -3853,7 +3853,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-26",
@@ -3922,7 +3922,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-26",
@@ -3955,7 +3955,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-26",
@@ -3991,7 +3991,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-26",
@@ -4032,7 +4032,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-21",
@@ -4098,7 +4098,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-21",
@@ -4190,7 +4190,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-10-21",
@@ -4288,7 +4288,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-21",
@@ -4355,7 +4355,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-23",
@@ -4394,7 +4394,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-10-23",
@@ -4479,7 +4479,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-10-21",
@@ -4531,7 +4531,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-21",
@@ -4639,7 +4639,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-22",
@@ -4705,7 +4705,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-22",
@@ -4738,7 +4738,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-27",
@@ -4771,7 +4771,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-10-24",
@@ -4822,7 +4822,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-22",
@@ -5017,7 +5017,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-22",
@@ -5129,7 +5129,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-22",
@@ -5168,7 +5168,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-27",
@@ -5419,7 +5419,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-22",
@@ -5568,7 +5568,7 @@
     8
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-10-27",
@@ -5668,7 +5668,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-23",
@@ -5913,7 +5913,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-25",
@@ -5975,7 +5975,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-10-25",
@@ -6077,7 +6077,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-23",
@@ -6214,7 +6214,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-24",
@@ -6247,7 +6247,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-27",
@@ -6294,7 +6294,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-23",
@@ -6389,7 +6389,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-23",
@@ -6424,7 +6424,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-10-23",
@@ -6477,7 +6477,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-10-25",
@@ -6736,7 +6736,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-23",
@@ -6868,7 +6868,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-29",
@@ -6932,7 +6932,7 @@
     8
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-10-28",
@@ -6989,7 +6989,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-26",
@@ -7028,7 +7028,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-26",
@@ -7090,7 +7090,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-26",
@@ -7152,7 +7152,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-24",
@@ -7188,7 +7188,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-24",
@@ -7227,7 +7227,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-27",
@@ -7268,7 +7268,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-24",
@@ -7334,7 +7334,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-24",
@@ -7482,7 +7482,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-29",
@@ -7774,7 +7774,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-24",
@@ -7870,7 +7870,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-10-28",
@@ -7915,7 +7915,7 @@
     8
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-10-29",
@@ -8072,7 +8072,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.35,
+   "chance": 0.347,
    "measured": [
     {
      "day": "2026-10-25",
@@ -8309,7 +8309,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-29",
@@ -8350,7 +8350,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-25",
@@ -8516,7 +8516,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-10-25",
@@ -8577,7 +8577,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-25",
@@ -8727,7 +8727,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-27",
@@ -8766,7 +8766,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-27",
@@ -8803,7 +8803,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-28",
@@ -8919,7 +8919,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-26",
@@ -8989,7 +8989,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-26",
@@ -9160,7 +9160,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-31",
@@ -9193,7 +9193,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-31",
@@ -9234,7 +9234,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-26",
@@ -9334,7 +9334,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-27",
@@ -9619,7 +9619,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-01",
@@ -9660,7 +9660,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-27",
@@ -10132,7 +10132,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-27",
@@ -10308,7 +10308,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-28",
@@ -10458,7 +10458,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-10-28",
@@ -10511,7 +10511,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-28",
@@ -10610,7 +10610,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-28",
@@ -10652,7 +10652,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-02",
@@ -10823,7 +10823,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-10-30",
@@ -10909,7 +10909,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-28",
@@ -11009,7 +11009,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-29",
@@ -11149,7 +11149,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.35,
+   "chance": 0.347,
    "measured": [
     {
      "day": "2026-10-29",
@@ -11235,7 +11235,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-30",
@@ -11268,7 +11268,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-10-29",
@@ -11309,7 +11309,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-29",
@@ -11410,7 +11410,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-03",
@@ -11479,7 +11479,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-01",
@@ -11623,7 +11623,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-03",
@@ -11690,7 +11690,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-29",
@@ -11760,7 +11760,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-30",
@@ -11862,7 +11862,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-10-30",
@@ -11916,7 +11916,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-01",
@@ -12027,7 +12027,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-01",
@@ -12063,7 +12063,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-02",
@@ -12105,7 +12105,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-03",
@@ -12152,7 +12152,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-30",
@@ -12301,7 +12301,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-30",
@@ -12371,7 +12371,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-31",
@@ -12438,7 +12438,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-10-31",
@@ -12479,7 +12479,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-03",
@@ -12520,7 +12520,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-31",
@@ -12583,7 +12583,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-03",
@@ -12718,7 +12718,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-10-31",
@@ -12817,7 +12817,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-01",
@@ -12883,7 +12883,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-01",
@@ -12916,7 +12916,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-01",
@@ -13036,7 +13036,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-05",
@@ -13077,7 +13077,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-01",
@@ -13176,7 +13176,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-02",
@@ -13305,7 +13305,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-02",
@@ -13347,7 +13347,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-01",
@@ -13460,7 +13460,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-07",
@@ -13496,7 +13496,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-02",
@@ -13536,7 +13536,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-02",
@@ -13602,7 +13602,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-02",
@@ -13895,7 +13895,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-02",
@@ -13960,7 +13960,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-07",
@@ -14032,7 +14032,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-04",
@@ -14065,7 +14065,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-05",
@@ -14107,7 +14107,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-02",
@@ -14170,7 +14170,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-08",
@@ -14210,7 +14210,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-03",
@@ -14276,7 +14276,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-08",
@@ -14309,7 +14309,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-06",
@@ -14348,7 +14348,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-08",
@@ -14381,7 +14381,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-04",
@@ -14450,7 +14450,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-08",
@@ -14491,7 +14491,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-03",
@@ -14662,7 +14662,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-03",
@@ -14695,7 +14695,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-03",
@@ -14767,7 +14767,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-03",
@@ -14832,7 +14832,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-04",
@@ -14868,7 +14868,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-07",
@@ -15154,7 +15154,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-07",
@@ -15187,7 +15187,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-09",
@@ -15228,7 +15228,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-04",
@@ -15373,7 +15373,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-04",
@@ -15417,7 +15417,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-04",
@@ -15483,7 +15483,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-08",
@@ -15577,7 +15577,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-05",
@@ -15686,7 +15686,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-05",
@@ -15891,7 +15891,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-05",
@@ -15957,7 +15957,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-08",
@@ -16019,7 +16019,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-06",
@@ -16052,7 +16052,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-11",
@@ -16146,7 +16146,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-06",
@@ -16187,7 +16187,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-06",
@@ -16379,7 +16379,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-06",
@@ -16598,7 +16598,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-08",
@@ -16639,7 +16639,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-07",
@@ -16739,7 +16739,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-07",
@@ -16802,7 +16802,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-13",
@@ -16835,7 +16835,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-08",
@@ -16947,7 +16947,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.35,
+   "chance": 0.347,
    "measured": [
     {
      "day": "2026-11-08",
@@ -17007,7 +17007,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-08",
@@ -17075,7 +17075,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-13",
@@ -17194,7 +17194,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-08",
@@ -17305,7 +17305,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-09",
@@ -17344,7 +17344,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-11-09",
@@ -17542,7 +17542,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-09",
@@ -17701,7 +17701,7 @@
    "id": "model-rain-sydney-au-2026-11-15",
    "hazard": "rain",
    "placeId": "sydney-au",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Sydney, New South Wales, Australia",
    "recordedAt": "2026-11-09T13:20:58.954Z",
@@ -17734,10 +17734,10 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 0.3,
      "line": 27.7,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 15,
      "threeDayLine": 58.23
     }
    ]
@@ -17759,7 +17759,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-10",
@@ -17826,7 +17826,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-10",
@@ -17903,8 +17903,10 @@
    "id": "model-rain-paris-fr-2026-11-16",
    "hazard": "rain",
    "placeId": "paris-fr",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-17"
+   ],
    "place": "Paris, Île-de-France Region, France",
    "recordedAt": "2026-11-09T13:20:58.954Z",
    "issuedAt": "2026-11-09T13:20:58.954Z",
@@ -17928,10 +17930,10 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 24.62,
      "line": 15.2,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": true,
+     "threeDay": 39.8,
      "threeDayLine": 26.34
     }
    ]
@@ -17953,7 +17955,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-13",
@@ -18015,7 +18017,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-11",
@@ -18051,7 +18053,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-10",
@@ -18073,7 +18075,8 @@
    "placeId": "lima-pe",
    "verdict": "correct",
    "crossed": [
-    "2026-11-14"
+    "2026-11-14",
+    "2026-11-16"
    ],
    "place": "Lima, Lima Province, Peru",
    "recordedAt": "2026-11-09T13:20:58.954Z",
@@ -18086,7 +18089,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-14",
@@ -18104,7 +18107,7 @@
      "day": "2026-11-16",
      "value": 26.13,
      "line": 24.1,
-     "crossed": false
+     "crossed": true
     }
    ]
   },
@@ -18112,8 +18115,11 @@
    "id": "model-rain-quito-ec-2026-11-16",
    "hazard": "rain",
    "placeId": "quito-ec",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-16",
+    "2026-11-17"
+   ],
    "place": "Quito, Pichincha, Ecuador",
    "recordedAt": "2026-11-09T13:20:58.954Z",
    "issuedAt": "2026-11-09T13:20:58.954Z",
@@ -18137,10 +18143,10 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 29.7,
      "line": 18.33,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": true,
+     "threeDay": 93.9,
      "threeDayLine": 40.94
     }
    ]
@@ -18149,7 +18155,7 @@
    "id": "model-heat-kolkata-in-2026-11-16",
    "hazard": "heat",
    "placeId": "kolkata-in",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Kolkata, West Bengal, India",
    "recordedAt": "2026-11-10T12:58:08.285Z",
@@ -18162,7 +18168,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-16",
@@ -18172,9 +18178,9 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 29.2,
      "line": 29.2,
-     "crossed": null
+     "crossed": false
     }
    ]
   },
@@ -18182,7 +18188,7 @@
    "id": "model-heat-dhaka-bd-2026-11-16",
    "hazard": "heat",
    "placeId": "dhaka-bd",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Dhaka, Dhaka Division, Bangladesh",
    "recordedAt": "2026-11-10T12:58:08.285Z",
@@ -18195,7 +18201,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-16",
@@ -18205,9 +18211,9 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 30.1,
      "line": 29.4,
-     "crossed": null
+     "crossed": false
     }
    ]
   },
@@ -18215,7 +18221,7 @@
    "id": "model-heat-da-nang-vn-2026-11-15",
    "hazard": "heat",
    "placeId": "da-nang-vn",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Da Nang, Da Nang City, Vietnam",
    "recordedAt": "2026-11-10T12:58:08.285Z",
@@ -18228,7 +18234,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-15",
@@ -18244,9 +18250,9 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 29.36,
      "line": 29.1,
-     "crossed": null
+     "crossed": false
     }
    ]
   },
@@ -18254,7 +18260,7 @@
    "id": "model-rain-guangzhou-cn-2026-11-17",
    "hazard": "rain",
    "placeId": "guangzhou-cn",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Guangzhou, Guangdong, China",
    "recordedAt": "2026-11-10T12:58:08.285Z",
@@ -18271,10 +18277,10 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 1.13,
      "line": 19.19,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 2.5,
      "threeDayLine": 44.36
     }
    ]
@@ -18395,10 +18401,10 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 0.3,
      "line": 27.7,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 15,
      "threeDayLine": 58.23
     },
     {
@@ -18428,7 +18434,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-12",
@@ -18448,7 +18454,7 @@
    "id": "model-heat-dakar-sn-2026-11-16",
    "hazard": "heat",
    "placeId": "dakar-sn",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Dakar, Senegal",
    "recordedAt": "2026-11-10T12:58:08.285Z",
@@ -18461,7 +18467,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-16",
@@ -18471,9 +18477,9 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 29.26,
      "line": 30.1,
-     "crossed": null
+     "crossed": false
     }
    ]
   },
@@ -18585,10 +18591,10 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 0.65,
      "line": 15,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 4.6,
      "threeDayLine": 24.97
     },
     {
@@ -18605,8 +18611,13 @@
    "id": "model-heat-lima-pe-2026-11-13",
    "hazard": "heat",
    "placeId": "lima-pe",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-16",
+    "2026-11-17"
+   ],
    "place": "Lima, Lima Province, Peru",
    "recordedAt": "2026-11-10T12:58:08.285Z",
    "issuedAt": "2026-11-10T12:58:08.285Z",
@@ -18618,7 +18629,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-11-13",
@@ -18642,13 +18653,13 @@
      "day": "2026-11-16",
      "value": 26.13,
      "line": 24.1,
-     "crossed": false
+     "crossed": true
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 24.98,
      "line": 24.1,
-     "crossed": null
+     "crossed": true
     }
    ]
   },
@@ -18656,7 +18667,7 @@
    "id": "model-heat-kolkata-in-2026-11-15",
    "hazard": "heat",
    "placeId": "kolkata-in",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Kolkata, West Bengal, India",
    "recordedAt": "2026-11-11T12:08:59.178Z",
@@ -18669,7 +18680,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-15",
@@ -18685,9 +18696,9 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 29.2,
      "line": 29.2,
-     "crossed": null
+     "crossed": false
     }
    ]
   },
@@ -18724,8 +18735,10 @@
    "id": "model-rain-hong-kong-hk-2026-11-13",
    "hazard": "rain",
    "placeId": "hong-kong-hk",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-14"
+   ],
    "place": "Hong Kong, undefined",
    "recordedAt": "2026-11-11T12:08:59.178Z",
    "issuedAt": "2026-11-11T12:08:59.178Z",
@@ -18773,10 +18786,10 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 0.05,
      "line": 22.94,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 1.5,
      "threeDayLine": 53.45
     }
    ]
@@ -18830,7 +18843,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-12",
@@ -18875,10 +18888,10 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 3.2,
      "line": 30.64,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 37.8,
      "threeDayLine": 55.78
     },
     {
@@ -18895,8 +18908,10 @@
    "id": "model-rain-paris-fr-2026-11-17",
    "hazard": "rain",
    "placeId": "paris-fr",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-17"
+   ],
    "place": "Paris, Île-de-France Region, France",
    "recordedAt": "2026-11-11T12:08:59.178Z",
    "issuedAt": "2026-11-11T12:08:59.178Z",
@@ -18912,10 +18927,10 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 24.62,
      "line": 15.2,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": true,
+     "threeDay": 39.8,
      "threeDayLine": 26.34
     }
    ]
@@ -18999,10 +19014,10 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 2.94,
      "line": 27.63,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 5.4,
      "threeDayLine": 52.17
     },
     {
@@ -19027,7 +19042,7 @@
    "id": "model-rain-los-angeles-us-2026-11-17",
    "hazard": "rain",
    "placeId": "los-angeles-us",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Los Angeles, California, United States",
    "recordedAt": "2026-11-11T12:08:59.178Z",
@@ -19044,10 +19059,10 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 0.16,
      "line": 24.08,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 4.9,
      "threeDayLine": 47.17
     }
    ]
@@ -19073,10 +19088,10 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 2.17,
      "line": 14.22,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 3.7,
      "threeDayLine": 20
     },
     {
@@ -19101,7 +19116,7 @@
    "id": "model-rain-phoenix-us-2026-11-17",
    "hazard": "rain",
    "placeId": "phoenix-us",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Phoenix, Arizona, United States",
    "recordedAt": "2026-11-11T12:08:59.178Z",
@@ -19118,10 +19133,10 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 4.4,
      "line": 12.16,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 4.4,
      "threeDayLine": 26.99
     }
    ]
@@ -19147,10 +19162,10 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 19.21,
      "line": 25.67,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 20.6,
      "threeDayLine": 71.5
     },
     {
@@ -19188,7 +19203,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-12",
@@ -19227,7 +19242,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-12",
@@ -19257,13 +19272,13 @@
      "day": "2026-11-16",
      "value": 26.13,
      "line": 24.1,
-     "crossed": false
+     "crossed": true
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 24.98,
      "line": 24.1,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-18",
@@ -19290,7 +19305,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-13",
@@ -19323,13 +19338,13 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 29.8,
      "line": 30.3,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-18",
@@ -19444,7 +19459,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-11-15",
@@ -19460,9 +19475,9 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 30.1,
      "line": 29.4,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-18",
@@ -19519,7 +19534,7 @@
    "id": "model-rain-yangon-mm-2026-11-17",
    "hazard": "rain",
    "placeId": "yangon-mm",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Yangon, Myanmar",
    "recordedAt": "2026-11-12T13:14:11.792Z",
@@ -19536,10 +19551,10 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 2.7,
      "line": 16.3,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 6.8,
      "threeDayLine": 37.31
     }
    ]
@@ -19561,7 +19576,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-18",
@@ -19598,9 +19613,9 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 81.9,
      "line": 78.47,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-18",
@@ -19767,7 +19782,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-13",
@@ -19800,7 +19815,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.35,
+   "chance": 0.347,
    "measured": [
     {
      "day": "2026-11-16",
@@ -19810,9 +19825,9 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 29.8,
      "line": 30.3,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-18",
@@ -20067,10 +20082,10 @@
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 7.17,
      "line": 14.03,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 9.9,
      "threeDayLine": 28.58
     },
     {
@@ -20095,8 +20110,10 @@
    "id": "model-rain-dallas-us-2026-11-15",
    "hazard": "rain",
    "placeId": "dallas-us",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-15"
+   ],
    "place": "Dallas, Texas, United States",
    "recordedAt": "2026-11-14T11:44:29.829Z",
    "issuedAt": "2026-11-14T11:44:29.829Z",
@@ -20128,10 +20145,10 @@
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 0,
      "line": 30.23,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 31.8,
      "threeDayLine": 54.64
     }
    ]
@@ -20227,7 +20244,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-15",
@@ -20239,13 +20256,13 @@
      "day": "2026-11-16",
      "value": 26.13,
      "line": 24.1,
-     "crossed": false
+     "crossed": true
     },
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 24.98,
      "line": 24.1,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-18",
@@ -20290,7 +20307,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-22",
@@ -20360,7 +20377,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-21",
@@ -20432,7 +20449,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-20",
@@ -20508,13 +20525,13 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 24.48,
      "line": 25.4,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-18",
@@ -20553,7 +20570,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-22",
@@ -20726,7 +20743,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-19",
@@ -20759,7 +20776,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-20",
@@ -20798,13 +20815,13 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-17",
-     "value": null,
+     "value": 24.98,
      "line": 24.1,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-18",
@@ -20861,7 +20878,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-11-18",
@@ -21031,7 +21048,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-23",
@@ -21064,7 +21081,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-19",
@@ -21097,7 +21114,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-23",
@@ -21159,7 +21176,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-19",
@@ -21192,7 +21209,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-18",
@@ -21225,7 +21242,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-21",
@@ -21258,7 +21275,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-18",
@@ -21321,7 +21338,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-19",
@@ -21366,7 +21383,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-24",
@@ -21399,7 +21416,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-23",
@@ -21552,7 +21569,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-19",
@@ -21663,7 +21680,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-19",
@@ -21755,7 +21772,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-20",
@@ -21856,7 +21873,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-25",
@@ -21889,7 +21906,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-23",
@@ -21922,7 +21939,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-21",
@@ -22027,7 +22044,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-20",
@@ -22241,7 +22258,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-20",
@@ -22304,7 +22321,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-21",
@@ -22337,7 +22354,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-24",
@@ -22452,7 +22469,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-21",
@@ -22485,7 +22502,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-11-21",
@@ -22538,7 +22555,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-24",
@@ -22672,7 +22689,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-21",
@@ -22711,7 +22728,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-22",
@@ -22744,7 +22761,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-25",
@@ -22841,7 +22858,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-21",
@@ -22949,7 +22966,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-22",
@@ -22994,7 +23011,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-22",
@@ -23056,7 +23073,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-22",
@@ -23101,7 +23118,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-26",
@@ -23251,7 +23268,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-22",
@@ -23314,7 +23331,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-24",
@@ -23384,7 +23401,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-26",
@@ -23417,7 +23434,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-23",
@@ -23487,7 +23504,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-23",
@@ -23549,7 +23566,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-25",
@@ -23611,7 +23628,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-23",
@@ -23644,7 +23661,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-27",
@@ -23716,7 +23733,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-23",
@@ -23939,7 +23956,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-28",
@@ -24005,7 +24022,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-23",
@@ -24068,7 +24085,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-23",
@@ -24150,7 +24167,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-29",
@@ -24183,7 +24200,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-24",
@@ -24216,7 +24233,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-29",
@@ -24278,7 +24295,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-29",
@@ -24344,7 +24361,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-28",
@@ -24377,7 +24394,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-28",
@@ -24416,7 +24433,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-24",
@@ -24455,7 +24472,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-27",
@@ -24494,7 +24511,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-28",
@@ -24646,7 +24663,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-24",
@@ -24742,7 +24759,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-30",
@@ -24775,7 +24792,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-30",
@@ -24845,7 +24862,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-30",
@@ -24878,7 +24895,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-29",
@@ -24917,7 +24934,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-11-27",
@@ -24968,7 +24985,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-11-26",
@@ -25019,7 +25036,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-25",
@@ -25052,7 +25069,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-29",
@@ -25085,7 +25102,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-29",
@@ -25124,7 +25141,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-30",
@@ -25268,7 +25285,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-25",
@@ -25331,7 +25348,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-25",
@@ -25364,7 +25381,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-30",
@@ -25403,7 +25420,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-11-28",
@@ -25454,7 +25471,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-01",
@@ -25487,7 +25504,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-26",
@@ -25549,7 +25566,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-01",
@@ -25611,7 +25628,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-28",
@@ -25644,7 +25661,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-01",
@@ -25677,7 +25694,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-28",
@@ -25739,7 +25756,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-26",
@@ -25802,7 +25819,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-29",
@@ -26039,7 +26056,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-02",
@@ -26072,7 +26089,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-30",
@@ -26117,7 +26134,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-02",
@@ -26150,7 +26167,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-29",
@@ -26195,7 +26212,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-11-27",
@@ -26279,7 +26296,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-27",
@@ -26345,7 +26362,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-29",
@@ -26485,7 +26502,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-27",
@@ -26548,7 +26565,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-02",
@@ -26581,7 +26598,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-03",
@@ -26614,7 +26631,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-03",
@@ -26647,7 +26664,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-30",
@@ -26754,7 +26771,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-12-01",
@@ -26865,7 +26882,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-12-02",
@@ -26933,7 +26950,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-28",
@@ -26996,7 +27013,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-11-30",
@@ -27103,7 +27120,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-05",
@@ -27136,7 +27153,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.301,
+   "chance": 0.299,
    "measured": [
     {
      "day": "2026-12-02",
@@ -27253,7 +27270,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-05",
@@ -27331,7 +27348,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-12-02",
@@ -27370,7 +27387,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-11-30",
@@ -27493,7 +27510,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-03",
@@ -27629,7 +27646,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-12-03",
@@ -27703,7 +27720,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-11-30",
@@ -27766,7 +27783,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-06",
@@ -27799,7 +27816,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-06",
@@ -27832,7 +27849,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-12-05",
@@ -27871,7 +27888,7 @@
     8
    ],
    "alert": "Moderate",
-   "chance": 0.147,
+   "chance": 0.146,
    "measured": [
     {
      "day": "2026-12-05",
@@ -27924,7 +27941,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-06",
@@ -27957,7 +27974,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-06",
@@ -28019,7 +28036,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.194,
+   "chance": 0.192,
    "measured": [
     {
      "day": "2026-12-04",
@@ -28095,7 +28112,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.134,
+   "chance": 0.132,
    "measured": [
     {
      "day": "2026-12-04",
@@ -28128,7 +28145,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.249,
+   "chance": 0.247,
    "measured": [
     {
      "day": "2026-12-04",
@@ -28202,7 +28219,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.395,
+   "chance": 0.392,
    "measured": [
     {
      "day": "2026-12-01",
@@ -28242,6 +28259,545 @@
     },
     {
      "day": "2026-12-07",
+     "value": null,
+     "line": 24.6,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-kolkata-in-2026-12-07",
+   "hazard": "heat",
+   "placeId": "kolkata-in",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Kolkata, West Bengal, India",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-07T00:00:00Z",
+   "targetEnd": "2026-12-08T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    6,
+    7
+   ],
+   "alert": "High",
+   "chance": 0.132,
+   "measured": [
+    {
+     "day": "2026-12-07",
+     "value": null,
+     "line": 27.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-08",
+     "value": null,
+     "line": 27.4,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-da-nang-vn-2026-12-06",
+   "hazard": "heat",
+   "placeId": "da-nang-vn",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Da Nang, Da Nang City, Vietnam",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-06T00:00:00Z",
+   "targetEnd": "2026-12-08T23:59:59Z",
+   "windowDays": 3,
+   "leadDays": [
+    5,
+    7
+   ],
+   "alert": "High",
+   "chance": 0.192,
+   "measured": [
+    {
+     "day": "2026-12-06",
+     "value": null,
+     "line": 28.2,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-07",
+     "value": null,
+     "line": 28.1,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-08",
+     "value": null,
+     "line": 28.1,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-surabaya-id-2026-12-02",
+   "hazard": "heat",
+   "placeId": "surabaya-id",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Surabaya, East Java, Indonesia",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-02T00:00:00Z",
+   "targetEnd": "2026-12-03T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    1,
+    2
+   ],
+   "alert": "Moderate",
+   "chance": 0.132,
+   "measured": [
+    {
+     "day": "2026-12-02",
+     "value": null,
+     "line": 33.7,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-03",
+     "value": null,
+     "line": 33.6,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-shanghai-cn-2026-12-02",
+   "hazard": "heat",
+   "placeId": "shanghai-cn",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Shanghai, Shanghai Municipality, China",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-02T00:00:00Z",
+   "targetEnd": "2026-12-07T23:59:59Z",
+   "windowDays": 6,
+   "leadDays": [
+    1,
+    6
+   ],
+   "alert": "High",
+   "chance": 0.347,
+   "measured": [
+    {
+     "day": "2026-12-02",
+     "value": null,
+     "line": 20.2,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-03",
+     "value": null,
+     "line": 20,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-04",
+     "value": null,
+     "line": 19.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-05",
+     "value": null,
+     "line": 19.6,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-06",
+     "value": null,
+     "line": 19.4,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-07",
+     "value": null,
+     "line": 19.3,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-taipei-tw-2026-12-05",
+   "hazard": "heat",
+   "placeId": "taipei-tw",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Taipei, Taiwan, Taiwan",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-05T00:00:00Z",
+   "targetEnd": "2026-12-08T23:59:59Z",
+   "windowDays": 4,
+   "leadDays": [
+    4,
+    7
+   ],
+   "alert": "High",
+   "chance": 0.247,
+   "measured": [
+    {
+     "day": "2026-12-05",
+     "value": null,
+     "line": 25.7,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-06",
+     "value": null,
+     "line": 25.6,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-07",
+     "value": null,
+     "line": 25.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-08",
+     "value": null,
+     "line": 25.5,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-hong-kong-hk-2026-12-06",
+   "hazard": "heat",
+   "placeId": "hong-kong-hk",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Hong Kong, undefined",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-06T00:00:00Z",
+   "targetEnd": "2026-12-07T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    5,
+    6
+   ],
+   "alert": "Moderate",
+   "chance": 0.132,
+   "measured": [
+    {
+     "day": "2026-12-06",
+     "value": null,
+     "line": 26.6,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-07",
+     "value": null,
+     "line": 26.5,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-chongqing-cn-2026-12-03",
+   "hazard": "heat",
+   "placeId": "chongqing-cn",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Chongqing, Chongqing Municipality, China",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-03T00:00:00Z",
+   "targetEnd": "2026-12-06T23:59:59Z",
+   "windowDays": 4,
+   "leadDays": [
+    2,
+    5
+   ],
+   "alert": "Moderate",
+   "chance": 0.247,
+   "measured": [
+    {
+     "day": "2026-12-03",
+     "value": null,
+     "line": 18.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-04",
+     "value": null,
+     "line": 18.6,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-05",
+     "value": null,
+     "line": 18.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-06",
+     "value": null,
+     "line": 18.3,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-addis-ababa-et-2026-12-07",
+   "hazard": "heat",
+   "placeId": "addis-ababa-et",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Addis Ababa, Ethiopia",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-07T00:00:00Z",
+   "targetEnd": "2026-12-08T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    6,
+    7
+   ],
+   "alert": "Moderate",
+   "chance": 0.132,
+   "measured": [
+    {
+     "day": "2026-12-07",
+     "value": null,
+     "line": 25.2,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-08",
+     "value": null,
+     "line": 25.2,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-antananarivo-mg-2026-12-04",
+   "hazard": "heat",
+   "placeId": "antananarivo-mg",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Antananarivo, Analamanga Region, Madagascar",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-04T00:00:00Z",
+   "targetEnd": "2026-12-06T23:59:59Z",
+   "windowDays": 3,
+   "leadDays": [
+    3,
+    5
+   ],
+   "alert": "High",
+   "chance": 0.192,
+   "measured": [
+    {
+     "day": "2026-12-04",
+     "value": null,
+     "line": 27.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-05",
+     "value": null,
+     "line": 27.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-06",
+     "value": null,
+     "line": 27.5,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-rain-dallas-us-2026-12-06",
+   "hazard": "rain",
+   "placeId": "dallas-us",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Dallas, Texas, United States",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-06T00:00:00Z",
+   "targetEnd": "2026-12-06T23:59:59Z",
+   "windowDays": 1,
+   "leadDays": [
+    5,
+    5
+   ],
+   "alert": "Moderate",
+   "chance": 0.039,
+   "measured": [
+    {
+     "day": "2026-12-06",
+     "value": null,
+     "line": 35.89,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 63.05
+    }
+   ]
+  },
+  {
+   "id": "model-rain-toronto-ca-2026-12-07",
+   "hazard": "rain",
+   "placeId": "toronto-ca",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Toronto, Ontario, Canada",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-07T00:00:00Z",
+   "targetEnd": "2026-12-09T23:59:59Z",
+   "windowDays": 3,
+   "leadDays": [
+    6,
+    8
+   ],
+   "alert": "Moderate",
+   "chance": 0.112,
+   "measured": [
+    {
+     "day": "2026-12-07",
+     "value": null,
+     "line": 13.09,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 26.04
+    },
+    {
+     "day": "2026-12-08",
+     "value": null,
+     "line": 13.09,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 26.04
+    },
+    {
+     "day": "2026-12-09",
+     "value": null,
+     "line": 13.09,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 26.04
+    }
+   ]
+  },
+  {
+   "id": "model-heat-miami-us-2026-12-03",
+   "hazard": "heat",
+   "placeId": "miami-us",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Miami, Florida, United States",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-03T00:00:00Z",
+   "targetEnd": "2026-12-06T23:59:59Z",
+   "windowDays": 4,
+   "leadDays": [
+    2,
+    5
+   ],
+   "alert": "Moderate",
+   "chance": 0.247,
+   "measured": [
+    {
+     "day": "2026-12-03",
+     "value": null,
+     "line": 27.6,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-04",
+     "value": null,
+     "line": 27.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-05",
+     "value": null,
+     "line": 27.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-06",
+     "value": null,
+     "line": 27.5,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-lima-pe-2026-12-02",
+   "hazard": "heat",
+   "placeId": "lima-pe",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Lima, Lima Province, Peru",
+   "recordedAt": "2026-12-01T23:09:05.381Z",
+   "issuedAt": "2026-12-01T23:09:05.381Z",
+   "targetStart": "2026-12-02T00:00:00Z",
+   "targetEnd": "2026-12-08T23:59:59Z",
+   "windowDays": 7,
+   "leadDays": [
+    1,
+    7
+   ],
+   "alert": "High",
+   "chance": 0.392,
+   "measured": [
+    {
+     "day": "2026-12-02",
+     "value": null,
+     "line": 24.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-03",
+     "value": null,
+     "line": 24.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-04",
+     "value": null,
+     "line": 24.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-05",
+     "value": null,
+     "line": 24.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-06",
+     "value": null,
+     "line": 24.6,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-07",
+     "value": null,
+     "line": 24.6,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-08",
      "value": null,
      "line": 24.6,
      "crossed": null
@@ -28954,6 +29510,26 @@
    "placeId": "singapore-sg",
    "hazard": "rain",
    "day": "2026-11-16"
+  },
+  {
+   "placeId": "accra-gh",
+   "hazard": "heat",
+   "day": "2026-11-17"
+  },
+  {
+   "placeId": "lagos-ng",
+   "hazard": "heat",
+   "day": "2026-11-17"
+  },
+  {
+   "placeId": "recife-br",
+   "hazard": "heat",
+   "day": "2026-11-17"
+  },
+  {
+   "placeId": "singapore-sg",
+   "hazard": "rain",
+   "day": "2026-11-17"
   }
  ],
  "eventList": [
@@ -29006,6 +29582,16 @@
    ],
    "from": "2026-11-15",
    "to": "2026-11-17",
+   "verdict": "false alarm"
+  },
+  {
+   "placeId": "kolkata-in",
+   "hazard": "heat",
+   "ids": [
+    "model-heat-kolkata-in-2026-12-07"
+   ],
+   "from": "2026-12-07",
+   "to": "2026-12-08",
    "verdict": "pending"
   },
   {
@@ -29422,6 +30008,16 @@
    "verdict": "pending"
   },
   {
+   "placeId": "addis-ababa-et",
+   "hazard": "heat",
+   "ids": [
+    "model-heat-addis-ababa-et-2026-12-07"
+   ],
+   "from": "2026-12-07",
+   "to": "2026-12-08",
+   "verdict": "pending"
+  },
+  {
    "placeId": "mogadishu-so",
    "hazard": "heat",
    "ids": [
@@ -29615,7 +30211,7 @@
    ],
    "from": "2026-11-16",
    "to": "2026-11-17",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "dakar-sn",
@@ -29752,6 +30348,16 @@
    "verdict": "pending"
   },
   {
+   "placeId": "antananarivo-mg",
+   "hazard": "heat",
+   "ids": [
+    "model-heat-antananarivo-mg-2026-12-04"
+   ],
+   "from": "2026-12-04",
+   "to": "2026-12-06",
+   "verdict": "pending"
+  },
+  {
    "placeId": "marseille-fr",
    "hazard": "rain",
    "ids": [
@@ -29874,6 +30480,16 @@
    ],
    "from": "2026-11-26",
    "to": "2026-11-30",
+   "verdict": "pending"
+  },
+  {
+   "placeId": "toronto-ca",
+   "hazard": "rain",
+   "ids": [
+    "model-rain-toronto-ca-2026-12-07"
+   ],
+   "from": "2026-12-07",
+   "to": "2026-12-09",
    "verdict": "pending"
   },
   {
@@ -30002,10 +30618,11 @@
    "placeId": "miami-us",
    "hazard": "heat",
    "ids": [
+    "model-heat-miami-us-2026-12-03",
     "model-heat-miami-us-2026-12-04"
    ],
-   "from": "2026-12-04",
-   "to": "2026-12-05",
+   "from": "2026-12-03",
+   "to": "2026-12-06",
    "verdict": "pending"
   },
   {
@@ -30148,10 +30765,11 @@
     "model-heat-lima-pe-2026-11-27",
     "model-heat-lima-pe-2026-11-28",
     "model-heat-lima-pe-2026-11-30",
-    "model-heat-lima-pe-2026-12-01"
+    "model-heat-lima-pe-2026-12-01",
+    "model-heat-lima-pe-2026-12-02"
    ],
    "from": "2026-10-15",
-   "to": "2026-12-07",
+   "to": "2026-12-08",
    "verdict": "correct"
   },
   {
@@ -30307,7 +30925,8 @@
    "placeId": "hong-kong-hk",
    "hazard": "heat",
    "ids": [
-    "model-heat-hong-kong-hk-2026-12-05"
+    "model-heat-hong-kong-hk-2026-12-05",
+    "model-heat-hong-kong-hk-2026-12-06"
    ],
    "from": "2026-12-05",
    "to": "2026-12-07",
@@ -30606,7 +31225,7 @@
    ],
    "from": "2026-11-17",
    "to": "2026-11-17",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "los-angeles-us",
@@ -31074,7 +31693,7 @@
    ],
    "from": "2026-11-16",
    "to": "2026-11-19",
-   "verdict": "pending"
+   "verdict": "correct"
   },
   {
    "placeId": "paris-fr",
@@ -31872,7 +32491,7 @@
    ],
    "from": "2026-11-17",
    "to": "2026-11-17",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "kinshasa-cd",
@@ -31948,7 +32567,7 @@
    ],
    "from": "2026-11-14",
    "to": "2026-11-17",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "phoenix-us",
@@ -32606,6 +33225,16 @@
    ],
    "from": "2026-11-15",
    "to": "2026-11-17",
+   "verdict": "false alarm"
+  },
+  {
+   "placeId": "da-nang-vn",
+   "hazard": "heat",
+   "ids": [
+    "model-heat-da-nang-vn-2026-12-06"
+   ],
+   "from": "2026-12-06",
+   "to": "2026-12-08",
    "verdict": "pending"
   },
   {
@@ -32617,7 +33246,7 @@
    ],
    "from": "2026-11-13",
    "to": "2026-11-17",
-   "verdict": "pending"
+   "verdict": "correct"
   },
   {
    "placeId": "lisbon-pt",
@@ -32771,6 +33400,16 @@
    ],
    "from": "2026-11-15",
    "to": "2026-11-17",
+   "verdict": "correct"
+  },
+  {
+   "placeId": "dallas-us",
+   "hazard": "rain",
+   "ids": [
+    "model-rain-dallas-us-2026-12-06"
+   ],
+   "from": "2026-12-06",
+   "to": "2026-12-06",
    "verdict": "pending"
   },
   {
@@ -33054,10 +33693,11 @@
    "hazard": "heat",
    "ids": [
     "model-heat-shanghai-cn-2026-11-30",
-    "model-heat-shanghai-cn-2026-12-01"
+    "model-heat-shanghai-cn-2026-12-01",
+    "model-heat-shanghai-cn-2026-12-02"
    ],
    "from": "2026-11-30",
-   "to": "2026-12-02",
+   "to": "2026-12-07",
    "verdict": "pending"
   },
   {
@@ -33086,7 +33726,8 @@
    "ids": [
     "model-heat-chongqing-cn-2026-11-30",
     "model-heat-chongqing-cn-2026-12-01",
-    "model-heat-chongqing-cn-2026-12-02"
+    "model-heat-chongqing-cn-2026-12-02",
+    "model-heat-chongqing-cn-2026-12-03"
    ],
    "from": "2026-11-30",
    "to": "2026-12-06",
@@ -33110,6 +33751,16 @@
    ],
    "from": "2026-12-02",
    "to": "2026-12-03",
+   "verdict": "pending"
+  },
+  {
+   "placeId": "taipei-tw",
+   "hazard": "heat",
+   "ids": [
+    "model-heat-taipei-tw-2026-12-05"
+   ],
+   "from": "2026-12-05",
+   "to": "2026-12-08",
    "verdict": "pending"
   },
   {
@@ -33160,6 +33811,16 @@
    ],
    "from": "2026-12-06",
    "to": "2026-12-07",
+   "verdict": "pending"
+  },
+  {
+   "placeId": "surabaya-id",
+   "hazard": "heat",
+   "ids": [
+    "model-heat-surabaya-id-2026-12-02"
+   ],
+   "from": "2026-12-02",
+   "to": "2026-12-03",
    "verdict": "pending"
   }
  ]
