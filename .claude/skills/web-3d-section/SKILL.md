@@ -15,9 +15,9 @@ Apply these standards whenever building a 3D scene or scroll-driven visual story
    - Self-contained HTML/JS/CSS with Three.js r169 via jsDelivr import map (`three` + `three/addons`) or zero-dependency WebGL2 fragment shaders, generating geometry/textures procedurally when no external `.glb` is needed.
    - Put every tweakable value (colours, counts, speeds, in-3D copy) in a top-level `CONFIG` block and a `PRESETS` array.
    - Support standard URL parameters:
-     - `?embed` — hide the preset dock / overlay UI
-     - `?preset=N` — start on preset index `N`
-     - `?tour` — automatically scroll down and back (for scrollable 3D pages)
+     - `?embed`: hide the preset dock / overlay UI
+     - `?preset=N`: start on preset index `N`
+     - `?tour`: automatically scroll down and back (for scrollable 3D pages)
    - Cap pixel ratio: `Math.min(window.devicePixelRatio, 2)` (or `1.5` for heavy full-screen fragment raymarchers). Handle `resize` cleanly and target 60 fps.
    - Drive scroll storytelling from a smoothed scroll progress (`lerp`) each frame rather than timers, so scrolling backwards reverses cleanly.
 
@@ -28,7 +28,7 @@ Apply these standards whenever building a 3D scene or scroll-driven visual story
    - **WebGL failure fallback**: wrap renderer creation in `try/catch` and fall back gracefully to the still image so the page never breaks.
 
 4. **Scroll-scrubbed video alternative**
-   - When photorealism matters more than live camera interaction, use a short (3–6s) locked-camera video made from a single Start -> End image pair.
+   - When photorealism matters more than live camera interaction, use a short (3-6s) locked-camera video made from a single Start -> End image pair.
    - Prepare for web scrubbing: `<= 1080p`, audio stripped (`-an`), `< 4 MB` (ideally `< 1 MB`), fast-seekable keyframes (`-g 1` or dense keyframes, `-movflags +faststart`), plus a `-poster.webp` first frame.
    - Respect `prefers-reduced-motion` by showing the static poster image instead of scrubbing.
 
