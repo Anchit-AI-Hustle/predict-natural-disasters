@@ -30,7 +30,7 @@ test('local recovery calls the verified existing service and keeps writes disabl
   assert.equal(supported.status, 200);
   assert.equal(supported.headers.get('Content-Type'), 'application/json; charset=utf-8');
   const body = JSON.parse(supported.body);
-  assert.ok(body.countries.includes('India'));
+  assert.ok(body.countries.includes('india'));
   assert.ok(body.country);
   assert.equal((await send('GET', '/api/alerts-run')).status, 503);
   assert.equal((await send('POST', '/api/events')).status, 405);
