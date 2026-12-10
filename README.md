@@ -23,6 +23,12 @@ warning service.
 
 Target domain: `https://predict-natural-disasters.anchit-tandon.com/`
 
+### Read-only local recovery
+
+If production hosting is unavailable, run `node tools/serve-local.js` from a checkout (Node.js 22 or newer), then open `http://127.0.0.1:8080/` on that computer. This uses the actual event, enrichment and verified-support handlers. It reports upstream failures in the usual feed metadata and does not relabel cached or forecast records as live warnings. No new account or hosting is needed.
+
+This is not a public mirror or restoration of the production URL. Production notification delivery and administrative endpoints are intentionally disabled locally. Some providers may restrict the local network; ReliefWeb still requires a legitimately approved appname for API access.
+
 ## Live data sources
 
 `/api/events` fetches every provider independently and isolates failures, so one
