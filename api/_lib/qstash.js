@@ -8,6 +8,10 @@
  * GitHub Actions schedule was not used either - measured, it fires about a
  * fortieth as often as it asks to (see refreshTarget in api/events.js), which
  * is no basis for a warning.
+ *
+ * On Cloudflare there is no QStash: a Cron Trigger fires the same handler and
+ * api/alerts-run.js accepts it with the CRON_SECRET bearer token. config()
+ * then returns only a marker that a schedule exists.
  */
 const crypto = require('crypto');
 
@@ -18,7 +22,7 @@ function config(env) {
   env = env || process.env;
   const token = env.QSTASH_TOKEN || '';
   const keys = [env.QSTASH_CURRENT_SIGNING_KEY, env.QSTASH_NEXT_SIGNING_KEY].filter(Boolean);
-  if (!token || !keys.length) return null;
+  if (!token || !keys.length) return env.CRON_SECRET ? { cron: true } : null;
   return { token, keys, url: String(env.QSTASH_URL || 'https://qstash.upstash.io').replace(/\/+$/, '') };
 }
 
@@ -66,6 +70,7 @@ function verify(signature, rawBody, keys, nowMs) {
  * adding another: a second subscriber cannot double the rate.
  */
 async function ensureSchedule(cfg, destination, fetchImpl) {
+  if (cfg && cfg.cron) return { scheduleId: SCHEDULE_ID, cron: CRON, destination, mode: 'cron-trigger' };
   const res = await (fetchImpl || fetch)(cfg.url + '/v2/schedules/' + destination, {
     method: 'POST',
     headers: {
