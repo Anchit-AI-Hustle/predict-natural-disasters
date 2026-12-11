@@ -8,8 +8,19 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
   },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "predict-natural-disasters-alerts",
+      "database_id": "b9716d86-78a7-49aa-853e-54593a9fa29c"
+    }
+  ],
+  "triggers": {
+    "crons": ["*/5 * * * *"]
+  },
   "vars": {
-    "RELIEFWEB_APPNAME": "predict-natural-disasters"
+    "RELIEFWEB_APPNAME": "predict-natural-disasters",
+    "SITE_ORIGIN": "https://predict-natural-disasters.anchit-tandon.com"
   },
   "observability": { "enabled": true }
 }
