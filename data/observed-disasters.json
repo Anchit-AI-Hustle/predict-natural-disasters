@@ -8657,6 +8657,70 @@
       ]
     },
     {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-eq-2026-000150-idn",
+      "canonicalEventId": "OBS-earthquake-IND-20260815T0000-s05e120",
+      "hazard": "earthquake",
+      "hazardLabel": "Earthquake",
+      "geography": {
+        "country": "Indonesia",
+        "region": "Indonesia",
+        "lat": -5,
+        "lon": 120,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-08-15T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-08-15T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/eq-2026-000150-idn",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-08-15T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-eq-2026-000150-idn",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/eq-2026-000150-idn",
+          "updated": "2026-08-15T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Indonesia",
+        "region": "Indonesia",
+        "lat": -5,
+        "lon": 120,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
+        }
+      ]
+    },
+    {
       "eventId": "gdacs-TC-1001305",
       "canonicalEventId": "OBS-tropical-cyclone-JCN-20260818T1200-n24e117",
       "hazard": "tropical-cyclone",
@@ -9787,18 +9851,18 @@
       "hazardLabel": "Flood",
       "geography": {
         "country": "Nepal",
-        "region": null,
-        "lat": 27.2953,
-        "lon": 85.3649,
+        "region": "Bagmati Province · Rasuwagadhi · Bhote Koshi · Trishuli corridor",
+        "lat": 28.18,
+        "lon": 85.39,
         "locationPrecision": "regional"
       },
       "geometry": null,
       "onset": "2026-08-26T00:00:00.000Z",
       "end": null,
       "firstAuthoritativeReport": "2026-09-05T18:50:00.000Z",
-      "source": "GDACS",
+      "source": "GDACS verified snapshot",
       "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1104124&eventtype=FL",
-      "severity": "Severe",
+      "severity": "Extreme",
       "alert": "Red",
       "alertBasis": null,
       "deaths": 955,
@@ -9808,18 +9872,18 @@
       "displaced": 3458,
       "evacuated": null,
       "infrastructureImpact": null,
-      "impactLastUpdated": "2026-09-01T14:00:00.000Z",
-      "evidenceConfidence": "REPORTED",
+      "impactLastUpdated": "2026-09-05T18:50:00.000Z",
+      "evidenceConfidence": "CONFIRMED",
       "significant": true,
-      "significanceReason": "Raised to a red alert by the issuing authority.",
+      "significanceReason": "Deaths reported (955).",
       "matchedPredictionIds": null,
       "predictionCoverageStatus": null,
       "evidence": [
         {
           "id": "gdacs-FL-1104124",
-          "source": "GDACS",
+          "source": "GDACS verified snapshot",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1104124&eventtype=FL",
-          "updated": "2026-09-01T14:00:00.000Z",
+          "updated": "2026-09-05T18:50:00Z",
           "locationPrecision": "regional"
         }
       ],
@@ -15206,6 +15270,302 @@
           "field": "significanceReason",
           "from": "Deaths reported (955).",
           "to": "Raised to a red alert by the issuing authority."
+        },
+        {
+          "at": "2026-12-12T11:07:01.624Z",
+          "observedAt": "2026-12-12T11:06:54.398Z",
+          "scanId": "scan-2026-12-12T11-06-54-398Z",
+          "field": "severity",
+          "from": "Severe",
+          "to": "Extreme"
+        },
+        {
+          "at": "2026-12-12T11:07:01.624Z",
+          "observedAt": "2026-12-12T11:06:54.398Z",
+          "scanId": "scan-2026-12-12T11-06-54-398Z",
+          "field": "impactLastUpdated",
+          "from": "2026-09-01T14:00:00.000Z",
+          "to": "2026-09-05T18:50:00.000Z"
+        },
+        {
+          "at": "2026-12-12T11:07:01.624Z",
+          "observedAt": "2026-12-12T11:06:54.398Z",
+          "scanId": "scan-2026-12-12T11-06-54-398Z",
+          "field": "evidenceConfidence",
+          "from": "REPORTED",
+          "to": "CONFIRMED"
+        },
+        {
+          "at": "2026-12-12T11:07:01.624Z",
+          "observedAt": "2026-12-12T11:06:54.398Z",
+          "scanId": "scan-2026-12-12T11-06-54-398Z",
+          "field": "source",
+          "from": "GDACS",
+          "to": "GDACS verified snapshot"
+        },
+        {
+          "at": "2026-12-12T11:07:01.624Z",
+          "observedAt": "2026-12-12T11:06:54.398Z",
+          "scanId": "scan-2026-12-12T11-06-54-398Z",
+          "field": "significanceReason",
+          "from": "Raised to a red alert by the issuing authority.",
+          "to": "Deaths reported (955)."
+        }
+      ]
+    },
+    {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-fl-2026-000193-ecu",
+      "canonicalEventId": "OBS-flood-ECU-20260829T0000-s01w078",
+      "hazard": "flood",
+      "hazardLabel": "Flood",
+      "geography": {
+        "country": "Ecuador",
+        "region": "Ecuador",
+        "lat": -1.25,
+        "lon": -78.25,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-08-29T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-08-29T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000193-ecu",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-08-29T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-fl-2026-000193-ecu",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000193-ecu",
+          "updated": "2026-08-29T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Ecuador",
+        "region": "Ecuador",
+        "lat": -1.25,
+        "lon": -78.25,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-fl-2026-000169-phl",
+      "canonicalEventId": "OBS-flood-PHI-20260829T0000-n13e123",
+      "hazard": "flood",
+      "hazardLabel": "Flood",
+      "geography": {
+        "country": "Philippines",
+        "region": "Philippines",
+        "lat": 13.40882,
+        "lon": 122.56155,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-08-29T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-08-29T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000169-phl",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-08-29T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-fl-2026-000169-phl",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000169-phl",
+          "updated": "2026-08-29T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Philippines",
+        "region": "Philippines",
+        "lat": 13.40882,
+        "lon": 122.56155,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-ep-2026-000174-bgd",
+      "canonicalEventId": "OBS-other-BAN-20260901T0000-n24e090",
+      "hazard": "other",
+      "hazardLabel": "Dengue Outbreak",
+      "geography": {
+        "country": "Bangladesh",
+        "region": "Bangladesh",
+        "lat": 24,
+        "lon": 90,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-09-01T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-09-01T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/ep-2026-000174-bgd",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-09-01T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-ep-2026-000174-bgd",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/ep-2026-000174-bgd",
+          "updated": "2026-09-01T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Bangladesh",
+        "region": "Bangladesh",
+        "lat": 24,
+        "lon": 90,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-fl-2026-000181-ner",
+      "canonicalEventId": "OBS-flood-NIG-20260901T0000-n18e009",
+      "hazard": "flood",
+      "hazardLabel": "Flood",
+      "geography": {
+        "country": "Niger",
+        "region": "Niger",
+        "lat": 18,
+        "lon": 9,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-09-01T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-09-01T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000181-ner",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-09-01T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-fl-2026-000181-ner",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000181-ner",
+          "updated": "2026-09-01T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Niger",
+        "region": "Niger",
+        "lat": 18,
+        "lon": 9,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
         }
       ]
     },
@@ -15808,6 +16168,134 @@
           "field": "impactLastUpdated",
           "from": "2026-09-04T21:00:00.000Z",
           "to": "2026-09-05T14:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-dr-2026-000178-idn",
+      "canonicalEventId": "OBS-drought-IND-20260908T0000-s05e120",
+      "hazard": "drought",
+      "hazardLabel": "Drought",
+      "geography": {
+        "country": "Indonesia",
+        "region": "Indonesia",
+        "lat": -5,
+        "lon": 120,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-09-08T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-09-08T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/dr-2026-000178-idn",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-09-08T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-dr-2026-000178-idn",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/dr-2026-000178-idn",
+          "updated": "2026-09-08T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Indonesia",
+        "region": "Indonesia",
+        "lat": -5,
+        "lon": 120,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-dr-2026-000211-fji",
+      "canonicalEventId": "OBS-drought-PAC-20260914T0000-n38w091",
+      "hazard": "drought",
+      "hazardLabel": "Drought",
+      "geography": {
+        "country": "Pacific",
+        "region": "Pacific",
+        "lat": 38.482,
+        "lon": -90.74152,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-09-14T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-09-14T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/dr-2026-000211-fji",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-09-14T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-dr-2026-000211-fji",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/dr-2026-000211-fji",
+          "updated": "2026-09-14T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Pacific",
+        "region": "Pacific",
+        "lat": 38.482,
+        "lon": -90.74152,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
         }
       ]
     },
@@ -19282,6 +19770,134 @@
           "to": "2026-12-05T17:57:22.884Z",
           "fromScan": "scan-2026-12-05T17-57-22-884Z",
           "toScan": "scan-2026-12-05T17-57-22-884Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-fl-2026-000196-cog",
+      "canonicalEventId": "OBS-flood-CON-20261009T0000-s01e016",
+      "hazard": "flood",
+      "hazardLabel": "Flood",
+      "geography": {
+        "country": "Congo",
+        "region": "Congo",
+        "lat": -1,
+        "lon": 15.5,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-10-09T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-10-09T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000196-cog",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-10-09T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-fl-2026-000196-cog",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000196-cog",
+          "updated": "2026-10-09T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Congo",
+        "region": "Congo",
+        "lat": -1,
+        "lon": 15.5,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-eq-2026-000188-pan",
+      "canonicalEventId": "OBS-earthquake-PAN-20261009T0000-n09w080",
+      "hazard": "earthquake",
+      "hazardLabel": "Earthquake",
+      "geography": {
+        "country": "Panama",
+        "region": "Panama",
+        "lat": 9,
+        "lon": -80,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-10-09T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-10-09T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/eq-2026-000188-pan",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-10-09T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-eq-2026-000188-pan",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/eq-2026-000188-pan",
+          "updated": "2026-10-09T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Panama",
+        "region": "Panama",
+        "lat": 9,
+        "lon": -80,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
         }
       ]
     },
@@ -28897,6 +29513,70 @@
       ]
     },
     {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-fl-2026-000201-hti",
+      "canonicalEventId": "OBS-flood-HAI-20261024T0000-n19w072",
+      "hazard": "flood",
+      "hazardLabel": "Flood",
+      "geography": {
+        "country": "Haiti",
+        "region": "Haiti",
+        "lat": 19.07582,
+        "lon": -72.29616,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-10-24T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-10-24T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000201-hti",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-10-24T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-fl-2026-000201-hti",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000201-hti",
+          "updated": "2026-10-24T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Haiti",
+        "region": "Haiti",
+        "lat": 19.07582,
+        "lon": -72.29616,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
+        }
+      ]
+    },
+    {
       "eventId": "gdacs-EQ-1573848",
       "canonicalEventId": "OBS-earthquake-JR-20261024T0209-n28e140",
       "hazard": "earthquake",
@@ -32620,6 +33300,70 @@
       ]
     },
     {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-dr-2026-000209-bol",
+      "canonicalEventId": "OBS-drought-BOL-20261031T0000-s17w065",
+      "hazard": "drought",
+      "hazardLabel": "Drought",
+      "geography": {
+        "country": "Bolivia",
+        "region": "Bolivia",
+        "lat": -17,
+        "lon": -65,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-10-31T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-10-31T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/dr-2026-000209-bol",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-10-31T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-dr-2026-000209-bol",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/dr-2026-000209-bol",
+          "updated": "2026-10-31T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Bolivia",
+        "region": "Bolivia",
+        "lat": -17,
+        "lon": -65,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
+        }
+      ]
+    },
+    {
       "eventId": "gdacs-EQ-1574997",
       "canonicalEventId": "OBS-earthquake-JAP-20261031T2215-n34e137",
       "hazard": "earthquake",
@@ -34000,6 +34744,70 @@
       ]
     },
     {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-fl-2026-000212-arg",
+      "canonicalEventId": "OBS-flood-ARG-20261103T0000-s34w064",
+      "hazard": "flood",
+      "hazardLabel": "Flood",
+      "geography": {
+        "country": "Argentina",
+        "region": "Argentina",
+        "lat": -34,
+        "lon": -64,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-11-03T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-11-03T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000212-arg",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-11-03T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-fl-2026-000212-arg",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000212-arg",
+          "updated": "2026-11-03T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Argentina",
+        "region": "Argentina",
+        "lat": -34,
+        "lon": -64,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
+        }
+      ]
+    },
+    {
       "eventId": "gdacs-EQ-1575788",
       "canonicalEventId": "OBS-earthquake-FIJ-20261105T1721-s21w179",
       "hazard": "earthquake",
@@ -34820,6 +35628,70 @@
           "at": "2026-11-13T16:20:49.044Z",
           "derivedId": "OBS-earthquake-OEC-20261106T1039-n35e142",
           "note": "Better evidence changed the id this would be generated under; the recorded id is unchanged."
+        }
+      ]
+    },
+    {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-ff-2026-000206-irq",
+      "canonicalEventId": "OBS-flood-IRA-20261107T0000-n33e044",
+      "hazard": "flood",
+      "hazardLabel": "Flood",
+      "geography": {
+        "country": "Iraq",
+        "region": "Iraq",
+        "lat": 33,
+        "lon": 44,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-11-07T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-11-07T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/ff-2026-000206-irq",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-11-07T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-ff-2026-000206-irq",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/ff-2026-000206-irq",
+          "updated": "2026-11-07T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-12T11:07:01.624Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Iraq",
+        "region": "Iraq",
+        "lat": 33,
+        "lon": 44,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-12T11:06:54.398Z",
+      "sightings": [
+        {
+          "from": "2026-12-12T11:06:54.398Z",
+          "to": "2026-12-12T11:06:54.398Z",
+          "fromScan": "scan-2026-12-12T11-06-54-398Z",
+          "toScan": "scan-2026-12-12T11-06-54-398Z"
         }
       ]
     },
@@ -212586,7 +213458,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T17:06:44.338Z",
+  "updatedAt": "2026-12-12T11:07:01.624Z",
   "method": {
     "canonicalisation": "Provider records are grouped into one disaster when they share a hazard family and fall inside that hazard’s matching window. Where either record is placed at an area centre, kilometres between them say nothing, so the match is by country and time instead.",
     "significance": "An event enters this ledger when deaths or missing are reported, at least 1,000 people are displaced, at least 10,000 affected, an authority raised a red or orange alert, ReliefWeb declared a disaster, or an earthquake reached magnitude 6. Each row states which of those applied.",
@@ -212599,22 +213471,20 @@
     "observationsOnly": "Only a record whose evidence state is an observation is eligible. A forecast is not one, and neither is an official warning: a warning says severe weather is expected, and recording one as a disaster that happened would inflate the recall denominator and manufacture false negatives against forecasts that had nothing to miss. Each run states how many records it set aside on that ground, under lastRun.providerRecordsNotObservations."
   },
   "lastRun": {
-    "at": "2026-12-06T17:06:44.338Z",
-    "providerRecordsEvaluated": 1385,
-    "providerRecordsNotObservations": {
-      "official-warning": 34
-    },
-    "canonicalEventsFound": 927,
+    "at": "2026-12-12T11:07:01.624Z",
+    "providerRecordsEvaluated": 14,
+    "providerRecordsNotObservations": {},
+    "canonicalEventsFound": 14,
     "significant": 14,
-    "belowBarNotRecorded": 912,
-    "belowBarStillReconciled": 1,
-    "supportingObservationsKept": 9,
-    "sightingsWithheldFromRetainedSnapshots": 0,
+    "belowBarNotRecorded": 0,
+    "belowBarStillReconciled": 0,
+    "supportingObservationsKept": 0,
+    "sightingsWithheldFromRetainedSnapshots": 1,
     "supportingObservationsHeld": 1577,
     "conditionalClaimsRead": 162,
     "supersededThisRun": 0,
     "reidentifiedThisRun": 0,
     "distinguishedFromCollidingIdThisRun": 0,
-    "belowSignificanceBar": 913
+    "belowSignificanceBar": 0
   }
 }

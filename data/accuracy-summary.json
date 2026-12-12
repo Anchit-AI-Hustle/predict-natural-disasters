@@ -1,7 +1,7 @@
 {
  "note": "The figures /accuracy opens with, from tools/build-accuracy-summary.js over data/model-verdicts.json, data/outlook-ledger.json, data/verification-ledger.json, data/observed-disasters.json and data/scan-ledger.json. One verdict per forecast. Rebuilt whenever either ledger changes.",
- "generatedAt": "2026-12-11T21:23:42.037Z",
- "recordUpdated": "2026-12-06T17:06:44.338Z",
+ "generatedAt": "2026-12-12T11:07:01.624Z",
+ "recordUpdated": "2026-12-12T11:07:01.624Z",
  "verificationVersion": "verify-1.4.0",
  "model": {
   "issued": 849,
@@ -86,9 +86,9 @@
  },
  "restated": {
   "forecasts": 2044,
-  "open": 1,
+  "open": 0,
   "awaiting": 0,
-  "ungradeable": 2033,
+  "ungradeable": 2034,
   "checked": 10,
   "correct": 2,
   "partlyCorrect": 2,
@@ -99,9 +99,9 @@
  },
  "aftershock": {
   "forecasts": 138,
-  "open": 6,
+  "open": 2,
   "awaiting": 0,
-  "ungradeable": 73,
+  "ungradeable": 77,
   "checked": 59,
   "correct": 36,
   "partlyCorrect": 22,
@@ -125,13 +125,13 @@
  "outlookForecasts": 2183,
  "outlookVersions": 5440,
  "disasters": {
-  "total": 72,
+  "total": 85,
   "forecastInAdvance": 0,
   "coverage": {
-   "COVERAGE_FAILURE": 0,
+   "COVERAGE_FAILURE": 3,
    "FORECAST_FAILURE": 2,
-   "DATA_UNAVAILABLE": 23,
-   "NOT_FORECASTABLE": 42,
+   "DATA_UNAVAILABLE": 31,
+   "NOT_FORECASTABLE": 44,
    "NO_PROSPECTIVE_INPUT": 5
   }
  },
@@ -142,7 +142,7 @@
    "By chance alone, with the same windows, about 83.8 of the 578 graded forecasts would have come true.",
    "200 days crossed a model’s line at a place it was watching, with no forecast for it.",
    "Our other 2,183 forecasts (5,440 recorded versions) were not made in advance. 2,044 restate an alert an agency had already issued and are not a test of our skill: 10 could be checked, 2 correct, 2 partly correct and 6 wrong, counted on new damage or impact reported inside the window. 138 are aftershock forecasts after an earthquake. 1 is a test case written after its period began.",
-   "72 significant disasters are on record. We forecast none of them in advance."
+   "85 significant disasters are on record. We forecast none of them in advance."
   ]
  }
 }
