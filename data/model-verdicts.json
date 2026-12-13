@@ -1,55 +1,55 @@
 {
  "note": "How each published model forecast turned out, from data/model-ledger.json, data/model-runs.json, data/climatology.json and data/model-measured.json by forecast-models.js gradeModelRecord (run by tools/run-models.js daily, reproducible with tools/rebuild-model-grades.js). Correct if its weather line was crossed on at least one day of its window, a false alarm if not, pending until every day of the window has a settled NASA POWER measurement (one at least 14 days old when fetched). Verdicts and misses are both recomputed on every run from settled days only. A miss is a day the line was crossed at a place a published run was watching, with no forecast for it. \"events\" merges forecasts at one place for one hazard whose windows overlap or touch; \"days\" scores every watched place-day, as the backtest does.",
- "generatedAt": "2026-12-12T20:04:28.139Z",
+ "generatedAt": "2026-12-13T19:29:41.538Z",
  "settleDays": 14,
- "measuredThrough": "2026-11-28",
+ "measuredThrough": "2026-11-29",
  "counts": {
-  "issued": 865,
-  "correct": 246,
-  "falseAlarms": 341,
-  "pending": 278,
-  "missedDays": 206,
-  "expectedByChance": 85.9
+  "issued": 879,
+  "correct": 255,
+  "falseAlarms": 349,
+  "pending": 275,
+  "missedDays": 208,
+  "expectedByChance": 87.9
  },
  "events": {
-  "total": 473,
-  "correct": 93,
-  "falseAlarms": 224,
-  "pending": 156
+  "total": 477,
+  "correct": 99,
+  "falseAlarms": 231,
+  "pending": 147
  },
  "days": {
   "heat": {
-   "days": 4340,
-   "hits": 205,
-   "falseAlarms": 252,
+   "days": 4441,
+   "hits": 212,
+   "falseAlarms": 260,
    "misses": 112,
-   "correctNegatives": 3771,
+   "correctNegatives": 3857,
    "baseRate": 0.073,
-   "pod": 0.6467,
-   "far": 0.5514,
-   "frequencyBias": 1.4416
+   "pod": 0.6543,
+   "far": 0.5508,
+   "frequencyBias": 1.4568
   },
   "rain": {
-   "days": 4340,
-   "hits": 89,
-   "falseAlarms": 371,
-   "misses": 82,
-   "correctNegatives": 3798,
+   "days": 4441,
+   "hits": 91,
+   "falseAlarms": 378,
+   "misses": 84,
+   "correctNegatives": 3888,
    "baseRate": 0.0394,
-   "pod": 0.5205,
-   "far": 0.8065,
-   "frequencyBias": 2.6901
+   "pod": 0.52,
+   "far": 0.806,
+   "frequencyBias": 2.68
   },
   "fire": {
-   "days": 4340,
-   "hits": 21,
-   "falseAlarms": 48,
+   "days": 4441,
+   "hits": 23,
+   "falseAlarms": 51,
    "misses": 12,
-   "correctNegatives": 4259,
-   "baseRate": 0.0076,
-   "pod": 0.6364,
-   "far": 0.6957,
-   "frequencyBias": 2.0909
+   "correctNegatives": 4355,
+   "baseRate": 0.0079,
+   "pod": 0.6571,
+   "far": 0.6892,
+   "frequencyBias": 2.1143
   }
  },
  "outlooks": [
@@ -226,7 +226,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-10-20",
@@ -1118,7 +1118,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.023,
+   "chance": 0.024,
    "measured": [
     {
      "day": "2026-10-17",
@@ -2116,7 +2116,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-10-22",
@@ -2329,7 +2329,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-10-24",
@@ -2802,7 +2802,7 @@
     5
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-10-22",
@@ -3118,7 +3118,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-10-24",
@@ -3889,7 +3889,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-10-26",
@@ -4241,7 +4241,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.023,
+   "chance": 0.024,
    "measured": [
     {
      "day": "2026-10-21",
@@ -10255,7 +10255,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.03,
+   "chance": 0.031,
    "measured": [
     {
      "day": "2026-10-28",
@@ -10577,7 +10577,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-10-28",
@@ -10716,7 +10716,7 @@
     3
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-10-29",
@@ -11103,7 +11103,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.023,
+   "chance": 0.024,
    "measured": [
     {
      "day": "2026-10-29",
@@ -11375,7 +11375,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-10-29",
@@ -11446,7 +11446,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-02",
@@ -11823,7 +11823,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-10-30",
@@ -12645,7 +12645,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-05",
@@ -13140,7 +13140,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-05",
@@ -13638,7 +13638,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.023,
+   "chance": 0.024,
    "measured": [
     {
      "day": "2026-11-05",
@@ -13993,7 +13993,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.023,
+   "chance": 0.024,
    "measured": [
     {
      "day": "2026-11-06",
@@ -14417,7 +14417,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-07",
@@ -14554,7 +14554,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-08",
@@ -14626,7 +14626,7 @@
     2
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-03",
@@ -14933,7 +14933,7 @@
     4
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-06",
@@ -15115,7 +15115,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.023,
+   "chance": 0.024,
    "measured": [
     {
      "day": "2026-11-08",
@@ -16327,7 +16327,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.03,
+   "chance": 0.031,
    "measured": [
     {
      "day": "2026-11-09",
@@ -17108,7 +17108,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-13",
@@ -17453,7 +17453,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.03,
+   "chance": 0.031,
    "measured": [
     {
      "day": "2026-11-12",
@@ -19633,7 +19633,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-17",
@@ -20069,7 +20069,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.03,
+   "chance": 0.031,
    "measured": [
     {
      "day": "2026-11-18",
@@ -20470,7 +20470,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-22",
@@ -20662,7 +20662,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.03,
+   "chance": 0.031,
    "measured": [
     {
      "day": "2026-11-19",
@@ -21535,7 +21535,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-24",
@@ -21941,7 +21941,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-25",
@@ -22082,7 +22082,7 @@
     3
    ],
    "alert": "High",
-   "chance": 0.023,
+   "chance": 0.024,
    "measured": [
     {
      "day": "2026-11-20",
@@ -22121,7 +22121,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-25",
@@ -23380,7 +23380,7 @@
    "id": "model-rain-monterrey-mx-2026-11-28",
    "hazard": "rain",
    "placeId": "monterrey-mx",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Monterrey, Nuevo León, Mexico",
    "recordedAt": "2026-11-21T12:59:33.240Z",
@@ -23405,10 +23405,10 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 0,
      "line": 15,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 0,
      "threeDayLine": 24.97
     }
    ]
@@ -23523,7 +23523,7 @@
    "id": "model-rain-manaus-br-2026-11-28",
    "hazard": "rain",
    "placeId": "manaus-br",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Manaus, Amazonas, Brazil",
    "recordedAt": "2026-11-21T12:59:33.240Z",
@@ -23548,10 +23548,10 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 6.4,
      "line": 30.04,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 17.2,
      "threeDayLine": 58.17
     }
    ]
@@ -23649,10 +23649,10 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 25.95,
      "line": 115.34,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 97.5,
      "threeDayLine": 284.39
     },
     {
@@ -23831,8 +23831,12 @@
    "id": "model-heat-niamey-ne-2026-11-27",
    "hazard": "heat",
    "placeId": "niamey-ne",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ],
    "place": "Niamey, Niger",
    "recordedAt": "2026-11-22T12:50:55.942Z",
    "issuedAt": "2026-11-22T12:50:55.942Z",
@@ -23860,9 +23864,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 37.69,
      "line": 36.9,
-     "crossed": null
+     "crossed": true
     }
    ]
   },
@@ -23870,8 +23874,11 @@
    "id": "model-fire-niamey-ne-2026-11-28",
    "hazard": "fire",
    "placeId": "niamey-ne",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-28",
+    "2026-11-29"
+   ],
    "place": "Niamey, Niger",
    "recordedAt": "2026-11-22T12:50:55.942Z",
    "issuedAt": "2026-11-22T12:50:55.942Z",
@@ -23883,19 +23890,19 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-28",
      "value": 84.3,
      "line": 78.47,
-     "crossed": false
+     "crossed": true
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 87.9,
      "line": 78.47,
-     "crossed": null
+     "crossed": true
     }
    ]
   },
@@ -24104,7 +24111,7 @@
    "id": "model-rain-rio-de-janeiro-br-2026-11-29",
    "hazard": "rain",
    "placeId": "rio-de-janeiro-br",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Rio de Janeiro, Brazil",
    "recordedAt": "2026-11-22T12:50:55.942Z",
@@ -24121,10 +24128,10 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 21.36,
      "line": 53.68,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 33.7,
      "threeDayLine": 110.76
     }
    ]
@@ -24133,7 +24140,7 @@
    "id": "model-heat-buenos-aires-ar-2026-11-28",
    "hazard": "heat",
    "placeId": "buenos-aires-ar",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Buenos Aires, Buenos Aires F.D., Argentina",
    "recordedAt": "2026-11-22T12:50:55.942Z",
@@ -24156,9 +24163,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 29.25,
      "line": 30,
-     "crossed": null
+     "crossed": false
     }
    ]
   },
@@ -24166,7 +24173,7 @@
    "id": "model-fire-buenos-aires-ar-2026-11-28",
    "hazard": "fire",
    "placeId": "buenos-aires-ar",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Buenos Aires, Buenos Aires F.D., Argentina",
    "recordedAt": "2026-11-22T12:50:55.942Z",
@@ -24179,7 +24186,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-28",
@@ -24189,9 +24196,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 18.2,
      "line": 28.41,
-     "crossed": null
+     "crossed": false
     }
    ]
   },
@@ -24199,8 +24206,16 @@
    "id": "model-heat-lima-pe-2026-11-23",
    "hazard": "heat",
    "placeId": "lima-pe",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ],
    "place": "Lima, Lima Province, Peru",
    "recordedAt": "2026-11-22T12:50:55.942Z",
    "issuedAt": "2026-11-22T12:50:55.942Z",
@@ -24252,9 +24267,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 24.9,
      "line": 24.4,
-     "crossed": null
+     "crossed": true
     }
    ]
   },
@@ -24327,10 +24342,10 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 6.4,
      "line": 30.04,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 17.2,
      "threeDayLine": 58.17
     },
     {
@@ -24364,9 +24379,9 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 30.92,
      "line": 28.5,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -24432,9 +24447,9 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 26.46,
      "line": 27.6,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -24494,9 +24509,9 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 31.45,
      "line": 31.4,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -24523,13 +24538,13 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 30.4,
      "line": 43.17,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -24543,8 +24558,11 @@
    "id": "model-heat-khartoum-sd-2026-11-28",
    "hazard": "heat",
    "placeId": "khartoum-sd",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-28",
+    "2026-11-29"
+   ],
    "place": "Khartoum, Khartoum State, Sudan",
    "recordedAt": "2026-11-23T15:20:56.183Z",
    "issuedAt": "2026-11-23T15:20:56.183Z",
@@ -24566,9 +24584,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 37.5,
      "line": 36.9,
-     "crossed": null
+     "crossed": true
     }
    ]
   },
@@ -24599,9 +24617,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 25.48,
      "line": 25.3,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -24658,8 +24676,12 @@
    "id": "model-heat-lagos-ng-2026-11-27",
    "hazard": "heat",
    "placeId": "lagos-ng",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ],
    "place": "Lagos, Nigeria",
    "recordedAt": "2026-11-23T15:20:56.183Z",
    "issuedAt": "2026-11-23T15:20:56.183Z",
@@ -24687,9 +24709,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 32.4,
      "line": 30.7,
-     "crossed": null
+     "crossed": true
     }
    ]
   },
@@ -24697,8 +24719,11 @@
    "id": "model-heat-accra-gh-2026-11-28",
    "hazard": "heat",
    "placeId": "accra-gh",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-28",
+    "2026-11-29"
+   ],
    "place": "Accra, Greater Accra Region, Ghana",
    "recordedAt": "2026-11-23T15:20:56.183Z",
    "issuedAt": "2026-11-23T15:20:56.183Z",
@@ -24720,9 +24745,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 31.39,
      "line": 30.7,
-     "crossed": null
+     "crossed": true
     }
    ]
   },
@@ -24759,8 +24784,11 @@
    "id": "model-rain-toronto-ca-2026-11-27",
    "hazard": "rain",
    "placeId": "toronto-ca",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-27",
+    "2026-11-28"
+   ],
    "place": "Toronto, Ontario, Canada",
    "recordedAt": "2026-11-23T15:20:56.183Z",
    "issuedAt": "2026-11-23T15:20:56.183Z",
@@ -24792,10 +24820,10 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 7.98,
      "line": 16.49,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 18.3,
      "threeDayLine": 31.64
     }
    ]
@@ -24829,10 +24857,10 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 0.69,
      "line": 10,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": true,
+     "threeDay": 43.4,
      "threeDayLine": 20
     },
     {
@@ -24896,9 +24924,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 24.9,
      "line": 24.4,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -24925,13 +24953,13 @@
     6
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 54.6,
      "line": 56.52,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -25098,9 +25126,9 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 22.06,
      "line": 23.7,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -25149,9 +25177,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 25.48,
      "line": 25.3,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -25206,9 +25234,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 37.5,
      "line": 36.9,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -25275,9 +25303,9 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 29.9,
      "line": 30.1,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -25308,9 +25336,9 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 32.4,
      "line": 30.7,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -25521,9 +25549,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 24.9,
      "line": 24.4,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -25641,9 +25669,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 30.92,
      "line": 28.5,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -25828,8 +25856,11 @@
    "id": "model-heat-lagos-ng-2026-11-28",
    "hazard": "heat",
    "placeId": "lagos-ng",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-28",
+    "2026-11-29"
+   ],
    "place": "Lagos, Nigeria",
    "recordedAt": "2026-11-25T14:56:10.433Z",
    "issuedAt": "2026-11-25T14:56:10.433Z",
@@ -25851,9 +25882,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 32.4,
      "line": 30.7,
-     "crossed": null
+     "crossed": true
     }
    ]
   },
@@ -25894,7 +25925,7 @@
    "id": "model-heat-san-francisco-us-2026-11-28",
    "hazard": "heat",
    "placeId": "san-francisco-us",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "San Francisco, California, United States",
    "recordedAt": "2026-11-25T14:56:10.433Z",
@@ -25917,9 +25948,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 16.37,
      "line": 19.7,
-     "crossed": null
+     "crossed": false
     }
    ]
   },
@@ -25991,9 +26022,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 24.9,
      "line": 24.4,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -26036,9 +26067,9 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 30.99,
      "line": 28.4,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -26108,7 +26139,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-01",
@@ -26170,13 +26201,13 @@
     4
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 66.6,
      "line": 62.65,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -26190,7 +26221,7 @@
    "id": "model-rain-kuala-lumpur-my-2026-11-29",
    "hazard": "rain",
    "placeId": "kuala-lumpur-my",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Kuala Lumpur, Malaysia",
    "recordedAt": "2026-11-26T14:25:56.666Z",
@@ -26207,10 +26238,10 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 14.2,
      "line": 51.32,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 38.9,
      "threeDayLine": 99.6
     }
    ]
@@ -26384,9 +26415,9 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 25.48,
      "line": 25.3,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -26441,9 +26472,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 37.5,
      "line": 36.9,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -26470,7 +26501,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.023,
+   "chance": 0.024,
    "measured": [
     {
      "day": "2026-12-01",
@@ -26542,13 +26573,13 @@
     4
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 87.9,
      "line": 78.47,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -26579,9 +26610,9 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 27.56,
      "line": 27.6,
-     "crossed": null
+     "crossed": false
     },
     {
      "day": "2026-11-30",
@@ -26608,7 +26639,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-01",
@@ -26731,9 +26762,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 24.9,
      "line": 24.4,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -26897,8 +26928,10 @@
    "id": "model-rain-athens-gr-2026-11-29",
    "hazard": "rain",
    "placeId": "athens-gr",
-   "verdict": "pending",
-   "crossed": [],
+   "verdict": "correct",
+   "crossed": [
+    "2026-11-29"
+   ],
    "place": "Athens, Attica, Greece",
    "recordedAt": "2026-11-27T14:19:03.263Z",
    "issuedAt": "2026-11-27T14:19:03.263Z",
@@ -26914,10 +26947,10 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 75.88,
      "line": 33.23,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": true,
+     "threeDay": 84.7,
      "threeDayLine": 76.2
     }
    ]
@@ -27121,7 +27154,7 @@
    "id": "model-rain-chicago-us-2026-11-29",
    "hazard": "rain",
    "placeId": "chicago-us",
-   "verdict": "pending",
+   "verdict": "false alarm",
    "crossed": [],
    "place": "Chicago, Illinois, United States",
    "recordedAt": "2026-11-27T14:19:03.263Z",
@@ -27138,10 +27171,10 @@
    "measured": [
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 5.61,
      "line": 21.96,
-     "crossed": null,
-     "threeDay": null,
+     "crossed": false,
+     "threeDay": 7.6,
      "threeDayLine": 38.14
     }
    ]
@@ -27173,9 +27206,9 @@
     },
     {
      "day": "2026-11-29",
-     "value": null,
+     "value": 24.9,
      "line": 24.4,
-     "crossed": null
+     "crossed": true
     },
     {
      "day": "2026-11-30",
@@ -27639,7 +27672,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.037,
+   "chance": 0.039,
    "measured": [
     {
      "day": "2026-12-02",
@@ -27690,7 +27723,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-05",
@@ -29427,7 +29460,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.023,
+   "chance": 0.024,
    "measured": [
     {
      "day": "2026-12-07",
@@ -29538,7 +29571,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.03,
+   "chance": 0.031,
    "measured": [
     {
      "day": "2026-12-06",
@@ -29817,7 +29850,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-09",
@@ -29883,7 +29916,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-10",
@@ -30201,7 +30234,7 @@
     5
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-08",
@@ -30621,7 +30654,7 @@
     6
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-10",
@@ -31547,7 +31580,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-07",
@@ -31756,7 +31789,7 @@
     6
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-11",
@@ -32160,7 +32193,7 @@
     7
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-13",
@@ -33000,7 +33033,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-15",
@@ -33160,7 +33193,7 @@
     4
    ],
    "alert": "Moderate",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-12",
@@ -34705,7 +34738,7 @@
     7
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-18",
@@ -34924,7 +34957,7 @@
     2
    ],
    "alert": "High",
-   "chance": 0.015,
+   "chance": 0.016,
    "measured": [
     {
      "day": "2026-12-13",
@@ -35264,6 +35297,610 @@
      "day": "2026-12-19",
      "value": null,
      "line": 24.9,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-chennai-in-2026-12-14",
+   "hazard": "heat",
+   "placeId": "chennai-in",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Chennai, Tamil Nadu, India",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-14T00:00:00Z",
+   "targetEnd": "2026-12-20T23:59:59Z",
+   "windowDays": 7,
+   "leadDays": [
+    1,
+    7
+   ],
+   "alert": "High",
+   "chance": 0.412,
+   "measured": [
+    {
+     "day": "2026-12-14",
+     "value": null,
+     "line": 28.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-15",
+     "value": null,
+     "line": 28.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-16",
+     "value": null,
+     "line": 28.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-17",
+     "value": null,
+     "line": 28.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-18",
+     "value": null,
+     "line": 28.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-19",
+     "value": null,
+     "line": 28.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-20",
+     "value": null,
+     "line": 28.8,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-singapore-sg-2026-12-17",
+   "hazard": "heat",
+   "placeId": "singapore-sg",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Singapore, Singapore",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-17T00:00:00Z",
+   "targetEnd": "2026-12-18T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    4,
+    5
+   ],
+   "alert": "High",
+   "chance": 0.141,
+   "measured": [
+    {
+     "day": "2026-12-17",
+     "value": null,
+     "line": 30.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-18",
+     "value": null,
+     "line": 30.5,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-rain-tokyo-jp-2026-12-20",
+   "hazard": "rain",
+   "placeId": "tokyo-jp",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Tokyo, Japan",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-20T00:00:00Z",
+   "targetEnd": "2026-12-21T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    7,
+    8
+   ],
+   "alert": "Moderate",
+   "chance": 0.077,
+   "measured": [
+    {
+     "day": "2026-12-20",
+     "value": null,
+     "line": 37.48,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 52.08
+    },
+    {
+     "day": "2026-12-21",
+     "value": null,
+     "line": 37.48,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 52.08
+    }
+   ]
+  },
+  {
+   "id": "model-rain-osaka-jp-2026-12-19",
+   "hazard": "rain",
+   "placeId": "osaka-jp",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Osaka, Japan",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-19T00:00:00Z",
+   "targetEnd": "2026-12-21T23:59:59Z",
+   "windowDays": 3,
+   "leadDays": [
+    6,
+    8
+   ],
+   "alert": "Moderate",
+   "chance": 0.114,
+   "measured": [
+    {
+     "day": "2026-12-19",
+     "value": null,
+     "line": 32.95,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 46.82
+    },
+    {
+     "day": "2026-12-20",
+     "value": null,
+     "line": 32.95,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 46.82
+    },
+    {
+     "day": "2026-12-21",
+     "value": null,
+     "line": 32.95,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 46.82
+    }
+   ]
+  },
+  {
+   "id": "model-rain-perth-au-2026-12-20",
+   "hazard": "rain",
+   "placeId": "perth-au",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Perth, Western Australia, Australia",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-20T00:00:00Z",
+   "targetEnd": "2026-12-20T23:59:59Z",
+   "windowDays": 1,
+   "leadDays": [
+    7,
+    7
+   ],
+   "alert": "Moderate",
+   "chance": 0.039,
+   "measured": [
+    {
+     "day": "2026-12-20",
+     "value": null,
+     "line": 10,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 20
+    }
+   ]
+  },
+  {
+   "id": "model-heat-addis-ababa-et-2026-12-14",
+   "hazard": "heat",
+   "placeId": "addis-ababa-et",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Addis Ababa, Ethiopia",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-14T00:00:00Z",
+   "targetEnd": "2026-12-15T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    1,
+    2
+   ],
+   "alert": "Moderate",
+   "chance": 0.141,
+   "measured": [
+    {
+     "day": "2026-12-14",
+     "value": null,
+     "line": 25.3,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-15",
+     "value": null,
+     "line": 25.3,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-mogadishu-so-2026-12-14",
+   "hazard": "heat",
+   "placeId": "mogadishu-so",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Mogadishu, Banaadir, Somalia",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-14T00:00:00Z",
+   "targetEnd": "2026-12-15T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    1,
+    2
+   ],
+   "alert": "High",
+   "chance": 0.141,
+   "measured": [
+    {
+     "day": "2026-12-14",
+     "value": null,
+     "line": 30.1,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-15",
+     "value": null,
+     "line": 30.1,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-kinshasa-cd-2026-12-14",
+   "hazard": "heat",
+   "placeId": "kinshasa-cd",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Kinshasa, Kinshasa City, Democratic Republic of Congo",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-14T00:00:00Z",
+   "targetEnd": "2026-12-15T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    1,
+    2
+   ],
+   "alert": "High",
+   "chance": 0.141,
+   "measured": [
+    {
+     "day": "2026-12-14",
+     "value": null,
+     "line": 29.4,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-15",
+     "value": null,
+     "line": 29.4,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-kinshasa-cd-2026-12-17",
+   "hazard": "heat",
+   "placeId": "kinshasa-cd",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Kinshasa, Kinshasa City, Democratic Republic of Congo",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-17T00:00:00Z",
+   "targetEnd": "2026-12-20T23:59:59Z",
+   "windowDays": 4,
+   "leadDays": [
+    4,
+    7
+   ],
+   "alert": "High",
+   "chance": 0.262,
+   "measured": [
+    {
+     "day": "2026-12-17",
+     "value": null,
+     "line": 29.4,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-18",
+     "value": null,
+     "line": 29.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-19",
+     "value": null,
+     "line": 29.5,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-20",
+     "value": null,
+     "line": 29.5,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-lagos-ng-2026-12-14",
+   "hazard": "heat",
+   "placeId": "lagos-ng",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Lagos, Nigeria",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-14T00:00:00Z",
+   "targetEnd": "2026-12-20T23:59:59Z",
+   "windowDays": 7,
+   "leadDays": [
+    1,
+    7
+   ],
+   "alert": "High",
+   "chance": 0.412,
+   "measured": [
+    {
+     "day": "2026-12-14",
+     "value": null,
+     "line": 30.9,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-15",
+     "value": null,
+     "line": 30.9,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-16",
+     "value": null,
+     "line": 30.9,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-17",
+     "value": null,
+     "line": 30.9,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-18",
+     "value": null,
+     "line": 30.9,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-19",
+     "value": null,
+     "line": 30.9,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-20",
+     "value": null,
+     "line": 30.9,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-maputo-mz-2026-12-19",
+   "hazard": "heat",
+   "placeId": "maputo-mz",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Maputo, Cidade de Maputo, Mozambique",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-19T00:00:00Z",
+   "targetEnd": "2026-12-20T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    6,
+    7
+   ],
+   "alert": "Moderate",
+   "chance": 0.141,
+   "measured": [
+    {
+     "day": "2026-12-19",
+     "value": null,
+     "line": 36.9,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-20",
+     "value": null,
+     "line": 36.9,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-rain-quito-ec-2026-12-17",
+   "hazard": "rain",
+   "placeId": "quito-ec",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Quito, Pichincha, Ecuador",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-17T00:00:00Z",
+   "targetEnd": "2026-12-21T23:59:59Z",
+   "windowDays": 5,
+   "leadDays": [
+    4,
+    8
+   ],
+   "alert": "High",
+   "chance": 0.182,
+   "measured": [
+    {
+     "day": "2026-12-17",
+     "value": null,
+     "line": 18.15,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 42.71
+    },
+    {
+     "day": "2026-12-18",
+     "value": null,
+     "line": 18.15,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 42.71
+    },
+    {
+     "day": "2026-12-19",
+     "value": null,
+     "line": 18.15,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 42.71
+    },
+    {
+     "day": "2026-12-20",
+     "value": null,
+     "line": 18.15,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 42.71
+    },
+    {
+     "day": "2026-12-21",
+     "value": null,
+     "line": 18.15,
+     "crossed": null,
+     "threeDay": null,
+     "threeDayLine": 42.71
+    }
+   ]
+  },
+  {
+   "id": "model-heat-lima-pe-2026-12-14",
+   "hazard": "heat",
+   "placeId": "lima-pe",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Lima, Lima Province, Peru",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-14T00:00:00Z",
+   "targetEnd": "2026-12-20T23:59:59Z",
+   "windowDays": 7,
+   "leadDays": [
+    1,
+    7
+   ],
+   "alert": "High",
+   "chance": 0.412,
+   "measured": [
+    {
+     "day": "2026-12-14",
+     "value": null,
+     "line": 24.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-15",
+     "value": null,
+     "line": 24.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-16",
+     "value": null,
+     "line": 24.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-17",
+     "value": null,
+     "line": 24.9,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-18",
+     "value": null,
+     "line": 24.9,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-19",
+     "value": null,
+     "line": 24.9,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-20",
+     "value": null,
+     "line": 25,
+     "crossed": null
+    }
+   ]
+  },
+  {
+   "id": "model-heat-recife-br-2026-12-17",
+   "hazard": "heat",
+   "placeId": "recife-br",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Recife, Pernambuco, Brazil",
+   "recordedAt": "2026-12-13T19:29:41.538Z",
+   "issuedAt": "2026-12-13T19:29:41.538Z",
+   "targetStart": "2026-12-17T00:00:00Z",
+   "targetEnd": "2026-12-18T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    4,
+    5
+   ],
+   "alert": "Moderate",
+   "chance": 0.141,
+   "measured": [
+    {
+     "day": "2026-12-17",
+     "value": null,
+     "line": 32.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-18",
+     "value": null,
+     "line": 32.8,
      "crossed": null
     }
    ]
@@ -36299,6 +36936,16 @@
    "placeId": "quito-ec",
    "hazard": "rain",
    "day": "2026-11-28"
+  },
+  {
+   "placeId": "melbourne-au",
+   "hazard": "rain",
+   "day": "2026-11-29"
+  },
+  {
+   "placeId": "quito-ec",
+   "hazard": "rain",
+   "day": "2026-11-29"
   }
  ],
  "eventList": [
@@ -36826,9 +37473,10 @@
    "placeId": "addis-ababa-et",
    "hazard": "heat",
    "ids": [
+    "model-heat-addis-ababa-et-2026-12-14",
     "model-heat-addis-ababa-et-2026-12-16"
    ],
-   "from": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2026-12-17",
    "verdict": "pending"
   },
@@ -36903,7 +37551,8 @@
     "model-heat-mogadishu-so-2026-12-06",
     "model-heat-mogadishu-so-2026-12-11",
     "model-heat-mogadishu-so-2026-12-12",
-    "model-heat-mogadishu-so-2026-12-13"
+    "model-heat-mogadishu-so-2026-12-13",
+    "model-heat-mogadishu-so-2026-12-14"
    ],
    "from": "2026-12-06",
    "to": "2026-12-15",
@@ -37002,7 +37651,7 @@
    ],
    "from": "2026-11-27",
    "to": "2026-11-29",
-   "verdict": "pending"
+   "verdict": "correct"
   },
   {
    "placeId": "dakar-sn",
@@ -37127,7 +37776,7 @@
    ],
    "from": "2026-11-27",
    "to": "2026-12-01",
-   "verdict": "pending"
+   "verdict": "correct"
   },
   {
    "placeId": "lagos-ng",
@@ -37137,10 +37786,11 @@
     "model-heat-lagos-ng-2026-12-10",
     "model-heat-lagos-ng-2026-12-11",
     "model-heat-lagos-ng-2026-12-12",
+    "model-heat-lagos-ng-2026-12-14",
     "model-heat-lagos-ng-2026-12-15"
    ],
    "from": "2026-12-08",
-   "to": "2026-12-19",
+   "to": "2026-12-20",
    "verdict": "pending"
   },
   {
@@ -37683,10 +38333,11 @@
     "model-heat-lima-pe-2026-12-10",
     "model-heat-lima-pe-2026-12-11",
     "model-heat-lima-pe-2026-12-12",
-    "model-heat-lima-pe-2026-12-13"
+    "model-heat-lima-pe-2026-12-13",
+    "model-heat-lima-pe-2026-12-14"
    ],
    "from": "2026-10-15",
-   "to": "2026-12-19",
+   "to": "2026-12-20",
    "verdict": "correct"
   },
   {
@@ -37718,6 +38369,16 @@
    "from": "2026-11-24",
    "to": "2026-11-25",
    "verdict": "correct"
+  },
+  {
+   "placeId": "recife-br",
+   "hazard": "heat",
+   "ids": [
+    "model-heat-recife-br-2026-12-17"
+   ],
+   "from": "2026-12-17",
+   "to": "2026-12-18",
+   "verdict": "pending"
   },
   {
    "placeId": "manaus-br",
@@ -37838,6 +38499,16 @@
    ],
    "from": "2026-12-07",
    "to": "2026-12-13",
+   "verdict": "pending"
+  },
+  {
+   "placeId": "singapore-sg",
+   "hazard": "heat",
+   "ids": [
+    "model-heat-singapore-sg-2026-12-17"
+   ],
+   "from": "2026-12-17",
+   "to": "2026-12-18",
    "verdict": "pending"
   },
   {
@@ -38086,7 +38757,7 @@
    ],
    "from": "2026-11-28",
    "to": "2026-11-30",
-   "verdict": "pending"
+   "verdict": "correct"
   },
   {
    "placeId": "niamey-ne",
@@ -38398,7 +39069,7 @@
    ],
    "from": "2026-11-29",
    "to": "2026-11-29",
-   "verdict": "pending"
+   "verdict": "correct"
   },
   {
    "placeId": "antananarivo-mg",
@@ -38457,10 +39128,11 @@
    "hazard": "rain",
    "ids": [
     "model-rain-quito-ec-2026-12-15",
-    "model-rain-quito-ec-2026-12-16"
+    "model-rain-quito-ec-2026-12-16",
+    "model-rain-quito-ec-2026-12-17"
    ],
    "from": "2026-12-15",
-   "to": "2026-12-19",
+   "to": "2026-12-21",
    "verdict": "pending"
   },
   {
@@ -38662,10 +39334,11 @@
    "hazard": "rain",
    "ids": [
     "model-rain-osaka-jp-2026-12-13",
-    "model-rain-osaka-jp-2026-12-16"
+    "model-rain-osaka-jp-2026-12-16",
+    "model-rain-osaka-jp-2026-12-19"
    ],
    "from": "2026-12-13",
-   "to": "2026-12-20",
+   "to": "2026-12-21",
    "verdict": "pending"
   },
   {
@@ -38998,7 +39671,7 @@
    ],
    "from": "2026-11-28",
    "to": "2026-11-29",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "singapore-sg",
@@ -39146,7 +39819,7 @@
    ],
    "from": "2026-11-29",
    "to": "2026-11-29",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "chennai-in",
@@ -39180,10 +39853,11 @@
    "ids": [
     "model-heat-chennai-in-2026-12-11",
     "model-heat-chennai-in-2026-12-12",
-    "model-heat-chennai-in-2026-12-13"
+    "model-heat-chennai-in-2026-12-13",
+    "model-heat-chennai-in-2026-12-14"
    ],
    "from": "2026-12-11",
-   "to": "2026-12-19",
+   "to": "2026-12-20",
    "verdict": "pending"
   },
   {
@@ -39361,7 +40035,7 @@
    ],
    "from": "2026-11-26",
    "to": "2026-11-29",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "chicago-us",
@@ -39664,20 +40338,13 @@
    "hazard": "heat",
    "ids": [
     "model-heat-kinshasa-cd-2026-12-12",
-    "model-heat-kinshasa-cd-2026-12-13"
-   ],
-   "from": "2026-12-12",
-   "to": "2026-12-16",
-   "verdict": "pending"
-  },
-  {
-   "placeId": "kinshasa-cd",
-   "hazard": "heat",
-   "ids": [
+    "model-heat-kinshasa-cd-2026-12-13",
+    "model-heat-kinshasa-cd-2026-12-14",
+    "model-heat-kinshasa-cd-2026-12-17",
     "model-heat-kinshasa-cd-2026-12-18"
    ],
-   "from": "2026-12-18",
-   "to": "2026-12-19",
+   "from": "2026-12-12",
+   "to": "2026-12-20",
    "verdict": "pending"
   },
   {
@@ -39987,7 +40654,7 @@
    ],
    "from": "2026-11-26",
    "to": "2026-11-30",
-   "verdict": "pending"
+   "verdict": "correct"
   },
   {
    "placeId": "cape-town-za",
@@ -40660,7 +41327,7 @@
    ],
    "from": "2026-11-28",
    "to": "2026-11-29",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "rome-it",
@@ -40712,7 +41379,7 @@
    ],
    "from": "2026-11-28",
    "to": "2026-11-29",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "dhaka-bd",
@@ -40918,7 +41585,7 @@
    ],
    "from": "2026-11-28",
    "to": "2026-11-29",
-   "verdict": "pending"
+   "verdict": "correct"
   },
   {
    "placeId": "accra-gh",
@@ -41110,7 +41777,7 @@
    ],
    "from": "2026-11-28",
    "to": "2026-11-29",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "perth-au",
@@ -41212,7 +41879,7 @@
    ],
    "from": "2026-11-28",
    "to": "2026-11-29",
-   "verdict": "pending"
+   "verdict": "false alarm"
   },
   {
    "placeId": "taipei-tw",
@@ -41274,6 +41941,16 @@
    ],
    "from": "2026-12-03",
    "to": "2026-12-04",
+   "verdict": "pending"
+  },
+  {
+   "placeId": "maputo-mz",
+   "hazard": "heat",
+   "ids": [
+    "model-heat-maputo-mz-2026-12-19"
+   ],
+   "from": "2026-12-19",
+   "to": "2026-12-20",
    "verdict": "pending"
   },
   {
@@ -41422,6 +42099,26 @@
    ],
    "from": "2026-12-12",
    "to": "2026-12-13",
+   "verdict": "pending"
+  },
+  {
+   "placeId": "tokyo-jp",
+   "hazard": "rain",
+   "ids": [
+    "model-rain-tokyo-jp-2026-12-20"
+   ],
+   "from": "2026-12-20",
+   "to": "2026-12-21",
+   "verdict": "pending"
+  },
+  {
+   "placeId": "perth-au",
+   "hazard": "rain",
+   "ids": [
+    "model-rain-perth-au-2026-12-20"
+   ],
+   "from": "2026-12-20",
+   "to": "2026-12-20",
    "verdict": "pending"
   }
  ]
