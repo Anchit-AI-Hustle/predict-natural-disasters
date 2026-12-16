@@ -1,7 +1,7 @@
 {
  "note": "The figures /accuracy opens with, from tools/build-accuracy-summary.js over data/model-verdicts.json, data/outlook-ledger.json, data/verification-ledger.json, data/observed-disasters.json and data/scan-ledger.json. One verdict per forecast. Rebuilt whenever either ledger changes.",
- "generatedAt": "2026-12-16T15:37:50.039Z",
- "recordUpdated": "2026-12-16T12:22:07.800Z",
+ "generatedAt": "2026-12-16T21:42:55.752Z",
+ "recordUpdated": "2026-12-16T21:42:55.752Z",
  "verificationVersion": "verify-1.4.0",
  "model": {
   "issued": 919,
@@ -95,7 +95,7 @@
   "wrong": 6,
   "notPrediction": 0,
   "missed": 0,
-  "versions": 5347
+  "versions": 5348
  },
  "aftershock": {
   "forecasts": 141,
@@ -123,15 +123,15 @@
   "missed": 0
  },
  "outlookForecasts": 2207,
- "outlookVersions": 5515,
+ "outlookVersions": 5516,
  "disasters": {
-  "total": 86,
+  "total": 87,
   "forecastInAdvance": 0,
   "coverage": {
    "COVERAGE_FAILURE": 3,
    "FORECAST_FAILURE": 2,
    "DATA_UNAVAILABLE": 31,
-   "NOT_FORECASTABLE": 45,
+   "NOT_FORECASTABLE": 46,
    "NO_PROSPECTIVE_INPUT": 5
   }
  },
@@ -141,8 +141,8 @@
    "A forecast is graded once every day of its window has a settled NASA POWER measurement (one at least 14 days old when fetched, because recent days are revised). 265 forecasts are still waiting; measurements have settled up to 2 Dec 2026.",
    "By chance alone, with the same windows, about 97.6 of the 654 graded forecasts would have come true.",
    "228 days crossed a model’s line at a place it was watching, with no forecast for it.",
-   "Our other 2,207 forecasts (5,515 recorded versions) were not made in advance. 2,065 restate an alert an agency had already issued and are not a test of our skill: 10 could be checked, 2 correct, 2 partly correct and 6 wrong, counted on new damage or impact reported inside the window. 141 are aftershock forecasts after an earthquake. 1 is a test case written after its period began.",
-   "86 significant disasters are on record. We forecast none of them in advance."
+   "Our other 2,207 forecasts (5,516 recorded versions) were not made in advance. 2,065 restate an alert an agency had already issued and are not a test of our skill: 10 could be checked, 2 correct, 2 partly correct and 6 wrong, counted on new damage or impact reported inside the window. 141 are aftershock forecasts after an earthquake. 1 is a test case written after its period began.",
+   "87 significant disasters are on record. We forecast none of them in advance."
   ]
  }
 }
