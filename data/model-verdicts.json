@@ -1,21 +1,21 @@
 {
  "note": "How each published model forecast turned out, from data/model-ledger.json, data/model-runs.json, data/climatology.json and data/model-measured.json by forecast-models.js gradeModelRecord (run by tools/run-models.js daily, reproducible with tools/rebuild-model-grades.js). Correct if its weather line was crossed on at least one day of its window, a false alarm if not, pending until every day of the window has a settled NASA POWER measurement (one at least 14 days old when fetched). Verdicts and misses are both recomputed on every run from settled days only. A miss is a day the line was crossed at a place a published run was watching, with no forecast for it. \"events\" merges forecasts at one place for one hazard whose windows overlap or touch; \"days\" scores every watched place-day, as the backtest does.",
- "generatedAt": "2026-12-16T00:44:07.018Z",
+ "generatedAt": "2026-12-16T15:37:50.039Z",
  "settleDays": 14,
  "measuredThrough": "2026-12-02",
  "counts": {
-  "issued": 918,
+  "issued": 919,
   "correct": 279,
   "falseAlarms": 375,
-  "pending": 264,
+  "pending": 265,
   "missedDays": 228,
   "expectedByChance": 97.6
  },
  "events": {
-  "total": 499,
+  "total": 500,
   "correct": 109,
   "falseAlarms": 251,
-  "pending": 139
+  "pending": 140
  },
  "days": {
   "heat": {
@@ -37415,6 +37415,39 @@
      "crossed": null
     }
    ]
+  },
+  {
+   "id": "model-heat-toronto-ca-2026-12-22",
+   "hazard": "heat",
+   "placeId": "toronto-ca",
+   "verdict": "pending",
+   "crossed": [],
+   "place": "Toronto, Ontario, Canada",
+   "recordedAt": "2026-12-16T15:37:50.039Z",
+   "issuedAt": "2026-12-16T15:37:50.039Z",
+   "targetStart": "2026-12-22T00:00:00Z",
+   "targetEnd": "2026-12-23T23:59:59Z",
+   "windowDays": 2,
+   "leadDays": [
+    6,
+    7
+   ],
+   "alert": "Moderate",
+   "chance": 0.146,
+   "measured": [
+    {
+     "day": "2026-12-22",
+     "value": null,
+     "line": 8.8,
+     "crossed": null
+    },
+    {
+     "day": "2026-12-23",
+     "value": null,
+     "line": 8.7,
+     "crossed": null
+    }
+   ]
   }
  ],
  "misses": [
@@ -41683,6 +41716,16 @@
    "from": "2026-11-19",
    "to": "2026-11-20",
    "verdict": "false alarm"
+  },
+  {
+   "placeId": "toronto-ca",
+   "hazard": "heat",
+   "ids": [
+    "model-heat-toronto-ca-2026-12-22"
+   ],
+   "from": "2026-12-22",
+   "to": "2026-12-23",
+   "verdict": "pending"
   },
   {
    "placeId": "chicago-us",
