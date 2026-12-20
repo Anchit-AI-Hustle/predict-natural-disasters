@@ -2,253 +2,6 @@
   "schemaVersion": 1,
   "runs": [
     {
-      "at": "2026-10-16T19:57:23.640Z",
-      "sinceHours": 3.31,
-      "active": 62,
-      "baseline": false,
-      "added": [
-        {
-          "id": "OUT-0-24d8f1bf359c11b269c0d96f2d1201c561dda55a-002-1",
-          "type": "Severe Storm",
-          "title": "Severe Storm risk in Delaware Bay waters north of East Point NJ to Slaughter Beach DE and 7 nearby areas, United States — 2-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T19:52:00.000Z",
-          "targetEnd": "2026-10-18T19:52:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-0-2d79c727f6a70451ce4e5f9a75634f362e011af4-001-1",
-          "type": "Extreme Cold",
-          "title": "Extreme Cold risk in Menominee and 14 nearby areas, United States — 5-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T18:50:00.000Z",
-          "targetEnd": "2026-10-21T18:50:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-0-97338fb0294bf0fa13c04c4db17a4aef48f59f9f-003-2",
-          "type": "Storm Watch",
-          "title": "Storm Watch risk in waters from Oregon Inlet to Cape Hatteras NC from 20 to 60 nautical miles and 1 nearby area, United States — 2-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T18:29:00.000Z",
-          "targetEnd": "2026-10-18T18:29:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-0-636d680993824d35d6ba06fa83752bc6c292e6ca-001-1",
-          "type": "Dust Storm",
-          "title": "Dust Storm risk in Pinal, Arizona, United States — 2-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T18:23:00.000Z",
-          "targetEnd": "2026-10-18T18:23:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-gdacs-FL-1103888",
-          "type": "Flood",
-          "title": "Flood risk in United States — 3-day forecast",
-          "country": "United States",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-16T01:00:00.000Z",
-          "targetEnd": "2026-10-19T01:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1032853",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Chad — 3-day forecast",
-          "country": "Chad",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-16T00:00:00.000Z",
-          "targetEnd": "2026-10-19T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1032854",
-          "type": "Wildfire",
-          "title": "Wildfire risk in South Africa — 3-day forecast",
-          "country": "South Africa",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-16T00:00:00.000Z",
-          "targetEnd": "2026-10-19T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1032686",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Bolivia — 3-day forecast",
-          "country": "Bolivia",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-15T00:00:00.000Z",
-          "targetEnd": "2026-10-18T00:00:00.000Z",
-          "provider": "gdacs"
-        }
-      ],
-      "raised": [],
-      "lowered": [
-        {
-          "id": "OUT-nhc-ep212026",
-          "type": "Tropical Cyclone",
-          "title": "Storm risk from Hurricane Trudy — 5-day forecast",
-          "country": "Trudy (eastern Pacific system 1)",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T18:35:00.000Z",
-          "targetEnd": "2026-10-21T18:35:00.000Z",
-          "provider": "nhc",
-          "from": "High",
-          "to": "Moderate"
-        }
-      ],
-      "windowMoved": [
-        {
-          "id": "OUT-usgs-volcano-332010",
-          "type": "Volcano",
-          "title": "Volcano risk in Hawaii, United States — 7-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T19:54:02.000Z",
-          "targetEnd": "2026-10-23T19:54:02.000Z",
-          "provider": "usgs_volcano",
-          "fromEnd": "2026-10-22T20:10:46.000Z",
-          "toEnd": "2026-10-23T19:54:02.000Z"
-        },
-        {
-          "id": "OUT-nhc-ep212026",
-          "type": "Tropical Cyclone",
-          "title": "Storm risk from Hurricane Trudy — 5-day forecast",
-          "country": "Trudy (eastern Pacific system 1)",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T18:35:00.000Z",
-          "targetEnd": "2026-10-21T18:35:00.000Z",
-          "provider": "nhc",
-          "fromEnd": "2026-10-21T15:00:00.000Z",
-          "toEnd": "2026-10-21T18:35:00.000Z"
-        }
-      ],
-      "gone": [
-        {
-          "id": "OUT-0-278ba8e7c0b1abb731bb06c635dc040b67b26b31-001-1",
-          "type": "Extreme Cold",
-          "title": "Extreme Cold risk in Lucas and 28 nearby areas, United States — 5-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T16:36:00.000Z",
-          "targetEnd": "2026-10-21T16:36:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-0-784ebaf9c7512e19343127b4e3238c51fdd4385d-001-1",
-          "type": "Flood",
-          "title": "Flood risk in Ketchikan Gateway Borough and 1 nearby area, United States — 3-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T16:30:00.000Z",
-          "targetEnd": "2026-10-19T16:30:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-0-18244cb33f4b8f387cf3cd0dc3f202828dbebf33-001-1",
-          "type": "Dust Storm",
-          "title": "Dust Storm risk in Pinal, Arizona, United States — 2-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T16:25:00.000Z",
-          "targetEnd": "2026-10-18T16:25:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-0-148a191574573975b43cf1240c896c6b8c604028-001-2",
-          "type": "Red Flag Warning",
-          "title": "Red Flag Warning risk in Ashley and 57 nearby areas, United States — 3-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-16T16:19:00.000Z",
-          "targetEnd": "2026-10-19T16:19:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-gdacs-WF-1032807",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Bolivia — 3-day forecast",
-          "country": "Bolivia",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-14T00:00:00.000Z",
-          "targetEnd": "2026-10-17T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-TC-1001333",
-          "type": "Tropical Cyclone",
-          "title": "Storm risk from Typhoon Koguma — 5-day forecast",
-          "country": "Tropical Cyclone KOGUMA-26",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-13T18:00:00.000Z",
-          "targetEnd": "2026-10-18T18:00:00.000Z",
-          "provider": "gdacs"
-        }
-      ],
-      "expired": [
-        {
-          "id": "OUT-aftershock-usgs-us6000u18k",
-          "type": "Earthquake aftershock sequence",
-          "title": "Aftershock risk 12 km WSW of Pitaloza Arriba, Panama — 7-day forecast",
-          "country": "Panama",
-          "alert": "High",
-          "rank": 3,
-          "targetStart": "2026-10-09T17:56:06.036Z",
-          "targetEnd": "2026-10-16T17:56:06.036Z",
-          "provider": "usgs"
-        },
-        {
-          "id": "OUT-aftershock-usgs-us6000u18x",
-          "type": "Earthquake aftershock sequence",
-          "title": "Aftershock risk 1 km S of El Cacao, Panama — 7-day forecast",
-          "country": "Panama",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-09T18:37:46.146Z",
-          "targetEnd": "2026-10-16T18:37:46.146Z",
-          "provider": "usgs"
-        },
-        {
-          "id": "OUT-aftershock-usgs-us6000u18t",
-          "type": "Earthquake aftershock sequence",
-          "title": "Aftershock risk 3 km SW of Bajo Corral, Panama — 7-day forecast",
-          "country": "Panama",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-09T18:22:15.709Z",
-          "targetEnd": "2026-10-16T18:22:15.709Z",
-          "provider": "usgs"
-        }
-      ],
-      "unavailable": [],
-      "sourcesDown": [
-        "reliefweb"
-      ]
-    },
-    {
       "at": "2026-10-16T22:50:55.928Z",
       "sinceHours": 2.89,
       "active": 59,
@@ -83031,84 +82784,407 @@
         "gdacs",
         "reliefweb"
       ]
+    },
+    {
+      "at": "2026-12-20T00:55:54.325Z",
+      "sinceHours": 2.82,
+      "active": 16,
+      "baseline": false,
+      "added": [
+        {
+          "id": "OUT-aftershock-gdacs-EQ-1583198",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Russia - 7-day forecast",
+          "country": "Russia",
+          "alert": "High",
+          "rank": 3,
+          "targetStart": "2026-12-18T12:54:45.000Z",
+          "targetEnd": "2026-12-25T12:54:45.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-aftershock-gdacs-EQ-1583419",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Turkey - 7-day forecast",
+          "country": "Turkey",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-19T21:36:22.000Z",
+          "targetEnd": "2026-12-26T21:36:22.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-aftershock-gdacs-EQ-1583318",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Indonesia - 7-day forecast",
+          "country": "Indonesia",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-19T06:03:01.000Z",
+          "targetEnd": "2026-12-26T06:03:01.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-aftershock-gdacs-EQ-1583313",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Guatemala - 7-day forecast",
+          "country": "Guatemala",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-19T04:56:46.000Z",
+          "targetEnd": "2026-12-26T04:56:46.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-aftershock-gdacs-EQ-1583272",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Mariana Islands - 7-day forecast",
+          "country": "Mariana Islands",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-18T22:28:12.000Z",
+          "targetEnd": "2026-12-25T22:28:12.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-aftershock-gdacs-EQ-1583247",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Central Mid-Atlantic Ridge - 7-day forecast",
+          "country": "Central Mid-Atlantic Ridge",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-18T19:42:55.000Z",
+          "targetEnd": "2026-12-25T19:42:55.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-aftershock-gdacs-EQ-1583169",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Indonesia - 7-day forecast",
+          "country": "Indonesia",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-18T07:06:48.000Z",
+          "targetEnd": "2026-12-25T07:06:48.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-aftershock-gdacs-EQ-1582943",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Rat Islands and Aleutian Islands - 7-day forecast",
+          "country": "Rat Islands, Aleutian Islands",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-16T21:13:03.000Z",
+          "targetEnd": "2026-12-23T21:13:03.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-aftershock-gdacs-EQ-1582816",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Bonin Islands and Japan Region - 7-day forecast",
+          "country": "Bonin Islands, Japan Region",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-16T01:00:47.000Z",
+          "targetEnd": "2026-12-23T01:00:47.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-aftershock-gdacs-EQ-1582579",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Russia - 7-day forecast",
+          "country": "Russia",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-14T10:08:23.000Z",
+          "targetEnd": "2026-12-21T10:08:23.000Z",
+          "provider": "gdacs"
+        }
+      ],
+      "raised": [],
+      "lowered": [],
+      "windowMoved": [],
+      "gone": [
+        {
+          "id": "OUT-gdacs-FL-1104253",
+          "type": "Flood",
+          "title": "Flood risk in Indonesia - 3-day forecast",
+          "country": "Indonesia",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-19T01:00:00.000Z",
+          "targetEnd": "2026-12-22T01:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-FL-1104324",
+          "type": "Flood",
+          "title": "Flood risk in Bolivia - 3-day forecast",
+          "country": "Bolivia",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-18T01:00:00.000Z",
+          "targetEnd": "2026-12-21T01:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-FL-1104325",
+          "type": "Flood",
+          "title": "Flood risk in Ecuador and Indonesia - 3-day forecast",
+          "country": "Ecuador, Indonesia",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-18T01:00:00.000Z",
+          "targetEnd": "2026-12-21T01:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-FL-1104326",
+          "type": "Flood",
+          "title": "Flood risk in Peru - 3-day forecast",
+          "country": "Peru",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-18T01:00:00.000Z",
+          "targetEnd": "2026-12-21T01:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-FL-1104327",
+          "type": "Flood",
+          "title": "Flood risk in Israel - 3-day forecast",
+          "country": "Israel",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-18T01:00:00.000Z",
+          "targetEnd": "2026-12-21T01:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-FL-1104216",
+          "type": "Flood",
+          "title": "Flood risk in Brazil - 3-day forecast",
+          "country": "Brazil",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-18T01:00:00.000Z",
+          "targetEnd": "2026-12-21T01:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-VO-1000154",
+          "type": "Volcano",
+          "title": "Volcano risk in Philippines - 7-day forecast",
+          "country": "Philippines",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-13T18:20:00.000Z",
+          "targetEnd": "2026-12-20T18:20:00.000Z",
+          "provider": "gdacs"
+        }
+      ],
+      "expired": [
+        {
+          "id": "OUT-0-91af3b76def8e634a3d51f4d497149fcb8c79252-005-1",
+          "type": "Storm Warning",
+          "title": "Storm Warning risk in Castle Cape to Cape Tolstoi from 15 to 100 nautical miles, United States - 2-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-17T23:04:00.000Z",
+          "targetEnd": "2026-12-19T23:04:00.000Z",
+          "provider": "nws"
+        }
+      ],
+      "unavailable": [
+        {
+          "id": "OUT-0-6cf5d2a2d9789d6292a0136f910ee24c53f45b13-001-1",
+          "type": "Flood",
+          "title": "Flood risk in Mason, Washington, United States - 3-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-18T05:51:00.000Z",
+          "targetEnd": "2026-12-21T05:51:00.000Z",
+          "provider": "nws"
+        },
+        {
+          "id": "OUT-0-ffad6215e41e22a895f17adf71edb924d7c1f2d8-001-1",
+          "type": "Severe Storm",
+          "title": "Severe Storm risk in Northwest Blue Mountains, United States - 2-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-18T05:46:00.000Z",
+          "targetEnd": "2026-12-20T05:46:00.000Z",
+          "provider": "nws"
+        },
+        {
+          "id": "OUT-0-19665306cd1234b3b20f79f817aedc11ccb05b8b-016-1",
+          "type": "Heavy Freezing Spray Warning",
+          "title": "Heavy Freezing Spray Warning risk in Kwemeluk Pass to Kwikpak Pass from 15 to 90 nautical miles, United States - 3-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-18T00:49:00.000Z",
+          "targetEnd": "2026-12-21T00:49:00.000Z",
+          "provider": "nws"
+        },
+        {
+          "id": "OUT-aftershock-usgs-us7000u6me",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Rat Islands, Aleutian Islands, Alaska, United States - 7-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-16T21:13:02.197Z",
+          "targetEnd": "2026-12-23T21:13:02.197Z",
+          "provider": "usgs"
+        },
+        {
+          "id": "OUT-aftershock-usgs-us7000u6fx",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk near Bonin Islands, Japan region - 7-day forecast",
+          "country": "Japan region",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-16T01:00:48.563Z",
+          "targetEnd": "2026-12-23T01:00:48.563Z",
+          "provider": "usgs"
+        },
+        {
+          "id": "OUT-aftershock-usgs-us7000u63y",
+          "type": "Earthquake aftershock sequence",
+          "title": "Aftershock risk 46 km ENE of Ossora, Russia - 7-day forecast",
+          "country": "Russia",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-14T10:08:23.499Z",
+          "targetEnd": "2026-12-21T10:08:23.499Z",
+          "provider": "usgs"
+        }
+      ],
+      "sourcesDown": [
+        "usgs",
+        "eonet",
+        "nhc",
+        "nws",
+        "usgs_volcano",
+        "emsc",
+        "reliefweb"
+      ]
     }
   ],
   "snapshot": {
-    "OUT-gdacs-FL-1104253": {
-      "id": "OUT-gdacs-FL-1104253",
-      "type": "Flood",
-      "title": "Flood risk in Indonesia - 3-day forecast",
+    "OUT-aftershock-gdacs-EQ-1583198": {
+      "id": "OUT-aftershock-gdacs-EQ-1583198",
+      "type": "Earthquake aftershock sequence",
+      "title": "Aftershock risk near Russia - 7-day forecast",
+      "country": "Russia",
+      "alert": "High",
+      "rank": 3,
+      "targetStart": "2026-12-18T12:54:45.000Z",
+      "targetEnd": "2026-12-25T12:54:45.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-aftershock-gdacs-EQ-1583419": {
+      "id": "OUT-aftershock-gdacs-EQ-1583419",
+      "type": "Earthquake aftershock sequence",
+      "title": "Aftershock risk near Turkey - 7-day forecast",
+      "country": "Turkey",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-19T21:36:22.000Z",
+      "targetEnd": "2026-12-26T21:36:22.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-aftershock-gdacs-EQ-1583318": {
+      "id": "OUT-aftershock-gdacs-EQ-1583318",
+      "type": "Earthquake aftershock sequence",
+      "title": "Aftershock risk near Indonesia - 7-day forecast",
       "country": "Indonesia",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-19T01:00:00.000Z",
-      "targetEnd": "2026-12-22T01:00:00.000Z",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-19T06:03:01.000Z",
+      "targetEnd": "2026-12-26T06:03:01.000Z",
       "provider": "gdacs"
     },
-    "OUT-gdacs-FL-1104324": {
-      "id": "OUT-gdacs-FL-1104324",
-      "type": "Flood",
-      "title": "Flood risk in Bolivia - 3-day forecast",
-      "country": "Bolivia",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-18T01:00:00.000Z",
-      "targetEnd": "2026-12-21T01:00:00.000Z",
+    "OUT-aftershock-gdacs-EQ-1583313": {
+      "id": "OUT-aftershock-gdacs-EQ-1583313",
+      "type": "Earthquake aftershock sequence",
+      "title": "Aftershock risk near Guatemala - 7-day forecast",
+      "country": "Guatemala",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-19T04:56:46.000Z",
+      "targetEnd": "2026-12-26T04:56:46.000Z",
       "provider": "gdacs"
     },
-    "OUT-gdacs-FL-1104325": {
-      "id": "OUT-gdacs-FL-1104325",
-      "type": "Flood",
-      "title": "Flood risk in Ecuador and Indonesia - 3-day forecast",
-      "country": "Ecuador, Indonesia",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-18T01:00:00.000Z",
-      "targetEnd": "2026-12-21T01:00:00.000Z",
+    "OUT-aftershock-gdacs-EQ-1583272": {
+      "id": "OUT-aftershock-gdacs-EQ-1583272",
+      "type": "Earthquake aftershock sequence",
+      "title": "Aftershock risk near Mariana Islands - 7-day forecast",
+      "country": "Mariana Islands",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-18T22:28:12.000Z",
+      "targetEnd": "2026-12-25T22:28:12.000Z",
       "provider": "gdacs"
     },
-    "OUT-gdacs-FL-1104326": {
-      "id": "OUT-gdacs-FL-1104326",
-      "type": "Flood",
-      "title": "Flood risk in Peru - 3-day forecast",
-      "country": "Peru",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-18T01:00:00.000Z",
-      "targetEnd": "2026-12-21T01:00:00.000Z",
+    "OUT-aftershock-gdacs-EQ-1583247": {
+      "id": "OUT-aftershock-gdacs-EQ-1583247",
+      "type": "Earthquake aftershock sequence",
+      "title": "Aftershock risk near Central Mid-Atlantic Ridge - 7-day forecast",
+      "country": "Central Mid-Atlantic Ridge",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-18T19:42:55.000Z",
+      "targetEnd": "2026-12-25T19:42:55.000Z",
       "provider": "gdacs"
     },
-    "OUT-gdacs-FL-1104327": {
-      "id": "OUT-gdacs-FL-1104327",
-      "type": "Flood",
-      "title": "Flood risk in Israel - 3-day forecast",
-      "country": "Israel",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-18T01:00:00.000Z",
-      "targetEnd": "2026-12-21T01:00:00.000Z",
+    "OUT-aftershock-gdacs-EQ-1583169": {
+      "id": "OUT-aftershock-gdacs-EQ-1583169",
+      "type": "Earthquake aftershock sequence",
+      "title": "Aftershock risk near Indonesia - 7-day forecast",
+      "country": "Indonesia",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-18T07:06:48.000Z",
+      "targetEnd": "2026-12-25T07:06:48.000Z",
       "provider": "gdacs"
     },
-    "OUT-gdacs-FL-1104216": {
-      "id": "OUT-gdacs-FL-1104216",
-      "type": "Flood",
-      "title": "Flood risk in Brazil - 3-day forecast",
-      "country": "Brazil",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-18T01:00:00.000Z",
-      "targetEnd": "2026-12-21T01:00:00.000Z",
+    "OUT-aftershock-gdacs-EQ-1582943": {
+      "id": "OUT-aftershock-gdacs-EQ-1582943",
+      "type": "Earthquake aftershock sequence",
+      "title": "Aftershock risk near Rat Islands and Aleutian Islands - 7-day forecast",
+      "country": "Rat Islands, Aleutian Islands",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-16T21:13:03.000Z",
+      "targetEnd": "2026-12-23T21:13:03.000Z",
       "provider": "gdacs"
     },
-    "OUT-gdacs-VO-1000154": {
-      "id": "OUT-gdacs-VO-1000154",
-      "type": "Volcano",
-      "title": "Volcano risk in Philippines - 7-day forecast",
-      "country": "Philippines",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-13T18:20:00.000Z",
-      "targetEnd": "2026-12-20T18:20:00.000Z",
+    "OUT-aftershock-gdacs-EQ-1582816": {
+      "id": "OUT-aftershock-gdacs-EQ-1582816",
+      "type": "Earthquake aftershock sequence",
+      "title": "Aftershock risk near Bonin Islands and Japan Region - 7-day forecast",
+      "country": "Bonin Islands, Japan Region",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-16T01:00:47.000Z",
+      "targetEnd": "2026-12-23T01:00:47.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-aftershock-gdacs-EQ-1582579": {
+      "id": "OUT-aftershock-gdacs-EQ-1582579",
+      "type": "Earthquake aftershock sequence",
+      "title": "Aftershock risk near Russia - 7-day forecast",
+      "country": "Russia",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-14T10:08:23.000Z",
+      "targetEnd": "2026-12-21T10:08:23.000Z",
       "provider": "gdacs"
     },
     "OUT-0-6cf5d2a2d9789d6292a0136f910ee24c53f45b13-001-1": {
@@ -83142,17 +83218,6 @@
       "rank": 2,
       "targetStart": "2026-12-18T00:49:00.000Z",
       "targetEnd": "2026-12-21T00:49:00.000Z",
-      "provider": "nws"
-    },
-    "OUT-0-91af3b76def8e634a3d51f4d497149fcb8c79252-005-1": {
-      "id": "OUT-0-91af3b76def8e634a3d51f4d497149fcb8c79252-005-1",
-      "type": "Storm Warning",
-      "title": "Storm Warning risk in Castle Cape to Cape Tolstoi from 15 to 100 nautical miles, United States - 2-day forecast",
-      "country": "United States",
-      "alert": "Moderate",
-      "rank": 2,
-      "targetStart": "2026-12-17T23:04:00.000Z",
-      "targetEnd": "2026-12-19T23:04:00.000Z",
       "provider": "nws"
     },
     "OUT-aftershock-usgs-us7000u6me": {
@@ -83189,7 +83254,7 @@
       "provider": "usgs"
     }
   },
-  "updatedAt": "2026-12-19T22:06:37.364Z",
+  "updatedAt": "2026-12-20T00:55:54.325Z",
   "observedCadenceHours": {
     "runs": 201,
     "median": 6.08,
