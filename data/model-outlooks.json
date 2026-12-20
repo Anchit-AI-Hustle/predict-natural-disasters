@@ -1,9 +1,9 @@
 {
  "note": "Forecasts made in advance by tools/run-models.js from data/climatology.json. Replaced on every run; the ledger keeps every one ever issued.",
- "generatedAt": "2026-12-19T10:17:54.686Z",
+ "generatedAt": "2026-12-20T10:24:02.354Z",
  "period": "1996-2025",
  "places": 108,
- "checked": 98,
+ "checked": 99,
  "skipped": [
   {
    "id": "lahore-pk",
@@ -11,39 +11,35 @@
   },
   {
    "id": "manila-ph",
-   "why": "the forecast service and the 30-year record differ here by 4.5 °C on average over the last 21 days, more than a correction can be trusted to bridge"
+   "why": "the forecast service and the 30-year record differ here by 4.6 °C on average over the last 21 days, more than a correction can be trusted to bridge"
   },
   {
    "id": "taipei-tw",
    "why": "the forecast service and the 30-year record differ here by 3.0 °C on average over the last 21 days, more than a correction can be trusted to bridge"
   },
   {
-   "id": "nairobi-ke",
-   "why": "the forecast service and the 30-year record differ here by -3.1 °C on average over the last 21 days, more than a correction can be trusted to bridge"
+   "id": "perth-au",
+   "why": "the forecast service and the 30-year record differ here by 3.0 °C on average over the last 21 days, more than a correction can be trusted to bridge"
   },
   {
    "id": "johannesburg-za",
-   "why": "the forecast service and the 30-year record differ here by -5.3 °C on average over the last 21 days, more than a correction can be trusted to bridge"
+   "why": "the forecast service and the 30-year record differ here by -5.4 °C on average over the last 21 days, more than a correction can be trusted to bridge"
   },
   {
    "id": "cape-town-za",
-   "why": "the forecast service and the 30-year record differ here by 6.0 °C on average over the last 21 days, more than a correction can be trusted to bridge"
+   "why": "the forecast service and the 30-year record differ here by 5.9 °C on average over the last 21 days, more than a correction can be trusted to bridge"
   },
   {
    "id": "los-angeles-us",
-   "why": "the forecast service and the 30-year record differ here by 3.3 °C on average over the last 21 days, more than a correction can be trusted to bridge"
+   "why": "the forecast service and the 30-year record differ here by 3.4 °C on average over the last 21 days, more than a correction can be trusted to bridge"
   },
   {
    "id": "denver-us",
-   "why": "the forecast service and the 30-year record differ here by 5.0 °C on average over the last 21 days, more than a correction can be trusted to bridge"
+   "why": "the forecast service and the 30-year record differ here by 5.2 °C on average over the last 21 days, more than a correction can be trusted to bridge"
   },
   {
    "id": "bogota-co",
    "why": "only 21 recent days that both datasets cover; at least 15 are needed to correct the forecast"
-  },
-  {
-   "id": "quito-ec",
-   "why": "the forecast service and the 30-year record differ here by -3.0 °C on average over the last 21 days, more than a correction can be trusted to bridge"
   }
  ],
  "outlooks": [
@@ -60,8 +56,8 @@
    "lat": 28.652,
    "lon": 77.2315,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-25T00:00:00Z",
    "targetEnd": "2026-12-26T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -69,9 +65,9 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 6 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -1.9 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved down 0.9 °C for the cooling this place's record shows since its middle year. 25 Dec: 26.6 °C against this place's 1-in-20-day level of 25.1 °C. 26 Dec: 26.5 °C against this place's 1-in-20-day level of 25.1 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Delhi, National Capital Territory of Delhi, India, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 5 to 6 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -2.0 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved down 0.9 °C for the cooling this place's record shows since its middle year. 25 Dec: 26.6 °C against this place's 1-in-20-day level of 25.1 °C. 26 Dec: 26.5 °C against this place's 1-in-20-day level of 25.1 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Delhi, National Capital Territory of Delhi, India, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Delhi on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -97,25 +93,25 @@
     "placeId": "delhi-in",
     "geonameId": 1273294,
     "bias": {
-     "tmax": -1.91,
-     "dew": 5.55,
+     "tmax": -1.97,
+     "dew": 5.85,
      "rainRatio": 1,
      "windRatio": 1.76,
      "overlapDays": 21
     },
     "soil": {
-     "percentile": 0.5,
-     "value": 0.35,
-     "day": "2026-12-16"
+     "percentile": 0.4,
+     "value": 0.34,
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-chennai-in-2026-12-20",
+   "id": "model-heat-chennai-in-2026-12-24",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Chennai, 20 Dec to 21 Dec",
+   "title": "Unusually hot days forecast for Chennai, 24 Dec to 27 Dec",
    "hazardLabel": "Unusually hot days",
    "country": "India",
    "admin1": "Tamil Nadu",
@@ -123,192 +119,122 @@
    "lat": 13.0878,
    "lon": 80.2785,
    "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-20T00:00:00Z",
-   "targetEnd": "2026-12-21T23:59:59Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-24T00:00:00Z",
+   "targetEnd": "2026-12-27T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 1 to 2 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.1 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved down 0.1 °C for the cooling this place's record shows since its middle year. 20 Dec: 28.9 °C against this place's 1-in-20-day level of 28.8 °C. 21 Dec: 29 °C against this place's 1-in-20-day level of 28.8 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Chennai, Tamil Nadu, India, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 4 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.1 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 4 days in a row. That line is moved down 0.1 °C for the cooling this place's record shows since its middle year. 24 Dec: 29.4 °C against this place's 1-in-20-day level of 28.8 °C. 25 Dec: 29.3 °C against this place's 1-in-20-day level of 28.8 °C. 26 Dec: 29.2 °C against this place's 1-in-20-day level of 28.8 °C. 27 Dec: 29.5 °C against this place's 1-in-20-day level of 28.8 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Chennai, Tamil Nadu, India, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Chennai on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "heat",
     "days": [
-     {
-      "day": "2026-12-20",
-      "value": 28.9,
-      "p95": 28.8,
-      "p99": 29.6,
-      "shift": -0.07
-     },
-     {
-      "day": "2026-12-21",
-      "value": 29,
-      "p95": 28.8,
-      "p99": 29.6,
-      "shift": -0.07
-     }
-    ],
-    "peak": 29,
-    "severe": false,
-    "placeId": "chennai-in",
-    "geonameId": 1264527,
-    "bias": {
-     "tmax": 0.06,
-     "dew": -0.04,
-     "rainRatio": 1,
-     "windRatio": 1.25,
-     "overlapDays": 21
-    },
-    "soil": {
-     "percentile": 0,
-     "value": 0.49,
-     "day": "2026-12-16"
-    }
-   }
-  },
-  {
-   "id": "model-heat-chennai-in-2026-12-23",
-   "source": "Predict Natural Disasters · forecast model",
-   "sourceType": "forecast",
-   "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Chennai, 23 Dec to 25 Dec",
-   "hazardLabel": "Unusually hot days",
-   "country": "India",
-   "admin1": "Tamil Nadu",
-   "region": "Chennai, Tamil Nadu, India",
-   "lat": 13.0878,
-   "lon": 80.2785,
-   "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-23T00:00:00Z",
-   "targetEnd": "2026-12-25T23:59:59Z",
-   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
-   "forecast": true,
-   "forecastKind": "model-advance",
-   "forecastScope": "regional",
-   "precision": "regional",
-   "confidence": "This forecast covers days 4 to 6 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.1 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row. That line is moved down 0.1 °C for the cooling this place's record shows since its middle year. 23 Dec: 29 °C against this place's 1-in-20-day level of 28.8 °C. 24 Dec: 29.3 °C against this place's 1-in-20-day level of 28.8 °C. 25 Dec: 29.4 °C against this place's 1-in-20-day level of 28.8 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Chennai, Tamil Nadu, India, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Chennai on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
-   "sourceUrl": "/accuracy",
-   "model": {
-    "hazard": "heat",
-    "days": [
-     {
-      "day": "2026-12-23",
-      "value": 29,
-      "p95": 28.8,
-      "p99": 29.5,
-      "shift": -0.07
-     },
      {
       "day": "2026-12-24",
-      "value": 29.3,
+      "value": 29.4,
       "p95": 28.8,
       "p99": 29.5,
       "shift": -0.07
      },
      {
       "day": "2026-12-25",
-      "value": 29.4,
+      "value": 29.3,
+      "p95": 28.8,
+      "p99": 29.5,
+      "shift": -0.07
+     },
+     {
+      "day": "2026-12-26",
+      "value": 29.2,
+      "p95": 28.8,
+      "p99": 29.5,
+      "shift": -0.07
+     },
+     {
+      "day": "2026-12-27",
+      "value": 29.5,
       "p95": 28.8,
       "p99": 29.5,
       "shift": -0.07
      }
     ],
-    "peak": 29.4,
+    "peak": 29.5,
     "severe": false,
     "placeId": "chennai-in",
     "geonameId": 1264527,
     "bias": {
-     "tmax": 0.06,
-     "dew": -0.04,
-     "rainRatio": 1,
+     "tmax": 0.09,
+     "dew": 0.03,
+     "rainRatio": 0.91,
      "windRatio": 1.25,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0,
-     "value": 0.49,
-     "day": "2026-12-16"
+     "value": 0.47,
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-jaipur-in-2026-12-20",
+   "id": "model-heat-jaipur-in-2026-12-21",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Jaipur, 20 Dec to 23 Dec",
+   "title": "Unusually hot days forecast for Jaipur, 21 Dec to 22 Dec",
    "hazardLabel": "Unusually hot days",
    "country": "India",
    "admin1": "Rajasthan",
    "region": "Jaipur, Rajasthan, India",
    "lat": 26.9196,
    "lon": 75.7878,
-   "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-20T00:00:00Z",
-   "targetEnd": "2026-12-23T23:59:59Z",
+   "alert": "Moderate",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-21T00:00:00Z",
+   "targetEnd": "2026-12-22T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 1 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -2.0 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 4 days in a row, and its 99th on at least one. That line is moved down 1.1 °C for the cooling this place's record shows since its middle year. 20 Dec: 27.1 °C against this place's 1-in-20-day level of 26.5 °C. 21 Dec: 27.2 °C against this place's 1-in-20-day level of 26.5 °C. 22 Dec: 27.6 °C against this place's 1-in-20-day level of 26.4 °C. 23 Dec: 26.5 °C against this place's 1-in-20-day level of 26.3 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Jaipur, Rajasthan, India, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 1 to 2 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -2.0 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved down 1.1 °C for the cooling this place's record shows since its middle year. 21 Dec: 26.6 °C against this place's 1-in-20-day level of 26.5 °C. 22 Dec: 27.4 °C against this place's 1-in-20-day level of 26.4 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Jaipur, Rajasthan, India, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Jaipur on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "heat",
     "days": [
      {
-      "day": "2026-12-20",
-      "value": 27.1,
-      "p95": 26.5,
-      "p99": 27.6,
-      "shift": -1.08
-     },
-     {
       "day": "2026-12-21",
-      "value": 27.2,
+      "value": 26.6,
       "p95": 26.5,
       "p99": 27.6,
       "shift": -1.08
      },
      {
       "day": "2026-12-22",
-      "value": 27.6,
+      "value": 27.4,
       "p95": 26.4,
       "p99": 27.5,
       "shift": -1.08
-     },
-     {
-      "day": "2026-12-23",
-      "value": 26.5,
-      "p95": 26.3,
-      "p99": 27.4,
-      "shift": -1.08
      }
     ],
-    "peak": 27.6,
-    "severe": true,
+    "peak": 27.4,
+    "severe": false,
     "placeId": "jaipur-in",
     "geonameId": 1269515,
     "bias": {
-     "tmax": -2.04,
-     "dew": 5.45,
+     "tmax": -2.01,
+     "dew": 5.34,
      "rainRatio": 1,
      "windRatio": 1.36,
      "overlapDays": 21
@@ -316,7 +242,7 @@
     "soil": {
      "percentile": 0.2,
      "value": 0.14,
-     "day": "2026-12-16"
+     "day": "2026-12-17"
     }
    }
   },
@@ -333,8 +259,8 @@
    "lat": 26.9196,
    "lon": 75.7878,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-25T00:00:00Z",
    "targetEnd": "2026-12-26T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -342,9 +268,9 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 6 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -2.0 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved down 1.1 °C for the cooling this place's record shows since its middle year. 25 Dec: 28.1 °C against this place's 1-in-20-day level of 26.2 °C. 26 Dec: 28.4 °C against this place's 1-in-20-day level of 26.1 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Jaipur, Rajasthan, India, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 5 to 6 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -2.0 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved down 1.1 °C for the cooling this place's record shows since its middle year. 25 Dec: 28.4 °C against this place's 1-in-20-day level of 26.2 °C. 26 Dec: 28.2 °C against this place's 1-in-20-day level of 26.1 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Jaipur, Rajasthan, India, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Jaipur on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -352,14 +278,14 @@
     "days": [
      {
       "day": "2026-12-25",
-      "value": 28.1,
+      "value": 28.4,
       "p95": 26.2,
       "p99": 27.3,
       "shift": -1.09
      },
      {
       "day": "2026-12-26",
-      "value": 28.4,
+      "value": 28.2,
       "p95": 26.1,
       "p99": 27.2,
       "shift": -1.09
@@ -370,8 +296,8 @@
     "placeId": "jaipur-in",
     "geonameId": 1269515,
     "bias": {
-     "tmax": -2.04,
-     "dew": 5.45,
+     "tmax": -2.01,
+     "dew": 5.34,
      "rainRatio": 1,
      "windRatio": 1.36,
      "overlapDays": 21
@@ -379,7 +305,7 @@
     "soil": {
      "percentile": 0.2,
      "value": 0.14,
-     "day": "2026-12-16"
+     "day": "2026-12-17"
     }
    }
   },
@@ -388,7 +314,7 @@
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Kathmandu, 24 Dec to 26 Dec",
+   "title": "Unusually hot days forecast for Kathmandu, 24 Dec to 27 Dec",
    "hazardLabel": "Unusually hot days",
    "country": "Nepal",
    "admin1": "Bagmati Province",
@@ -396,18 +322,18 @@
    "lat": 27.7017,
    "lon": 85.3206,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-24T00:00:00Z",
-   "targetEnd": "2026-12-26T23:59:59Z",
+   "targetEnd": "2026-12-27T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 5 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 1.6 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row, and its 99th on at least one. That line is moved down 1.0 °C for the cooling this place's record shows since its middle year. 24 Dec: 20.8 °C against this place's 1-in-20-day level of 19.7 °C. 25 Dec: 20.8 °C against this place's 1-in-20-day level of 19.6 °C. 26 Dec: 21.1 °C against this place's 1-in-20-day level of 19.6 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Kathmandu, Bagmati Province, Nepal, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 4 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 1.6 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 4 days in a row, and its 99th on at least one. That line is moved down 1.0 °C for the cooling this place's record shows since its middle year. 24 Dec: 19.9 °C against this place's 1-in-20-day level of 19.7 °C. 25 Dec: 21.6 °C against this place's 1-in-20-day level of 19.6 °C. 26 Dec: 21.4 °C against this place's 1-in-20-day level of 19.6 °C. 27 Dec: 21.3 °C against this place's 1-in-20-day level of 19.6 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Kathmandu, Bagmati Province, Nepal, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Kathmandu on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -415,209 +341,235 @@
     "days": [
      {
       "day": "2026-12-24",
-      "value": 20.8,
+      "value": 19.9,
       "p95": 19.7,
       "p99": 20.7,
       "shift": -0.97
      },
      {
       "day": "2026-12-25",
-      "value": 20.8,
+      "value": 21.6,
       "p95": 19.6,
       "p99": 20.7,
       "shift": -0.97
      },
      {
       "day": "2026-12-26",
-      "value": 21.1,
+      "value": 21.4,
+      "p95": 19.6,
+      "p99": 20.7,
+      "shift": -0.98
+     },
+     {
+      "day": "2026-12-27",
+      "value": 21.3,
       "p95": 19.6,
       "p99": 20.7,
       "shift": -0.98
      }
     ],
-    "peak": 21.1,
+    "peak": 21.6,
     "severe": true,
     "placeId": "kathmandu-np",
     "geonameId": 1283240,
     "bias": {
-     "tmax": 1.58,
-     "dew": -0.46,
+     "tmax": 1.56,
+     "dew": -0.56,
      "rainRatio": 1,
-     "windRatio": 1.37,
+     "windRatio": 1.36,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0.8,
      "value": 0.65,
-     "day": "2026-12-16"
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-rain-kabul-af-2026-12-20",
+   "id": "model-heat-chittagong-bd-2026-12-25",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually hot days",
+   "title": "Unusually hot days forecast for Chittagong, 25 Dec to 27 Dec",
+   "hazardLabel": "Unusually hot days",
+   "country": "Bangladesh",
+   "admin1": "Chittagong",
+   "region": "Chittagong, Bangladesh",
+   "lat": 22.3384,
+   "lon": 91.8317,
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-25T00:00:00Z",
+   "targetEnd": "2026-12-27T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers days 5 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -0.7 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row, and its 99th on at least one. That line is moved down 0.2 °C for the cooling this place's record shows since its middle year. 25 Dec: 26.7 °C against this place's 1-in-20-day level of 26.5 °C. 26 Dec: 27.7 °C against this place's 1-in-20-day level of 26.5 °C. 27 Dec: 27.4 °C against this place's 1-in-20-day level of 26.4 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Chittagong, Bangladesh, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Chittagong on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "heat",
+    "days": [
+     {
+      "day": "2026-12-25",
+      "value": 26.7,
+      "p95": 26.5,
+      "p99": 27.5,
+      "shift": -0.2
+     },
+     {
+      "day": "2026-12-26",
+      "value": 27.7,
+      "p95": 26.5,
+      "p99": 27.4,
+      "shift": -0.2
+     },
+     {
+      "day": "2026-12-27",
+      "value": 27.4,
+      "p95": 26.4,
+      "p99": 27.4,
+      "shift": -0.2
+     }
+    ],
+    "peak": 27.7,
+    "severe": true,
+    "placeId": "chittagong-bd",
+    "geonameId": 1205733,
+    "bias": {
+     "tmax": -0.74,
+     "dew": 1.8,
+     "rainRatio": 1,
+     "windRatio": 1.37,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0,
+     "value": 0.42,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-fire-riyadh-sa-2026-12-26",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "High fire-weather index",
+   "title": "High fire-weather index forecast for Riyadh, 26 Dec to 27 Dec",
+   "hazardLabel": "High fire-weather index",
+   "country": "Saudi Arabia",
+   "admin1": "Riyadh Region",
+   "region": "Riyadh, Riyadh Region, Saudi Arabia",
+   "lat": 24.6877,
+   "lon": 46.7219,
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-26T00:00:00Z",
+   "targetEnd": "2026-12-27T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers days 6 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 66% of the days it flagged crossed the line (2% of days did anyway) and it flagged 39% of the days that crossed. Days beyond 5 ahead were not tested. The fire test forecast only the last day, an easier test than this forecast. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. The Fire Weather Index, computed from the last 60 days of measured weather and the corrected forecast, reaches the \"very high\" class and this place's 95th percentile for the month on 2 days in a row. Fire also needs fuel and a spark, which no weather index can see. 26 Dec: index 65.5 (very extreme) against this place's 1-in-20-day level of 64.6. 27 Dec: index 69.7 (very extreme) against this place's 1-in-20-day level of 64.6.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Riyadh, Riyadh Region, Saudi Arabia, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the Fire Weather Index NASA POWER measured for the grid cell around Riyadh on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "fire",
+    "days": [
+     {
+      "day": "2026-12-26",
+      "value": 65.5,
+      "p95": 64.56,
+      "level": "very extreme"
+     },
+     {
+      "day": "2026-12-27",
+      "value": 69.7,
+      "p95": 64.56,
+      "level": "very extreme"
+     }
+    ],
+    "peak": 69.7,
+    "severe": true,
+    "placeId": "riyadh-sa",
+    "geonameId": 108410,
+    "bias": {
+     "tmax": -1.1,
+     "dew": 1.6,
+     "rainRatio": 1,
+     "windRatio": 1.85,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0.2,
+     "value": 0.08,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-rain-brisbane-au-2026-12-21",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually heavy rain",
-   "title": "Unusually heavy rain forecast for Kabul, 20 Dec",
+   "title": "Unusually heavy rain forecast for Brisbane, 21 Dec",
    "hazardLabel": "Unusually heavy rain",
-   "country": "Afghanistan",
-   "admin1": "Kabul",
-   "region": "Kabul, Afghanistan",
-   "lat": 34.5281,
-   "lon": 69.1723,
+   "country": "Australia",
+   "admin1": "Queensland",
+   "region": "Brisbane, Queensland, Australia",
+   "lat": -27.4679,
+   "lon": 153.0281,
    "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-20T00:00:00Z",
-   "targetEnd": "2026-12-20T23:59:59Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-21T00:00:00Z",
+   "targetEnd": "2026-12-21T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
    "confidence": "This forecast covers day 1 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 0.93 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 20% of the same month in 1996-2025 when last measured (16 Dec). 20 Dec: 10.5 mm (10.5 mm over three days) against this place's 1-in-100-day level of 10.28 mm in a day and 22.97 mm over three days.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Kabul, Afghanistan, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Kabul on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 0.90 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 10% of the same month in 1996-2025 when last measured (17 Dec). 21 Dec: 47.1 mm (72.6 mm over three days) against this place's 1-in-100-day level of 38.02 mm in a day and 72.21 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Brisbane, Queensland, Australia, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Brisbane on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "rain",
     "days": [
      {
-      "day": "2026-12-20",
-      "value": 10.5,
-      "threeDay": 10.5,
-      "p99": 10.28,
-      "p99x3": 22.97
+      "day": "2026-12-21",
+      "value": 47.1,
+      "threeDay": 72.6,
+      "p99": 38.02,
+      "p99x3": 72.21
      }
     ],
-    "peak": 10.5,
+    "peak": 47.1,
     "severe": false,
-    "placeId": "kabul-af",
-    "geonameId": 1138958,
+    "placeId": "brisbane-au",
+    "geonameId": 2174003,
     "bias": {
-     "tmax": 0.86,
-     "dew": 3.45,
-     "rainRatio": 0.93,
-     "windRatio": 1.42,
+     "tmax": 0.74,
+     "dew": 0.44,
+     "rainRatio": 0.9,
+     "windRatio": 1.73,
      "overlapDays": 21
     },
     "soil": {
-     "percentile": 0.2,
-     "value": 0.33,
-     "day": "2026-12-16"
-    }
-   }
-  },
-  {
-   "id": "model-rain-sydney-au-2026-12-24",
-   "source": "Predict Natural Disasters · forecast model",
-   "sourceType": "forecast",
-   "type": "Unusually heavy rain",
-   "title": "Unusually heavy rain forecast for Sydney, 24 Dec",
-   "hazardLabel": "Unusually heavy rain",
-   "country": "Australia",
-   "admin1": "New South Wales",
-   "region": "Sydney, New South Wales, Australia",
-   "lat": -33.8678,
-   "lon": 151.2073,
-   "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-24T00:00:00Z",
-   "targetEnd": "2026-12-24T23:59:59Z",
-   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
-   "forecast": true,
-   "forecastKind": "model-advance",
-   "forecastScope": "regional",
-   "precision": "regional",
-   "confidence": "This forecast covers day 5 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 23% of the days it flagged crossed the line (2% of days did anyway) and it flagged 18% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.32 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 50% of the same month in 1996-2025 when last measured (16 Dec). 24 Dec: 33.5 mm (36.2 mm over three days) against this place's 1-in-100-day level of 23 mm in a day and 50.02 mm over three days.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Sydney, New South Wales, Australia, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Sydney on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
-   "sourceUrl": "/accuracy",
-   "model": {
-    "hazard": "rain",
-    "days": [
-     {
-      "day": "2026-12-24",
-      "value": 33.5,
-      "threeDay": 36.2,
-      "p99": 23,
-      "p99x3": 50.02
-     }
-    ],
-    "peak": 33.5,
-    "severe": false,
-    "placeId": "sydney-au",
-    "geonameId": 2147714,
-    "bias": {
-     "tmax": 1.28,
-     "dew": -0.93,
-     "rainRatio": 1.32,
-     "windRatio": 1.22,
-     "overlapDays": 21
-    },
-    "soil": {
-     "percentile": 0.5,
-     "value": 0.42,
-     "day": "2026-12-16"
-    }
-   }
-  },
-  {
-   "id": "model-rain-sydney-au-2026-12-26",
-   "source": "Predict Natural Disasters · forecast model",
-   "sourceType": "forecast",
-   "type": "Unusually heavy rain",
-   "title": "Unusually heavy rain forecast for Sydney, 26 Dec",
-   "hazardLabel": "Unusually heavy rain",
-   "country": "Australia",
-   "admin1": "New South Wales",
-   "region": "Sydney, New South Wales, Australia",
-   "lat": -33.8678,
-   "lon": 151.2073,
-   "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-26T00:00:00Z",
-   "targetEnd": "2026-12-26T23:59:59Z",
-   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
-   "forecast": true,
-   "forecastKind": "model-advance",
-   "forecastScope": "regional",
-   "precision": "regional",
-   "confidence": "This forecast covers day 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 23% of the days it flagged crossed the line (2% of days did anyway) and it flagged 18% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.32 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 50% of the same month in 1996-2025 when last measured (16 Dec). 26 Dec: 15.8 mm (60.2 mm over three days) against this place's 1-in-100-day level of 23 mm in a day and 50.02 mm over three days.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Sydney, New South Wales, Australia, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Sydney on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
-   "sourceUrl": "/accuracy",
-   "model": {
-    "hazard": "rain",
-    "days": [
-     {
-      "day": "2026-12-26",
-      "value": 15.8,
-      "threeDay": 60.2,
-      "p99": 23,
-      "p99x3": 50.02
-     }
-    ],
-    "peak": 15.8,
-    "severe": false,
-    "placeId": "sydney-au",
-    "geonameId": 2147714,
-    "bias": {
-     "tmax": 1.28,
-     "dew": -0.93,
-     "rainRatio": 1.32,
-     "windRatio": 1.22,
-     "overlapDays": 21
-    },
-    "soil": {
-     "percentile": 0.5,
-     "value": 0.42,
-     "day": "2026-12-16"
+     "percentile": 0.1,
+     "value": 0.41,
+     "day": "2026-12-17"
     }
    }
   },
@@ -634,8 +586,8 @@
    "lat": -37.814,
    "lon": 144.9633,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-21T00:00:00Z",
    "targetEnd": "2026-12-22T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -643,9 +595,9 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 2 to 3 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 1.7 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 0.3 °C for the warming this place's record shows since its middle year. 21 Dec: 34.4 °C against this place's 1-in-20-day level of 34.2 °C. 22 Dec: 37.4 °C against this place's 1-in-20-day level of 34.2 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Melbourne, Victoria, Australia, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 1 to 2 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 1.5 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 0.3 °C for the warming this place's record shows since its middle year. 21 Dec: 35.9 °C against this place's 1-in-20-day level of 34.2 °C. 22 Dec: 37.7 °C against this place's 1-in-20-day level of 34.2 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Melbourne, Victoria, Australia, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Melbourne on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -653,52 +605,108 @@
     "days": [
      {
       "day": "2026-12-21",
-      "value": 34.4,
+      "value": 35.9,
       "p95": 34.2,
       "p99": 37,
       "shift": 0.33
      },
      {
       "day": "2026-12-22",
-      "value": 37.4,
+      "value": 37.7,
       "p95": 34.2,
       "p99": 37.1,
       "shift": 0.33
      }
     ],
-    "peak": 37.4,
+    "peak": 37.7,
     "severe": true,
     "placeId": "melbourne-au",
     "geonameId": 2158177,
     "bias": {
-     "tmax": 1.75,
-     "dew": -0.53,
-     "rainRatio": 1.88,
-     "windRatio": 1.47,
+     "tmax": 1.55,
+     "dew": -0.69,
+     "rainRatio": 2,
+     "windRatio": 1.45,
      "overlapDays": 21
     },
     "soil": {
-     "percentile": 0.1,
-     "value": 0.37,
-     "day": "2026-12-16"
+     "percentile": 0,
+     "value": 0.36,
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-adelaide-au-2026-12-21",
+   "id": "model-rain-melbourne-au-2026-12-22",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
-   "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Adelaide, 21 Dec to 22 Dec",
-   "hazardLabel": "Unusually hot days",
+   "type": "Unusually heavy rain",
+   "title": "Unusually heavy rain forecast for Melbourne, 22 Dec",
+   "hazardLabel": "Unusually heavy rain",
+   "country": "Australia",
+   "admin1": "Victoria",
+   "region": "Melbourne, Victoria, Australia",
+   "lat": -37.814,
+   "lon": 144.9633,
+   "alert": "Moderate",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-22T00:00:00Z",
+   "targetEnd": "2026-12-22T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers day 2 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 2.00 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 0% of the same month in 1996-2025 when last measured (17 Dec). 22 Dec: 28 mm (28 mm over three days) against this place's 1-in-100-day level of 22.03 mm in a day and 48.84 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Melbourne, Victoria, Australia, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Melbourne on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "rain",
+    "days": [
+     {
+      "day": "2026-12-22",
+      "value": 28,
+      "threeDay": 28,
+      "p99": 22.03,
+      "p99x3": 48.84
+     }
+    ],
+    "peak": 28,
+    "severe": false,
+    "placeId": "melbourne-au",
+    "geonameId": 2158177,
+    "bias": {
+     "tmax": 1.55,
+     "dew": -0.69,
+     "rainRatio": 2,
+     "windRatio": 1.45,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0,
+     "value": 0.36,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-fire-adelaide-au-2026-12-21",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "High fire-weather index",
+   "title": "High fire-weather index forecast for Adelaide, 21 Dec to 22 Dec",
+   "hazardLabel": "High fire-weather index",
    "country": "Australia",
    "admin1": "South Australia",
    "region": "Adelaide, South Australia, Australia",
    "lat": -34.9287,
    "lon": 138.5986,
-   "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-21T00:00:00Z",
    "targetEnd": "2026-12-22T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -706,107 +714,42 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 2 to 3 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -1.5 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved up 0.6 °C for the warming this place's record shows since its middle year. 21 Dec: 39 °C against this place's 1-in-20-day level of 38.6 °C. 22 Dec: 38.8 °C against this place's 1-in-20-day level of 38.7 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Adelaide, South Australia, Australia, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Adelaide on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "confidence": "This forecast covers days 1 to 2 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 59% of the days it flagged crossed the line (2% of days did anyway) and it flagged 38% of the days that crossed. The fire test forecast only the last day, an easier test than this forecast. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. The Fire Weather Index, computed from the last 60 days of measured weather and the corrected forecast, reaches the \"very high\" class and this place's 95th percentile for the month on 2 days in a row. Fire also needs fuel and a spark, which no weather index can see. 21 Dec: index 74.4 (very extreme) against this place's 1-in-20-day level of 70.7. 22 Dec: index 76.7 (very extreme) against this place's 1-in-20-day level of 70.7.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Adelaide, South Australia, Australia, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the Fire Weather Index NASA POWER measured for the grid cell around Adelaide on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
-    "hazard": "heat",
+    "hazard": "fire",
     "days": [
      {
       "day": "2026-12-21",
-      "value": 39,
-      "p95": 38.6,
-      "p99": 41.3,
-      "shift": 0.59
+      "value": 74.4,
+      "p95": 70.65,
+      "level": "very extreme"
      },
      {
       "day": "2026-12-22",
-      "value": 38.8,
-      "p95": 38.7,
-      "p99": 41.4,
-      "shift": 0.59
+      "value": 76.7,
+      "p95": 70.65,
+      "level": "very extreme"
      }
     ],
-    "peak": 39,
-    "severe": false,
+    "peak": 76.7,
+    "severe": true,
     "placeId": "adelaide-au",
     "geonameId": 2078025,
     "bias": {
-     "tmax": -1.54,
-     "dew": -0.06,
+     "tmax": -1.45,
+     "dew": -0.05,
      "rainRatio": 1,
-     "windRatio": 1.32,
+     "windRatio": 1.33,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0,
-     "value": 0.09,
-     "day": "2026-12-16"
-    }
-   }
-  },
-  {
-   "id": "model-heat-cairo-eg-2026-12-24",
-   "source": "Predict Natural Disasters · forecast model",
-   "sourceType": "forecast",
-   "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Cairo, 24 Dec to 25 Dec",
-   "hazardLabel": "Unusually hot days",
-   "country": "Egypt",
-   "admin1": "Cairo Governorate",
-   "region": "Cairo, Cairo Governorate, Egypt",
-   "lat": 30.0626,
-   "lon": 31.2497,
-   "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-24T00:00:00Z",
-   "targetEnd": "2026-12-25T23:59:59Z",
-   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
-   "forecast": true,
-   "forecastKind": "model-advance",
-   "forecastScope": "regional",
-   "precision": "regional",
-   "confidence": "This forecast covers days 5 to 6 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.5 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved up 0.3 °C for the warming this place's record shows since its middle year. 24 Dec: 27.2 °C against this place's 1-in-20-day level of 25.2 °C. 25 Dec: 26.9 °C against this place's 1-in-20-day level of 25.1 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Cairo, Cairo Governorate, Egypt, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Cairo on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
-   "sourceUrl": "/accuracy",
-   "model": {
-    "hazard": "heat",
-    "days": [
-     {
-      "day": "2026-12-24",
-      "value": 27.2,
-      "p95": 25.2,
-      "p99": 27.6,
-      "shift": 0.28
-     },
-     {
-      "day": "2026-12-25",
-      "value": 26.9,
-      "p95": 25.1,
-      "p99": 27.5,
-      "shift": 0.28
-     }
-    ],
-    "peak": 27.2,
-    "severe": false,
-    "placeId": "cairo-eg",
-    "geonameId": 360630,
-    "bias": {
-     "tmax": 0.51,
-     "dew": 1.72,
-     "rainRatio": 1,
-     "windRatio": 1.95,
-     "overlapDays": 21
-    },
-    "soil": {
-     "percentile": 0.5,
-     "value": 0.24,
-     "day": "2026-12-16"
+     "value": 0.1,
+     "day": "2026-12-17"
     }
    }
   },
@@ -823,8 +766,8 @@
    "lat": 15.5518,
    "lon": 32.5324,
    "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-24T00:00:00Z",
    "targetEnd": "2026-12-25T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -832,9 +775,9 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 5 to 6 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -0.9 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved down 0.4 °C for the cooling this place's record shows since its middle year. 24 Dec: 35.8 °C against this place's 1-in-20-day level of 35.2 °C. 25 Dec: 35.9 °C against this place's 1-in-20-day level of 35.2 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Khartoum, Khartoum State, Sudan, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 4 to 5 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -1.0 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved down 0.4 °C for the cooling this place's record shows since its middle year. 24 Dec: 35.8 °C against this place's 1-in-20-day level of 35.2 °C. 25 Dec: 35.8 °C against this place's 1-in-20-day level of 35.2 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Khartoum, Khartoum State, Sudan, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Khartoum on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -849,106 +792,36 @@
      },
      {
       "day": "2026-12-25",
-      "value": 35.9,
+      "value": 35.8,
       "p95": 35.2,
       "p99": 36.4,
       "shift": -0.4
      }
     ],
-    "peak": 35.9,
+    "peak": 35.8,
     "severe": false,
     "placeId": "khartoum-sd",
     "geonameId": 379252,
     "bias": {
-     "tmax": -0.87,
-     "dew": 3.23,
+     "tmax": -0.97,
+     "dew": 3.33,
      "rainRatio": 1,
-     "windRatio": 1.87,
+     "windRatio": 1.86,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0.4,
      "value": 0.11,
-     "day": "2026-12-16"
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-kinshasa-cd-2026-12-21",
+   "id": "model-heat-mogadishu-so-2026-12-21",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Kinshasa, 21 Dec to 23 Dec",
-   "hazardLabel": "Unusually hot days",
-   "country": "Democratic Republic of Congo",
-   "admin1": "Kinshasa City",
-   "region": "Kinshasa, Kinshasa City, Democratic Republic of Congo",
-   "lat": -4.3276,
-   "lon": 15.3136,
-   "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-21T00:00:00Z",
-   "targetEnd": "2026-12-23T23:59:59Z",
-   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
-   "forecast": true,
-   "forecastKind": "model-advance",
-   "forecastScope": "regional",
-   "precision": "regional",
-   "confidence": "This forecast covers days 2 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.2 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row, and its 99th on at least one. That line is moved down 0.3 °C for the cooling this place's record shows since its middle year. 21 Dec: 29.9 °C against this place's 1-in-20-day level of 29.5 °C. 22 Dec: 30.4 °C against this place's 1-in-20-day level of 29.5 °C. 23 Dec: 30.3 °C against this place's 1-in-20-day level of 29.6 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Kinshasa, Kinshasa City, Democratic Republic of Congo, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Kinshasa on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
-   "sourceUrl": "/accuracy",
-   "model": {
-    "hazard": "heat",
-    "days": [
-     {
-      "day": "2026-12-21",
-      "value": 29.9,
-      "p95": 29.5,
-      "p99": 30,
-      "shift": -0.29
-     },
-     {
-      "day": "2026-12-22",
-      "value": 30.4,
-      "p95": 29.5,
-      "p99": 30,
-      "shift": -0.29
-     },
-     {
-      "day": "2026-12-23",
-      "value": 30.3,
-      "p95": 29.6,
-      "p99": 30,
-      "shift": -0.29
-     }
-    ],
-    "peak": 30.4,
-    "severe": true,
-    "placeId": "kinshasa-cd",
-    "geonameId": 2314302,
-    "bias": {
-     "tmax": 0.17,
-     "dew": 1.15,
-     "rainRatio": 0.73,
-     "windRatio": 1.28,
-     "overlapDays": 21
-    },
-    "soil": {
-     "percentile": 0.4,
-     "value": 0.64,
-     "day": "2026-12-16"
-    }
-   }
-  },
-  {
-   "id": "model-heat-mogadishu-so-2026-12-20",
-   "source": "Predict Natural Disasters · forecast model",
-   "sourceType": "forecast",
-   "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Mogadishu, 20 Dec to 23 Dec",
+   "title": "Unusually hot days forecast for Mogadishu, 21 Dec to 23 Dec",
    "hazardLabel": "Unusually hot days",
    "country": "Somalia",
    "admin1": "Banaadir",
@@ -956,130 +829,200 @@
    "lat": 2.0371,
    "lon": 45.3438,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-20T00:00:00Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-21T00:00:00Z",
    "targetEnd": "2026-12-23T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 1 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 2.3 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 4 days in a row, and its 99th on at least one. That line is moved up 0.3 °C for the warming this place's record shows since its middle year. 20 Dec: 30.6 °C against this place's 1-in-20-day level of 30 °C. 21 Dec: 32.3 °C against this place's 1-in-20-day level of 30 °C. 22 Dec: 31.3 °C against this place's 1-in-20-day level of 30 °C. 23 Dec: 30.5 °C against this place's 1-in-20-day level of 30 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Mogadishu, Banaadir, Somalia, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 1 to 3 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 2.3 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row, and its 99th on at least one. That line is moved up 0.3 °C for the warming this place's record shows since its middle year. 21 Dec: 31.6 °C against this place's 1-in-20-day level of 30 °C. 22 Dec: 31.1 °C against this place's 1-in-20-day level of 30 °C. 23 Dec: 31.1 °C against this place's 1-in-20-day level of 30 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Mogadishu, Banaadir, Somalia, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Mogadishu on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "heat",
     "days": [
      {
-      "day": "2026-12-20",
-      "value": 30.6,
-      "p95": 30,
-      "p99": 30.5,
-      "shift": 0.29
-     },
-     {
       "day": "2026-12-21",
-      "value": 32.3,
+      "value": 31.6,
       "p95": 30,
       "p99": 30.5,
       "shift": 0.29
      },
      {
       "day": "2026-12-22",
-      "value": 31.3,
+      "value": 31.1,
       "p95": 30,
       "p99": 30.5,
       "shift": 0.29
      },
      {
       "day": "2026-12-23",
-      "value": 30.5,
+      "value": 31.1,
       "p95": 30,
       "p99": 30.5,
       "shift": 0.29
      }
     ],
-    "peak": 32.3,
+    "peak": 31.6,
     "severe": true,
     "placeId": "mogadishu-so",
     "geonameId": 53654,
     "bias": {
-     "tmax": 2.26,
-     "dew": -0.99,
-     "rainRatio": 0.74,
+     "tmax": 2.32,
+     "dew": -1.02,
+     "rainRatio": 0.83,
      "windRatio": 1.38,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0.8,
      "value": 0.4,
-     "day": "2026-12-16"
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-accra-gh-2026-12-22",
+   "id": "model-heat-mogadishu-so-2026-12-25",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Accra, 22 Dec to 23 Dec",
+   "title": "Unusually hot days forecast for Mogadishu, 25 Dec to 27 Dec",
    "hazardLabel": "Unusually hot days",
-   "country": "Ghana",
-   "admin1": "Greater Accra Region",
-   "region": "Accra, Greater Accra Region, Ghana",
-   "lat": 5.556,
-   "lon": -0.1969,
+   "country": "Somalia",
+   "admin1": "Banaadir",
+   "region": "Mogadishu, Banaadir, Somalia",
+   "lat": 2.0371,
+   "lon": 45.3438,
    "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-22T00:00:00Z",
-   "targetEnd": "2026-12-23T23:59:59Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-25T00:00:00Z",
+   "targetEnd": "2026-12-27T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 3 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 2.3 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved up 0.2 °C for the warming this place's record shows since its middle year. 22 Dec: 31.6 °C against this place's 1-in-20-day level of 31.4 °C. 23 Dec: 31.7 °C against this place's 1-in-20-day level of 31.4 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Accra, Greater Accra Region, Ghana, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Accra on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "confidence": "This forecast covers days 5 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 2.3 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row. That line is moved up 0.3 °C for the warming this place's record shows since its middle year. 25 Dec: 30.2 °C against this place's 1-in-20-day level of 30 °C. 26 Dec: 30.2 °C against this place's 1-in-20-day level of 29.9 °C. 27 Dec: 30 °C against this place's 1-in-20-day level of 29.9 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Mogadishu, Banaadir, Somalia, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Mogadishu on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "heat",
+    "days": [
+     {
+      "day": "2026-12-25",
+      "value": 30.2,
+      "p95": 30,
+      "p99": 30.5,
+      "shift": 0.29
+     },
+     {
+      "day": "2026-12-26",
+      "value": 30.2,
+      "p95": 29.9,
+      "p99": 30.4,
+      "shift": 0.29
+     },
+     {
+      "day": "2026-12-27",
+      "value": 30,
+      "p95": 29.9,
+      "p99": 30.4,
+      "shift": 0.29
+     }
+    ],
+    "peak": 30.2,
+    "severe": false,
+    "placeId": "mogadishu-so",
+    "geonameId": 53654,
+    "bias": {
+     "tmax": 2.32,
+     "dew": -1.02,
+     "rainRatio": 0.83,
+     "windRatio": 1.38,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0.8,
+     "value": 0.4,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-heat-kinshasa-cd-2026-12-22",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually hot days",
+   "title": "Unusually hot days forecast for Kinshasa, 22 Dec to 24 Dec",
+   "hazardLabel": "Unusually hot days",
+   "country": "Democratic Republic of Congo",
+   "admin1": "Kinshasa City",
+   "region": "Kinshasa, Kinshasa City, Democratic Republic of Congo",
+   "lat": -4.3276,
+   "lon": 15.3136,
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-22T00:00:00Z",
+   "targetEnd": "2026-12-24T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers days 2 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.2 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row, and its 99th on at least one. That line is moved down 0.3 °C for the cooling this place's record shows since its middle year. 22 Dec: 29.8 °C against this place's 1-in-20-day level of 29.5 °C. 23 Dec: 31.2 °C against this place's 1-in-20-day level of 29.6 °C. 24 Dec: 29.6 °C against this place's 1-in-20-day level of 29.6 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Kinshasa, Kinshasa City, Democratic Republic of Congo, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Kinshasa on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "heat",
     "days": [
      {
       "day": "2026-12-22",
-      "value": 31.6,
-      "p95": 31.4,
-      "p99": 31.8,
-      "shift": 0.18
+      "value": 29.8,
+      "p95": 29.5,
+      "p99": 30,
+      "shift": -0.29
      },
      {
       "day": "2026-12-23",
-      "value": 31.7,
-      "p95": 31.4,
-      "p99": 31.9,
-      "shift": 0.18
+      "value": 31.2,
+      "p95": 29.6,
+      "p99": 30,
+      "shift": -0.29
+     },
+     {
+      "day": "2026-12-24",
+      "value": 29.6,
+      "p95": 29.6,
+      "p99": 30,
+      "shift": -0.29
      }
     ],
-    "peak": 31.7,
-    "severe": false,
-    "placeId": "accra-gh",
-    "geonameId": 2306104,
+    "peak": 31.2,
+    "severe": true,
+    "placeId": "kinshasa-cd",
+    "geonameId": 2314302,
     "bias": {
-     "tmax": 2.29,
-     "dew": -0.59,
-     "rainRatio": 1.1,
-     "windRatio": 1.1,
+     "tmax": 0.18,
+     "dew": 1.24,
+     "rainRatio": 0.79,
+     "windRatio": 1.28,
      "overlapDays": 21
     },
     "soil": {
-     "percentile": 0,
-     "value": 0.6,
-     "day": "2026-12-16"
+     "percentile": 0.4,
+     "value": 0.63,
+     "day": "2026-12-17"
     }
    }
   },
@@ -1096,8 +1039,8 @@
    "lat": 6.4541,
    "lon": 3.3947,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-21T00:00:00Z",
    "targetEnd": "2026-12-23T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -1105,9 +1048,9 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 2 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.5 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row, and its 99th on at least one. That line is moved up 0.2 °C for the warming this place's record shows since its middle year. 21 Dec: 31.4 °C against this place's 1-in-20-day level of 30.9 °C. 22 Dec: 31.8 °C against this place's 1-in-20-day level of 31 °C. 23 Dec: 31.1 °C against this place's 1-in-20-day level of 31 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Lagos, Nigeria, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 1 to 3 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.5 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row, and its 99th on at least one. That line is moved up 0.2 °C for the warming this place's record shows since its middle year. 21 Dec: 31 °C against this place's 1-in-20-day level of 30.9 °C. 22 Dec: 31.6 °C against this place's 1-in-20-day level of 31 °C. 23 Dec: 31.3 °C against this place's 1-in-20-day level of 31 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Lagos, Nigeria, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Lagos on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -1115,21 +1058,84 @@
     "days": [
      {
       "day": "2026-12-21",
-      "value": 31.4,
+      "value": 31,
       "p95": 30.9,
       "p99": 31.2,
       "shift": 0.17
      },
      {
       "day": "2026-12-22",
-      "value": 31.8,
+      "value": 31.6,
       "p95": 31,
       "p99": 31.3,
       "shift": 0.17
      },
      {
       "day": "2026-12-23",
-      "value": 31.1,
+      "value": 31.3,
+      "p95": 31,
+      "p99": 31.3,
+      "shift": 0.17
+     }
+    ],
+    "peak": 31.6,
+    "severe": true,
+    "placeId": "lagos-ng",
+    "geonameId": 2332459,
+    "bias": {
+     "tmax": 0.5,
+     "dew": 0.59,
+     "rainRatio": 0.5,
+     "windRatio": 0.84,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0,
+     "value": 0.37,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-heat-lagos-ng-2026-12-26",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually hot days",
+   "title": "Unusually hot days forecast for Lagos, 26 Dec to 27 Dec",
+   "hazardLabel": "Unusually hot days",
+   "country": "Nigeria",
+   "admin1": "Lagos",
+   "region": "Lagos, Nigeria",
+   "lat": 6.4541,
+   "lon": 3.3947,
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-26T00:00:00Z",
+   "targetEnd": "2026-12-27T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers days 6 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.5 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 0.2 °C for the warming this place's record shows since its middle year. 26 Dec: 31.2 °C against this place's 1-in-20-day level of 31 °C. 27 Dec: 31.8 °C against this place's 1-in-20-day level of 31 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Lagos, Nigeria, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Lagos on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "heat",
+    "days": [
+     {
+      "day": "2026-12-26",
+      "value": 31.2,
+      "p95": 31,
+      "p99": 31.3,
+      "shift": 0.17
+     },
+     {
+      "day": "2026-12-27",
+      "value": 31.8,
       "p95": 31,
       "p99": 31.3,
       "shift": 0.17
@@ -1140,8 +1146,8 @@
     "placeId": "lagos-ng",
     "geonameId": 2332459,
     "bias": {
-     "tmax": 0.48,
-     "dew": 0.5,
+     "tmax": 0.5,
+     "dew": 0.59,
      "rainRatio": 0.5,
      "windRatio": 0.84,
      "overlapDays": 21
@@ -1149,16 +1155,16 @@
     "soil": {
      "percentile": 0,
      "value": 0.37,
-     "day": "2026-12-16"
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-rain-rome-it-2026-12-20",
+   "id": "model-rain-rome-it-2026-12-21",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually heavy rain",
-   "title": "Unusually heavy rain forecast for Rome, 20 Dec to 21 Dec",
+   "title": "Unusually heavy rain forecast for Rome, 21 Dec",
    "hazardLabel": "Unusually heavy rain",
    "country": "Italy",
    "admin1": "Lazio",
@@ -1166,71 +1172,8 @@
    "lat": 41.8919,
    "lon": 12.5113,
    "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-20T00:00:00Z",
-   "targetEnd": "2026-12-21T23:59:59Z",
-   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
-   "forecast": true,
-   "forecastKind": "model-advance",
-   "forecastScope": "regional",
-   "precision": "regional",
-   "confidence": "This forecast covers days 1 to 2 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.00 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 10% of the same month in 1996-2025 when last measured (16 Dec). 20 Dec: 39.6 mm (73.4 mm over three days) against this place's 1-in-100-day level of 30.64 mm in a day and 60.99 mm over three days. 21 Dec: 6.8 mm (72.4 mm over three days) against this place's 1-in-100-day level of 30.64 mm in a day and 60.99 mm over three days.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Rome, Lazio, Italy, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Rome on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
-   "sourceUrl": "/accuracy",
-   "model": {
-    "hazard": "rain",
-    "days": [
-     {
-      "day": "2026-12-20",
-      "value": 39.6,
-      "threeDay": 73.4,
-      "p99": 30.64,
-      "p99x3": 60.99
-     },
-     {
-      "day": "2026-12-21",
-      "value": 6.8,
-      "threeDay": 72.4,
-      "p99": 30.64,
-      "p99x3": 60.99
-     }
-    ],
-    "peak": 39.6,
-    "severe": false,
-    "placeId": "rome-it",
-    "geonameId": 3169070,
-    "bias": {
-     "tmax": 0.22,
-     "dew": -1.57,
-     "rainRatio": 1,
-     "windRatio": 2,
-     "overlapDays": 21
-    },
-    "soil": {
-     "percentile": 0.1,
-     "value": 0.63,
-     "day": "2026-12-16"
-    }
-   }
-  },
-  {
-   "id": "model-rain-maputo-mz-2026-12-21",
-   "source": "Predict Natural Disasters · forecast model",
-   "sourceType": "forecast",
-   "type": "Unusually heavy rain",
-   "title": "Unusually heavy rain forecast for Maputo, 21 Dec",
-   "hazardLabel": "Unusually heavy rain",
-   "country": "Mozambique",
-   "admin1": "Cidade de Maputo",
-   "region": "Maputo, Cidade de Maputo, Mozambique",
-   "lat": -25.9655,
-   "lon": 32.5832,
-   "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-21T00:00:00Z",
    "targetEnd": "2026-12-21T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -1238,46 +1181,46 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers day 2 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.20 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 0% of the same month in 1996-2025 when last measured (16 Dec). 21 Dec: 55 mm (75.8 mm over three days) against this place's 1-in-100-day level of 36.06 mm in a day and 70.34 mm over three days.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Maputo, Cidade de Maputo, Mozambique, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Maputo on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "confidence": "This forecast covers day 1 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.00 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 10% of the same month in 1996-2025 when last measured (17 Dec). 21 Dec: 12 mm (65.1 mm over three days) against this place's 1-in-100-day level of 30.64 mm in a day and 60.99 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Rome, Lazio, Italy, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Rome on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "rain",
     "days": [
      {
       "day": "2026-12-21",
-      "value": 55,
-      "threeDay": 75.8,
-      "p99": 36.06,
-      "p99x3": 70.34
+      "value": 12,
+      "threeDay": 65.1,
+      "p99": 30.64,
+      "p99x3": 60.99
      }
     ],
-    "peak": 55,
+    "peak": 12,
     "severe": false,
-    "placeId": "maputo-mz",
-    "geonameId": 1040652,
+    "placeId": "rome-it",
+    "geonameId": 3169070,
     "bias": {
-     "tmax": -2.19,
-     "dew": 0.54,
-     "rainRatio": 1.2,
-     "windRatio": 1.37,
+     "tmax": 0.27,
+     "dew": -1.61,
+     "rainRatio": 1,
+     "windRatio": 2,
      "overlapDays": 21
     },
     "soil": {
-     "percentile": 0,
-     "value": 0.28,
-     "day": "2026-12-16"
+     "percentile": 0.1,
+     "value": 0.63,
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-lisbon-pt-2026-12-22",
+   "id": "model-heat-lisbon-pt-2026-12-25",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Lisbon, 22 Dec to 26 Dec",
+   "title": "Unusually hot days forecast for Lisbon, 25 Dec to 26 Dec",
    "hazardLabel": "Unusually hot days",
    "country": "Portugal",
    "admin1": "Lisbon District",
@@ -1285,54 +1228,33 @@
    "lat": 38.7251,
    "lon": -9.1498,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-22T00:00:00Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-25T00:00:00Z",
    "targetEnd": "2026-12-26T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 3 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed; at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -0.7 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 5 days in a row, and its 99th on at least one. That line is moved up 0.2 °C for the warming this place's record shows since its middle year. 22 Dec: 18.2 °C against this place's 1-in-20-day level of 17.5 °C. 23 Dec: 19.1 °C against this place's 1-in-20-day level of 17.5 °C. 24 Dec: 17.8 °C against this place's 1-in-20-day level of 17.4 °C. 25 Dec: 17.7 °C against this place's 1-in-20-day level of 17.4 °C. 26 Dec: 18 °C against this place's 1-in-20-day level of 17.4 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Lisbon, Lisbon District, Portugal, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 5 to 6 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -0.7 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 0.2 °C for the warming this place's record shows since its middle year. 25 Dec: 17.4 °C against this place's 1-in-20-day level of 17.4 °C. 26 Dec: 19.1 °C against this place's 1-in-20-day level of 17.4 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Lisbon, Lisbon District, Portugal, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Lisbon on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "heat",
     "days": [
      {
-      "day": "2026-12-22",
-      "value": 18.2,
-      "p95": 17.5,
-      "p99": 18.2,
-      "shift": 0.22
-     },
-     {
-      "day": "2026-12-23",
-      "value": 19.1,
-      "p95": 17.5,
-      "p99": 18.1,
-      "shift": 0.22
-     },
-     {
-      "day": "2026-12-24",
-      "value": 17.8,
-      "p95": 17.4,
-      "p99": 18.1,
-      "shift": 0.22
-     },
-     {
       "day": "2026-12-25",
-      "value": 17.7,
+      "value": 17.4,
       "p95": 17.4,
       "p99": 18,
       "shift": 0.22
      },
      {
       "day": "2026-12-26",
-      "value": 18,
+      "value": 19.1,
       "p95": 17.4,
       "p99": 18,
       "shift": 0.22
@@ -1343,16 +1265,16 @@
     "placeId": "lisbon-pt",
     "geonameId": 2267057,
     "bias": {
-     "tmax": -0.67,
-     "dew": -1.01,
-     "rainRatio": 0.56,
+     "tmax": -0.74,
+     "dew": -0.96,
+     "rainRatio": 0.6,
      "windRatio": 2,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0,
      "value": 0.57,
-     "day": "2026-12-16"
+     "day": "2026-12-17"
     }
    }
   },
@@ -1369,8 +1291,8 @@
    "lat": 48.8534,
    "lon": 2.3488,
    "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-21T00:00:00Z",
    "targetEnd": "2026-12-21T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -1378,9 +1300,9 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers day 2 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.53 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 20% of the same month in 1996-2025 when last measured (16 Dec). 21 Dec: 8.8 mm (30.5 mm over three days) against this place's 1-in-100-day level of 16.62 mm in a day and 30.38 mm over three days.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Paris, Île-de-France Region, France, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers day 1 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.61 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 40% of the same month in 1996-2025 when last measured (17 Dec). 21 Dec: 5.6 mm (35.5 mm over three days) against this place's 1-in-100-day level of 16.62 mm in a day and 30.38 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Paris, Île-de-France Region, France, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Paris on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -1388,99 +1310,190 @@
     "days": [
      {
       "day": "2026-12-21",
-      "value": 8.8,
-      "threeDay": 30.5,
+      "value": 5.6,
+      "threeDay": 35.5,
       "p99": 16.62,
       "p99x3": 30.38
      }
     ],
-    "peak": 8.8,
+    "peak": 5.6,
     "severe": false,
     "placeId": "paris-fr",
     "geonameId": 2988507,
     "bias": {
-     "tmax": 1.53,
-     "dew": 0.98,
-     "rainRatio": 1.53,
+     "tmax": 1.6,
+     "dew": 0.88,
+     "rainRatio": 1.61,
      "windRatio": 1.71,
      "overlapDays": 21
     },
     "soil": {
-     "percentile": 0.2,
-     "value": 0.56,
-     "day": "2026-12-16"
+     "percentile": 0.4,
+     "value": 0.58,
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-kyiv-ua-2026-12-21",
+   "id": "model-heat-berlin-de-2026-12-25",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Kyiv, 21 Dec to 22 Dec",
+   "title": "Unusually hot days forecast for Berlin, 25 Dec to 27 Dec",
    "hazardLabel": "Unusually hot days",
-   "country": "Ukraine",
-   "admin1": "Kyiv City",
-   "region": "Kyiv, Kyiv City, Ukraine",
-   "lat": 50.4547,
-   "lon": 30.5238,
-   "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-21T00:00:00Z",
-   "targetEnd": "2026-12-22T23:59:59Z",
+   "country": "Germany",
+   "admin1": "State of Berlin",
+   "region": "Berlin, State of Berlin, Germany",
+   "lat": 52.5244,
+   "lon": 13.4105,
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-25T00:00:00Z",
+   "targetEnd": "2026-12-27T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 2 to 3 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.6 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved up 1.4 °C for the warming this place's record shows since its middle year. 21 Dec: 6.2 °C against this place's 1-in-20-day level of 6 °C. 22 Dec: 7 °C against this place's 1-in-20-day level of 5.9 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Kyiv, Kyiv City, Ukraine, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Kyiv on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "confidence": "This forecast covers days 5 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.8 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row, and its 99th on at least one. That line is moved up 1.1 °C for the warming this place's record shows since its middle year. 25 Dec: 11.5 °C against this place's 1-in-20-day level of 10 °C. 26 Dec: 13.1 °C against this place's 1-in-20-day level of 9.9 °C. 27 Dec: 10.5 °C against this place's 1-in-20-day level of 9.9 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Berlin, State of Berlin, Germany, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Berlin on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "heat",
     "days": [
      {
-      "day": "2026-12-21",
-      "value": 6.2,
-      "p95": 6,
-      "p99": 8.9,
-      "shift": 1.4
+      "day": "2026-12-25",
+      "value": 11.5,
+      "p95": 10,
+      "p99": 12,
+      "shift": 1.13
      },
      {
-      "day": "2026-12-22",
-      "value": 7,
-      "p95": 5.9,
-      "p99": 8.8,
-      "shift": 1.4
+      "day": "2026-12-26",
+      "value": 13.1,
+      "p95": 9.9,
+      "p99": 12,
+      "shift": 1.13
+     },
+     {
+      "day": "2026-12-27",
+      "value": 10.5,
+      "p95": 9.9,
+      "p99": 12,
+      "shift": 1.13
      }
     ],
-    "peak": 7,
-    "severe": false,
-    "placeId": "kyiv-ua",
-    "geonameId": 703448,
+    "peak": 13.1,
+    "severe": true,
+    "placeId": "berlin-de",
+    "geonameId": 2950159,
     "bias": {
-     "tmax": 0.58,
-     "dew": 0.03,
-     "rainRatio": 1.1,
-     "windRatio": 1.95,
+     "tmax": 0.8,
+     "dew": 0.08,
+     "rainRatio": 1.3,
+     "windRatio": 1.46,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0,
-     "value": 0.48,
-     "day": "2026-12-16"
+     "value": 0.52,
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-bucharest-ro-2026-12-20",
+   "id": "model-rain-berlin-de-2026-12-24",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually heavy rain",
+   "title": "Unusually heavy rain forecast for Berlin, 24 Dec to 28 Dec",
+   "hazardLabel": "Unusually heavy rain",
+   "country": "Germany",
+   "admin1": "State of Berlin",
+   "region": "Berlin, State of Berlin, Germany",
+   "lat": 52.5244,
+   "lon": 13.4105,
+   "alert": "Moderate",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-24T00:00:00Z",
+   "targetEnd": "2026-12-28T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers days 4 to 8 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 23% of the days it flagged crossed the line (2% of days did anyway) and it flagged 18% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.30 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 0% of the same month in 1996-2025 when last measured (17 Dec). 24 Dec: 15.4 mm (16.5 mm over three days) against this place's 1-in-100-day level of 10.06 mm in a day and 20.33 mm over three days. 25 Dec: 10.4 mm (26.9 mm over three days) against this place's 1-in-100-day level of 10.06 mm in a day and 20.33 mm over three days. 26 Dec: 0.4 mm (26.1 mm over three days) against this place's 1-in-100-day level of 10.06 mm in a day and 20.33 mm over three days. 27 Dec: 17.5 mm (28.3 mm over three days) against this place's 1-in-100-day level of 10.06 mm in a day and 20.33 mm over three days. 28 Dec: 19 mm (36.9 mm over three days) against this place's 1-in-100-day level of 10.06 mm in a day and 20.33 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Berlin, State of Berlin, Germany, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Berlin on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "rain",
+    "days": [
+     {
+      "day": "2026-12-24",
+      "value": 15.4,
+      "threeDay": 16.5,
+      "p99": 10.06,
+      "p99x3": 20.33
+     },
+     {
+      "day": "2026-12-25",
+      "value": 10.4,
+      "threeDay": 26.9,
+      "p99": 10.06,
+      "p99x3": 20.33
+     },
+     {
+      "day": "2026-12-26",
+      "value": 0.4,
+      "threeDay": 26.1,
+      "p99": 10.06,
+      "p99x3": 20.33
+     },
+     {
+      "day": "2026-12-27",
+      "value": 17.5,
+      "threeDay": 28.3,
+      "p99": 10.06,
+      "p99x3": 20.33
+     },
+     {
+      "day": "2026-12-28",
+      "value": 19,
+      "threeDay": 36.9,
+      "p99": 10.06,
+      "p99x3": 20.33
+     }
+    ],
+    "peak": 19,
+    "severe": false,
+    "placeId": "berlin-de",
+    "geonameId": 2950159,
+    "bias": {
+     "tmax": 0.8,
+     "dew": 0.08,
+     "rainRatio": 1.3,
+     "windRatio": 1.46,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0,
+     "value": 0.52,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-heat-bucharest-ro-2026-12-21",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Bucharest, 20 Dec to 22 Dec",
+   "title": "Unusually hot days forecast for Bucharest, 21 Dec to 22 Dec",
    "hazardLabel": "Unusually hot days",
    "country": "Romania",
    "admin1": "Bucharest",
@@ -1488,60 +1501,170 @@
    "lat": 44.4323,
    "lon": 26.1063,
    "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-20T00:00:00Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-21T00:00:00Z",
    "targetEnd": "2026-12-22T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 1 to 3 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -0.3 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row. That line is moved up 1.4 °C for the warming this place's record shows since its middle year. 20 Dec: 15 °C against this place's 1-in-20-day level of 13.7 °C. 21 Dec: 15.2 °C against this place's 1-in-20-day level of 13.6 °C. 22 Dec: 14.2 °C against this place's 1-in-20-day level of 13.5 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Bucharest, Romania, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 1 to 2 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -0.1 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved up 1.4 °C for the warming this place's record shows since its middle year. 21 Dec: 14 °C against this place's 1-in-20-day level of 13.6 °C. 22 Dec: 13.7 °C against this place's 1-in-20-day level of 13.5 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Bucharest, Romania, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Bucharest on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "heat",
     "days": [
      {
-      "day": "2026-12-20",
-      "value": 15,
-      "p95": 13.7,
-      "p99": 16.3,
-      "shift": 1.35
-     },
-     {
       "day": "2026-12-21",
-      "value": 15.2,
+      "value": 14,
       "p95": 13.6,
       "p99": 16.2,
       "shift": 1.35
      },
      {
       "day": "2026-12-22",
-      "value": 14.2,
+      "value": 13.7,
       "p95": 13.5,
       "p99": 16.1,
       "shift": 1.35
      }
     ],
-    "peak": 15.2,
+    "peak": 14,
     "severe": false,
     "placeId": "bucharest-ro",
     "geonameId": 683506,
     "bias": {
-     "tmax": -0.25,
-     "dew": -0.18,
-     "rainRatio": 1,
-     "windRatio": 1.89,
+     "tmax": -0.09,
+     "dew": -0.13,
+     "rainRatio": 0.98,
+     "windRatio": 1.9,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0.5,
      "value": 0.58,
-     "day": "2026-12-16"
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-rain-warsaw-pl-2026-12-22",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually heavy rain",
+   "title": "Unusually heavy rain forecast for Warsaw, 22 Dec",
+   "hazardLabel": "Unusually heavy rain",
+   "country": "Poland",
+   "admin1": "Mazovia",
+   "region": "Warsaw, Mazovia, Poland",
+   "lat": 52.2298,
+   "lon": 21.0118,
+   "alert": "Moderate",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-22T00:00:00Z",
+   "targetEnd": "2026-12-22T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers day 2 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 0.88 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 0% of the same month in 1996-2025 when last measured (17 Dec). 22 Dec: 11.5 mm (14.2 mm over three days) against this place's 1-in-100-day level of 10.91 mm in a day and 23.81 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Warsaw, Mazovia, Poland, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Warsaw on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "rain",
+    "days": [
+     {
+      "day": "2026-12-22",
+      "value": 11.5,
+      "threeDay": 14.2,
+      "p99": 10.91,
+      "p99x3": 23.81
+     }
+    ],
+    "peak": 11.5,
+    "severe": false,
+    "placeId": "warsaw-pl",
+    "geonameId": 756135,
+    "bias": {
+     "tmax": 1.57,
+     "dew": 0.96,
+     "rainRatio": 0.88,
+     "windRatio": 1.32,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0,
+     "value": 0.48,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-fire-dallas-us-2026-12-25",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "High fire-weather index",
+   "title": "High fire-weather index forecast for Dallas, 25 Dec to 26 Dec",
+   "hazardLabel": "High fire-weather index",
+   "country": "United States",
+   "admin1": "Texas",
+   "region": "Dallas, Texas, United States",
+   "lat": 32.7831,
+   "lon": -96.8067,
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-25T00:00:00Z",
+   "targetEnd": "2026-12-26T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers days 5 to 6 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 66% of the days it flagged crossed the line (2% of days did anyway) and it flagged 39% of the days that crossed. Days beyond 5 ahead were not tested. The fire test forecast only the last day, an easier test than this forecast. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. The Fire Weather Index, computed from the last 60 days of measured weather and the corrected forecast, reaches the \"very high\" class and this place's 95th percentile for the month on 2 days in a row. Fire also needs fuel and a spark, which no weather index can see. 25 Dec: index 41.1 (extreme) against this place's 1-in-20-day level of 34.2. 26 Dec: index 40.8 (extreme) against this place's 1-in-20-day level of 34.2.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Dallas, Texas, United States, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the Fire Weather Index NASA POWER measured for the grid cell around Dallas on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "fire",
+    "days": [
+     {
+      "day": "2026-12-25",
+      "value": 41.1,
+      "p95": 34.16,
+      "level": "extreme"
+     },
+     {
+      "day": "2026-12-26",
+      "value": 40.8,
+      "p95": 34.16,
+      "level": "extreme"
+     }
+    ],
+    "peak": 41.1,
+    "severe": true,
+    "placeId": "dallas-us",
+    "geonameId": 4684888,
+    "bias": {
+     "tmax": 2.06,
+     "dew": 0.19,
+     "rainRatio": 0.75,
+     "windRatio": 1.7,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0,
+     "value": 0.46,
+     "day": "2026-12-17"
     }
    }
   },
@@ -1558,8 +1681,8 @@
    "lat": 29.9547,
    "lon": -90.0751,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-22T00:00:00Z",
    "targetEnd": "2026-12-23T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -1567,9 +1690,9 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 3 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.7 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 0.5 °C for the warming this place's record shows since its middle year. 22 Dec: 23.1 °C against this place's 1-in-20-day level of 22.8 °C. 23 Dec: 24.3 °C against this place's 1-in-20-day level of 22.7 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for New Orleans, Louisiana, United States, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 2 to 3 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.8 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 0.5 °C for the warming this place's record shows since its middle year. 22 Dec: 23.4 °C against this place's 1-in-20-day level of 22.8 °C. 23 Dec: 24.7 °C against this place's 1-in-20-day level of 22.7 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for New Orleans, Louisiana, United States, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around New Orleans on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -1577,160 +1700,34 @@
     "days": [
      {
       "day": "2026-12-22",
-      "value": 23.1,
+      "value": 23.4,
       "p95": 22.8,
       "p99": 24.1,
       "shift": 0.54
      },
      {
       "day": "2026-12-23",
-      "value": 24.3,
+      "value": 24.7,
       "p95": 22.7,
       "p99": 24.1,
       "shift": 0.54
      }
     ],
-    "peak": 24.3,
+    "peak": 24.7,
     "severe": true,
     "placeId": "new-orleans-us",
     "geonameId": 4335045,
     "bias": {
-     "tmax": 0.66,
-     "dew": -0.77,
+     "tmax": 0.77,
+     "dew": -0.92,
      "rainRatio": 1.4,
-     "windRatio": 1.48,
+     "windRatio": 1.47,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0,
-     "value": 0.62,
-     "day": "2026-12-16"
-    }
-   }
-  },
-  {
-   "id": "model-heat-new-york-us-2026-12-24",
-   "source": "Predict Natural Disasters · forecast model",
-   "sourceType": "forecast",
-   "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for New York, 24 Dec to 25 Dec",
-   "hazardLabel": "Unusually hot days",
-   "country": "United States",
-   "admin1": "New York",
-   "region": "New York, United States",
-   "lat": 40.7143,
-   "lon": -74.006,
-   "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-24T00:00:00Z",
-   "targetEnd": "2026-12-25T23:59:59Z",
-   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
-   "forecast": true,
-   "forecastKind": "model-advance",
-   "forecastScope": "regional",
-   "precision": "regional",
-   "confidence": "This forecast covers days 5 to 6 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.7 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved up 0.6 °C for the warming this place's record shows since its middle year. 24 Dec: 13.5 °C against this place's 1-in-20-day level of 12.9 °C. 25 Dec: 13.5 °C against this place's 1-in-20-day level of 12.8 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for New York, United States, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around New York on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
-   "sourceUrl": "/accuracy",
-   "model": {
-    "hazard": "heat",
-    "days": [
-     {
-      "day": "2026-12-24",
-      "value": 13.5,
-      "p95": 12.9,
-      "p99": 14.9,
-      "shift": 0.56
-     },
-     {
-      "day": "2026-12-25",
-      "value": 13.5,
-      "p95": 12.8,
-      "p99": 14.8,
-      "shift": 0.56
-     }
-    ],
-    "peak": 13.5,
-    "severe": false,
-    "placeId": "new-york-us",
-    "geonameId": 5128581,
-    "bias": {
-     "tmax": 0.71,
-     "dew": -3.33,
-     "rainRatio": 1.26,
-     "windRatio": 1.72,
-     "overlapDays": 21
-    },
-    "soil": {
-     "percentile": 0.6,
-     "value": 0.75,
-     "day": "2026-12-16"
-    }
-   }
-  },
-  {
-   "id": "model-heat-chicago-us-2026-12-22",
-   "source": "Predict Natural Disasters · forecast model",
-   "sourceType": "forecast",
-   "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Chicago, 22 Dec to 23 Dec",
-   "hazardLabel": "Unusually hot days",
-   "country": "United States",
-   "admin1": "Illinois",
-   "region": "Chicago, Illinois, United States",
-   "lat": 41.85,
-   "lon": -87.65,
-   "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-22T00:00:00Z",
-   "targetEnd": "2026-12-23T23:59:59Z",
-   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
-   "forecast": true,
-   "forecastKind": "model-advance",
-   "forecastScope": "regional",
-   "precision": "regional",
-   "confidence": "This forecast covers days 3 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.5 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 0.6 °C for the warming this place's record shows since its middle year. 22 Dec: 11.7 °C against this place's 1-in-20-day level of 9.1 °C. 23 Dec: 12.9 °C against this place's 1-in-20-day level of 9 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Chicago, Illinois, United States, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Chicago on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
-   "sourceUrl": "/accuracy",
-   "model": {
-    "hazard": "heat",
-    "days": [
-     {
-      "day": "2026-12-22",
-      "value": 11.7,
-      "p95": 9.1,
-      "p99": 11.6,
-      "shift": 0.56
-     },
-     {
-      "day": "2026-12-23",
-      "value": 12.9,
-      "p95": 9,
-      "p99": 11.5,
-      "shift": 0.56
-     }
-    ],
-    "peak": 12.9,
-    "severe": true,
-    "placeId": "chicago-us",
-    "geonameId": 4887398,
-    "bias": {
-     "tmax": 0.54,
-     "dew": -1.52,
-     "rainRatio": 1.19,
-     "windRatio": 1.81,
-     "overlapDays": 21
-    },
-    "soil": {
-     "percentile": 0,
-     "value": 0.65,
-     "day": "2026-12-16"
+     "value": 0.6,
+     "day": "2026-12-17"
     }
    }
   },
@@ -1747,8 +1744,8 @@
    "lat": 43.7064,
    "lon": -79.3986,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-23T00:00:00Z",
    "targetEnd": "2026-12-24T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -1756,9 +1753,9 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 4 to 5 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -0.1 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 1.3 °C for the warming this place's record shows since its middle year. 23 Dec: 10.6 °C against this place's 1-in-20-day level of 8.7 °C. 24 Dec: 11.2 °C against this place's 1-in-20-day level of 8.6 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Toronto, Ontario, Canada, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 3 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -0.1 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 1.3 °C for the warming this place's record shows since its middle year. 23 Dec: 9.7 °C against this place's 1-in-20-day level of 8.7 °C. 24 Dec: 14.4 °C against this place's 1-in-20-day level of 8.6 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Toronto, Ontario, Canada, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Toronto on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -1766,34 +1763,34 @@
     "days": [
      {
       "day": "2026-12-23",
-      "value": 10.6,
+      "value": 9.7,
       "p95": 8.7,
       "p99": 11.1,
       "shift": 1.27
      },
      {
       "day": "2026-12-24",
-      "value": 11.2,
+      "value": 14.4,
       "p95": 8.6,
       "p99": 11,
       "shift": 1.28
      }
     ],
-    "peak": 11.2,
+    "peak": 14.4,
     "severe": true,
     "placeId": "toronto-ca",
     "geonameId": 6167865,
     "bias": {
-     "tmax": -0.07,
-     "dew": -1.57,
-     "rainRatio": 1.02,
-     "windRatio": 1.79,
+     "tmax": -0.13,
+     "dew": -1.41,
+     "rainRatio": 0.91,
+     "windRatio": 1.8,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0.1,
-     "value": 0.57,
-     "day": "2026-12-16"
+     "value": 0.56,
+     "day": "2026-12-17"
     }
    }
   },
@@ -1802,7 +1799,7 @@
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually heavy rain",
-   "title": "Unusually heavy rain forecast for Toronto, 24 Dec to 26 Dec",
+   "title": "Unusually heavy rain forecast for Toronto, 24 Dec to 25 Dec",
    "hazardLabel": "Unusually heavy rain",
    "country": "Canada",
    "admin1": "Ontario",
@@ -1810,18 +1807,18 @@
    "lat": 43.7064,
    "lon": -79.3986,
    "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-24T00:00:00Z",
-   "targetEnd": "2026-12-26T23:59:59Z",
+   "targetEnd": "2026-12-25T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 5 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 23% of the days it flagged crossed the line (2% of days did anyway) and it flagged 18% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.02 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 10% of the same month in 1996-2025 when last measured (16 Dec). 24 Dec: 31.1 mm (39.7 mm over three days) against this place's 1-in-100-day level of 13.09 mm in a day and 26.04 mm over three days. 25 Dec: 0 mm (39.7 mm over three days) against this place's 1-in-100-day level of 13.09 mm in a day and 26.04 mm over three days. 26 Dec: 0 mm (31.1 mm over three days) against this place's 1-in-100-day level of 13.09 mm in a day and 26.04 mm over three days.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Toronto, Ontario, Canada, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 4 to 5 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 23% of the days it flagged crossed the line (2% of days did anyway) and it flagged 18% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 0.91 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 10% of the same month in 1996-2025 when last measured (17 Dec). 24 Dec: 19.1 mm (28.1 mm over three days) against this place's 1-in-100-day level of 13.09 mm in a day and 26.04 mm over three days. 25 Dec: 0 mm (28.1 mm over three days) against this place's 1-in-100-day level of 13.09 mm in a day and 26.04 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Toronto, Ontario, Canada, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Toronto on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -1829,41 +1826,279 @@
     "days": [
      {
       "day": "2026-12-24",
-      "value": 31.1,
-      "threeDay": 39.7,
+      "value": 19.1,
+      "threeDay": 28.1,
       "p99": 13.09,
       "p99x3": 26.04
      },
      {
       "day": "2026-12-25",
       "value": 0,
-      "threeDay": 39.7,
-      "p99": 13.09,
-      "p99x3": 26.04
-     },
-     {
-      "day": "2026-12-26",
-      "value": 0,
-      "threeDay": 31.1,
+      "threeDay": 28.1,
       "p99": 13.09,
       "p99x3": 26.04
      }
     ],
-    "peak": 31.1,
+    "peak": 19.1,
     "severe": false,
     "placeId": "toronto-ca",
     "geonameId": 6167865,
     "bias": {
-     "tmax": -0.07,
-     "dew": -1.57,
-     "rainRatio": 1.02,
-     "windRatio": 1.79,
+     "tmax": -0.13,
+     "dew": -1.41,
+     "rainRatio": 0.91,
+     "windRatio": 1.8,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0.1,
-     "value": 0.57,
-     "day": "2026-12-16"
+     "value": 0.56,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-heat-new-york-us-2026-12-24",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually hot days",
+   "title": "Unusually hot days forecast for New York, 24 Dec to 25 Dec",
+   "hazardLabel": "Unusually hot days",
+   "country": "United States",
+   "admin1": "New York",
+   "region": "New York, United States",
+   "lat": 40.7143,
+   "lon": -74.006,
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-24T00:00:00Z",
+   "targetEnd": "2026-12-25T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers days 4 to 5 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 1.0 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 0.6 °C for the warming this place's record shows since its middle year. 24 Dec: 14.9 °C against this place's 1-in-20-day level of 12.9 °C. 25 Dec: 12.8 °C against this place's 1-in-20-day level of 12.8 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for New York, United States, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around New York on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "heat",
+    "days": [
+     {
+      "day": "2026-12-24",
+      "value": 14.9,
+      "p95": 12.9,
+      "p99": 14.9,
+      "shift": 0.56
+     },
+     {
+      "day": "2026-12-25",
+      "value": 12.8,
+      "p95": 12.8,
+      "p99": 14.8,
+      "shift": 0.56
+     }
+    ],
+    "peak": 14.9,
+    "severe": true,
+    "placeId": "new-york-us",
+    "geonameId": 5128581,
+    "bias": {
+     "tmax": 0.97,
+     "dew": -3.32,
+     "rainRatio": 0.88,
+     "windRatio": 1.71,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0.2,
+     "value": 0.67,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-rain-new-york-us-2026-12-24",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually heavy rain",
+   "title": "Unusually heavy rain forecast for New York, 24 Dec",
+   "hazardLabel": "Unusually heavy rain",
+   "country": "United States",
+   "admin1": "New York",
+   "region": "New York, United States",
+   "lat": 40.7143,
+   "lon": -74.006,
+   "alert": "Moderate",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-24T00:00:00Z",
+   "targetEnd": "2026-12-24T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers day 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 0.88 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 20% of the same month in 1996-2025 when last measured (17 Dec). 24 Dec: 42.2 mm (42.2 mm over three days) against this place's 1-in-100-day level of 40.52 mm in a day and 66.36 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for New York, United States, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around New York on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "rain",
+    "days": [
+     {
+      "day": "2026-12-24",
+      "value": 42.2,
+      "threeDay": 42.2,
+      "p99": 40.52,
+      "p99x3": 66.36
+     }
+    ],
+    "peak": 42.2,
+    "severe": false,
+    "placeId": "new-york-us",
+    "geonameId": 5128581,
+    "bias": {
+     "tmax": 0.97,
+     "dew": -3.32,
+     "rainRatio": 0.88,
+     "windRatio": 1.71,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0.2,
+     "value": 0.67,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-heat-chicago-us-2026-12-22",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually hot days",
+   "title": "Unusually hot days forecast for Chicago, 22 Dec to 24 Dec",
+   "hazardLabel": "Unusually hot days",
+   "country": "United States",
+   "admin1": "Illinois",
+   "region": "Chicago, Illinois, United States",
+   "lat": 41.85,
+   "lon": -87.65,
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-22T00:00:00Z",
+   "targetEnd": "2026-12-24T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers days 2 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.5 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row, and its 99th on at least one. That line is moved up 0.6 °C for the warming this place's record shows since its middle year. 22 Dec: 11.2 °C against this place's 1-in-20-day level of 9.1 °C. 23 Dec: 13.1 °C against this place's 1-in-20-day level of 9 °C. 24 Dec: 11.9 °C against this place's 1-in-20-day level of 8.8 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Chicago, Illinois, United States, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Chicago on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "heat",
+    "days": [
+     {
+      "day": "2026-12-22",
+      "value": 11.2,
+      "p95": 9.1,
+      "p99": 11.6,
+      "shift": 0.56
+     },
+     {
+      "day": "2026-12-23",
+      "value": 13.1,
+      "p95": 9,
+      "p99": 11.5,
+      "shift": 0.56
+     },
+     {
+      "day": "2026-12-24",
+      "value": 11.9,
+      "p95": 8.8,
+      "p99": 11.4,
+      "shift": 0.56
+     }
+    ],
+    "peak": 13.1,
+    "severe": true,
+    "placeId": "chicago-us",
+    "geonameId": 4887398,
+    "bias": {
+     "tmax": 0.52,
+     "dew": -1.63,
+     "rainRatio": 1.09,
+     "windRatio": 1.82,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0,
+     "value": 0.67,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-rain-chicago-us-2026-12-23",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually heavy rain",
+   "title": "Unusually heavy rain forecast for Chicago, 23 Dec",
+   "hazardLabel": "Unusually heavy rain",
+   "country": "United States",
+   "admin1": "Illinois",
+   "region": "Chicago, Illinois, United States",
+   "lat": 41.85,
+   "lon": -87.65,
+   "alert": "Moderate",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-23T00:00:00Z",
+   "targetEnd": "2026-12-23T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers day 3 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.09 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 0% of the same month in 1996-2025 when last measured (17 Dec). 23 Dec: 28.7 mm (29 mm over three days) against this place's 1-in-100-day level of 23.01 mm in a day and 37.58 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Chicago, Illinois, United States, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Chicago on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "rain",
+    "days": [
+     {
+      "day": "2026-12-23",
+      "value": 28.7,
+      "threeDay": 29,
+      "p99": 23.01,
+      "p99x3": 37.58
+     }
+    ],
+    "peak": 28.7,
+    "severe": false,
+    "placeId": "chicago-us",
+    "geonameId": 4887398,
+    "bias": {
+     "tmax": 0.52,
+     "dew": -1.63,
+     "rainRatio": 1.09,
+     "windRatio": 1.82,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0,
+     "value": 0.67,
+     "day": "2026-12-17"
     }
    }
   },
@@ -1880,8 +2115,8 @@
    "lat": 25.7743,
    "lon": -80.1937,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-23T00:00:00Z",
    "targetEnd": "2026-12-24T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -1889,9 +2124,9 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 4 to 5 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -0.1 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 0.6 °C for the warming this place's record shows since its middle year. 23 Dec: 27.2 °C against this place's 1-in-20-day level of 26.8 °C. 24 Dec: 27.7 °C against this place's 1-in-20-day level of 26.8 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Miami, Florida, United States, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 3 to 4 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by -0.1 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row, and its 99th on at least one. That line is moved up 0.6 °C for the warming this place's record shows since its middle year. 23 Dec: 26.8 °C against this place's 1-in-20-day level of 26.8 °C. 24 Dec: 27.7 °C against this place's 1-in-20-day level of 26.8 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Miami, Florida, United States, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Miami on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -1899,7 +2134,7 @@
     "days": [
      {
       "day": "2026-12-23",
-      "value": 27.2,
+      "value": 26.8,
       "p95": 26.8,
       "p99": 27.4,
       "shift": 0.62
@@ -1917,172 +2152,221 @@
     "placeId": "miami-us",
     "geonameId": 4164138,
     "bias": {
-     "tmax": -0.06,
-     "dew": -1.81,
-     "rainRatio": 0.99,
-     "windRatio": 1.66,
+     "tmax": -0.1,
+     "dew": -1.82,
+     "rainRatio": 0.95,
+     "windRatio": 1.65,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0.9,
      "value": 0.82,
-     "day": "2026-12-16"
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-port-au-prince-ht-2026-12-24",
+   "id": "model-rain-miami-us-2026-12-23",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
-   "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Port-au-Prince, 24 Dec to 26 Dec",
-   "hazardLabel": "Unusually hot days",
-   "country": "Haiti",
-   "admin1": "Ouest",
-   "region": "Port-au-Prince, Ouest, Haiti",
-   "lat": 18.5435,
-   "lon": -72.3388,
+   "type": "Unusually heavy rain",
+   "title": "Unusually heavy rain forecast for Miami, 23 Dec",
+   "hazardLabel": "Unusually heavy rain",
+   "country": "United States",
+   "admin1": "Florida",
+   "region": "Miami, Florida, United States",
+   "lat": 25.7743,
+   "lon": -80.1937,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-24T00:00:00Z",
-   "targetEnd": "2026-12-26T23:59:59Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-23T00:00:00Z",
+   "targetEnd": "2026-12-23T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 5 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 2.2 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row, and its 99th on at least one. 24 Dec: 32.3 °C against this place's 1-in-20-day level of 31.7 °C. 25 Dec: 31.8 °C against this place's 1-in-20-day level of 31.7 °C. 26 Dec: 31.7 °C against this place's 1-in-20-day level of 31.7 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Port-au-Prince, Ouest, Haiti, 1996-2025. Bias measured over 21 shared days.",
-   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Port-au-Prince on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "confidence": "This forecast covers day 3 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 0.95 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 90% of the same month in 1996-2025 when last measured (17 Dec), so more of the rain is likely to run off. 23 Dec: 25.6 mm (27.8 mm over three days) against this place's 1-in-100-day level of 25.4 mm in a day and 50.25 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Miami, Florida, United States, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Miami on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
-    "hazard": "heat",
+    "hazard": "rain",
     "days": [
      {
-      "day": "2026-12-24",
-      "value": 32.3,
-      "p95": 31.7,
-      "p99": 32.1,
-      "shift": 0.02
-     },
-     {
-      "day": "2026-12-25",
-      "value": 31.8,
-      "p95": 31.7,
-      "p99": 32.1,
-      "shift": 0.02
-     },
-     {
-      "day": "2026-12-26",
-      "value": 31.7,
-      "p95": 31.7,
-      "p99": 32,
-      "shift": 0.02
+      "day": "2026-12-23",
+      "value": 25.6,
+      "threeDay": 27.8,
+      "p99": 25.4,
+      "p99x3": 50.25
      }
     ],
-    "peak": 32.3,
+    "peak": 25.6,
     "severe": true,
-    "placeId": "port-au-prince-ht",
-    "geonameId": 3718426,
+    "placeId": "miami-us",
+    "geonameId": 4164138,
     "bias": {
-     "tmax": 2.17,
-     "dew": -0.64,
-     "rainRatio": 1,
-     "windRatio": 0.71,
+     "tmax": -0.1,
+     "dew": -1.82,
+     "rainRatio": 0.95,
+     "windRatio": 1.65,
      "overlapDays": 21
     },
     "soil": {
-     "percentile": 0.2,
-     "value": 0.27,
-     "day": "2026-12-16"
+     "percentile": 0.9,
+     "value": 0.82,
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-rain-vancouver-island-ca-2026-12-24",
+   "id": "model-rain-vancouver-island-ca-2026-12-23",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually heavy rain",
-   "title": "Unusually heavy rain forecast for Vancouver Island, 24 Dec to 27 Dec",
+   "title": "Unusually heavy rain forecast for Vancouver Island, 23 Dec to 26 Dec",
    "hazardLabel": "Unusually heavy rain",
    "country": "Canada",
    "admin1": "British Columbia",
    "region": "Vancouver Island, British Columbia, Canada",
    "lat": 49.6506,
    "lon": -125.4494,
-   "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-24T00:00:00Z",
-   "targetEnd": "2026-12-27T23:59:59Z",
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-23T00:00:00Z",
+   "targetEnd": "2026-12-26T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 5 to 8 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 23% of the days it flagged crossed the line (2% of days did anyway) and it flagged 18% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.29 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 70% of the same month in 1996-2025 when last measured (16 Dec). 24 Dec: 88.1 mm (112.9 mm over three days) against this place's 1-in-100-day level of 47.93 mm in a day and 101.31 mm over three days. 25 Dec: 82.8 mm (195.8 mm over three days) against this place's 1-in-100-day level of 47.93 mm in a day and 101.31 mm over three days. 26 Dec: 85.3 mm (256.2 mm over three days) against this place's 1-in-100-day level of 47.93 mm in a day and 101.31 mm over three days. 27 Dec: 100.1 mm (268.2 mm over three days) against this place's 1-in-100-day level of 47.93 mm in a day and 101.31 mm over three days.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Vancouver Island, British Columbia, Canada, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 3 to 6 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 30% of the days it flagged crossed the line (2% of days did anyway) and it flagged 28% of the days that crossed; at 5 days ahead, 23% of the days it flagged crossed the line (2% of days did anyway) and it flagged 18% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.96 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 80% of the same month in 1996-2025 when last measured (17 Dec), so more of the rain is likely to run off. 23 Dec: 71.2 mm (71.2 mm over three days) against this place's 1-in-100-day level of 47.93 mm in a day and 101.31 mm over three days. 24 Dec: 100.8 mm (172 mm over three days) against this place's 1-in-100-day level of 47.93 mm in a day and 101.31 mm over three days. 25 Dec: 15.3 mm (187.3 mm over three days) against this place's 1-in-100-day level of 47.93 mm in a day and 101.31 mm over three days. 26 Dec: 1.2 mm (117.2 mm over three days) against this place's 1-in-100-day level of 47.93 mm in a day and 101.31 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Vancouver Island, British Columbia, Canada, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Vancouver Island on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "rain",
     "days": [
      {
+      "day": "2026-12-23",
+      "value": 71.2,
+      "threeDay": 71.2,
+      "p99": 47.93,
+      "p99x3": 101.31
+     },
+     {
       "day": "2026-12-24",
-      "value": 88.1,
-      "threeDay": 112.9,
+      "value": 100.8,
+      "threeDay": 172,
       "p99": 47.93,
       "p99x3": 101.31
      },
      {
       "day": "2026-12-25",
-      "value": 82.8,
-      "threeDay": 195.8,
+      "value": 15.3,
+      "threeDay": 187.3,
       "p99": 47.93,
       "p99x3": 101.31
      },
      {
       "day": "2026-12-26",
-      "value": 85.3,
-      "threeDay": 256.2,
-      "p99": 47.93,
-      "p99x3": 101.31
-     },
-     {
-      "day": "2026-12-27",
-      "value": 100.1,
-      "threeDay": 268.2,
+      "value": 1.2,
+      "threeDay": 117.2,
       "p99": 47.93,
       "p99x3": 101.31
      }
     ],
-    "peak": 100.1,
-    "severe": false,
+    "peak": 100.8,
+    "severe": true,
     "placeId": "vancouver-island-ca",
     "geonameId": 6173336,
     "bias": {
-     "tmax": -2.61,
-     "dew": -3.84,
-     "rainRatio": 1.29,
+     "tmax": -2.45,
+     "dew": -3.83,
+     "rainRatio": 1.96,
      "windRatio": 0.5,
      "overlapDays": 21
     },
     "soil": {
-     "percentile": 0.7,
-     "value": 0.79,
-     "day": "2026-12-16"
+     "percentile": 0.8,
+     "value": 0.82,
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-sao-paulo-br-2026-12-24",
+   "id": "model-heat-mexico-city-mx-2026-12-22",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for São Paulo, 24 Dec to 26 Dec",
+   "title": "Unusually hot days forecast for Mexico City, 22 Dec to 23 Dec",
+   "hazardLabel": "Unusually hot days",
+   "country": "Mexico",
+   "admin1": "Mexico City",
+   "region": "Mexico City, Mexico",
+   "lat": 19.4285,
+   "lon": -99.1277,
+   "alert": "Moderate",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-22T00:00:00Z",
+   "targetEnd": "2026-12-23T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers days 2 to 3 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 1.9 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 2 days in a row. That line is moved up 0.6 °C for the warming this place's record shows since its middle year. 22 Dec: 23 °C against this place's 1-in-20-day level of 22.6 °C. 23 Dec: 23 °C against this place's 1-in-20-day level of 22.6 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Mexico City, Mexico, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Mexico City on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "heat",
+    "days": [
+     {
+      "day": "2026-12-22",
+      "value": 23,
+      "p95": 22.6,
+      "p99": 23.5,
+      "shift": 0.61
+     },
+     {
+      "day": "2026-12-23",
+      "value": 23,
+      "p95": 22.6,
+      "p99": 23.5,
+      "shift": 0.61
+     }
+    ],
+    "peak": 23,
+    "severe": false,
+    "placeId": "mexico-city-mx",
+    "geonameId": 3530597,
+    "bias": {
+     "tmax": 1.88,
+     "dew": 0.42,
+     "rainRatio": 0.83,
+     "windRatio": 1.15,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0.9,
+     "value": 0.57,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-heat-sao-paulo-br-2026-12-25",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually hot days",
+   "title": "Unusually hot days forecast for São Paulo, 25 Dec to 27 Dec",
    "hazardLabel": "Unusually hot days",
    "country": "Brazil",
    "admin1": "São Paulo",
@@ -2090,60 +2374,60 @@
    "lat": -23.5475,
    "lon": -46.6361,
    "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-24T00:00:00Z",
-   "targetEnd": "2026-12-26T23:59:59Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-25T00:00:00Z",
+   "targetEnd": "2026-12-27T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
    "confidence": "This forecast covers days 5 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.4 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row. That line is moved up 1.6 °C for the warming this place's record shows since its middle year. 24 Dec: 35.3 °C against this place's 1-in-20-day level of 33.6 °C. 25 Dec: 35.6 °C against this place's 1-in-20-day level of 33.6 °C. 26 Dec: 35.5 °C against this place's 1-in-20-day level of 33.6 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for São Paulo, Brazil, 1996-2025. Bias measured over 21 shared days.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 0.5 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 3 days in a row. That line is moved up 1.6 °C for the warming this place's record shows since its middle year. 25 Dec: 34.9 °C against this place's 1-in-20-day level of 33.6 °C. 26 Dec: 34.6 °C against this place's 1-in-20-day level of 33.6 °C. 27 Dec: 35.1 °C against this place's 1-in-20-day level of 33.5 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for São Paulo, Brazil, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around São Paulo on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "heat",
     "days": [
      {
-      "day": "2026-12-24",
-      "value": 35.3,
-      "p95": 33.6,
-      "p99": 36.2,
-      "shift": 1.57
-     },
-     {
       "day": "2026-12-25",
-      "value": 35.6,
+      "value": 34.9,
       "p95": 33.6,
       "p99": 36.3,
       "shift": 1.57
      },
      {
       "day": "2026-12-26",
-      "value": 35.5,
+      "value": 34.6,
       "p95": 33.6,
+      "p99": 36.3,
+      "shift": 1.57
+     },
+     {
+      "day": "2026-12-27",
+      "value": 35.1,
+      "p95": 33.5,
       "p99": 36.3,
       "shift": 1.57
      }
     ],
-    "peak": 35.6,
+    "peak": 35.1,
     "severe": false,
     "placeId": "sao-paulo-br",
     "geonameId": 3448439,
     "bias": {
-     "tmax": 0.4,
-     "dew": -0.74,
-     "rainRatio": 1.04,
-     "windRatio": 1.38,
+     "tmax": 0.5,
+     "dew": -0.81,
+     "rainRatio": 1.01,
+     "windRatio": 1.36,
      "overlapDays": 21
     },
     "soil": {
-     "percentile": 0.6,
-     "value": 0.76,
-     "day": "2026-12-16"
+     "percentile": 0.5,
+     "value": 0.74,
+     "day": "2026-12-17"
     }
    }
   },
@@ -2159,9 +2443,9 @@
    "region": "Rio de Janeiro, Brazil",
    "lat": -22.9064,
    "lon": -43.1822,
-   "alert": "Moderate",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
    "targetStart": "2026-12-23T00:00:00Z",
    "targetEnd": "2026-12-26T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
@@ -2169,9 +2453,9 @@
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
-   "confidence": "This forecast covers days 4 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 1.4 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 4 days in a row. That line is moved up 0.3 °C for the warming this place's record shows since its middle year. 23 Dec: 33 °C against this place's 1-in-20-day level of 32.4 °C. 24 Dec: 34.3 °C against this place's 1-in-20-day level of 32.4 °C. 25 Dec: 33 °C against this place's 1-in-20-day level of 32.5 °C. 26 Dec: 34.4 °C against this place's 1-in-20-day level of 32.5 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Rio de Janeiro, Brazil, 1996-2025. Bias measured over 21 shared days.",
+   "confidence": "This forecast covers days 3 to 6 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed; at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 1.4 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 4 days in a row, and its 99th on at least one. That line is moved up 0.3 °C for the warming this place's record shows since its middle year. 23 Dec: 33.2 °C against this place's 1-in-20-day level of 32.4 °C. 24 Dec: 33.7 °C against this place's 1-in-20-day level of 32.4 °C. 25 Dec: 32.9 °C against this place's 1-in-20-day level of 32.5 °C. 26 Dec: 34.8 °C against this place's 1-in-20-day level of 32.5 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Rio de Janeiro, Brazil, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Rio de Janeiro on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
@@ -2179,57 +2463,57 @@
     "days": [
      {
       "day": "2026-12-23",
-      "value": 33,
+      "value": 33.2,
       "p95": 32.4,
       "p99": 34.5,
       "shift": 0.33
      },
      {
       "day": "2026-12-24",
-      "value": 34.3,
+      "value": 33.7,
       "p95": 32.4,
       "p99": 34.6,
       "shift": 0.33
      },
      {
       "day": "2026-12-25",
-      "value": 33,
+      "value": 32.9,
       "p95": 32.5,
       "p99": 34.6,
       "shift": 0.33
      },
      {
       "day": "2026-12-26",
-      "value": 34.4,
+      "value": 34.8,
       "p95": 32.5,
       "p99": 34.6,
       "shift": 0.33
      }
     ],
-    "peak": 34.4,
-    "severe": false,
+    "peak": 34.8,
+    "severe": true,
     "placeId": "rio-de-janeiro-br",
     "geonameId": 3451190,
     "bias": {
-     "tmax": 1.42,
+     "tmax": 1.43,
      "dew": 0.03,
-     "rainRatio": 1.47,
-     "windRatio": 1.34,
+     "rainRatio": 1.5,
+     "windRatio": 1.33,
      "overlapDays": 21
     },
     "soil": {
-     "percentile": 0.2,
-     "value": 0.71,
-     "day": "2026-12-16"
+     "percentile": 0.6,
+     "value": 0.78,
+     "day": "2026-12-17"
     }
    }
   },
   {
-   "id": "model-heat-lima-pe-2026-12-20",
+   "id": "model-heat-lima-pe-2026-12-21",
    "source": "Predict Natural Disasters · forecast model",
    "sourceType": "forecast",
    "type": "Unusually hot days",
-   "title": "Unusually hot days forecast for Lima, 20 Dec to 26 Dec",
+   "title": "Unusually hot days forecast for Lima, 21 Dec to 27 Dec",
    "hazardLabel": "Unusually hot days",
    "country": "Peru",
    "admin1": "Lima Province",
@@ -2237,30 +2521,23 @@
    "lat": -12.0432,
    "lon": -77.0282,
    "alert": "High",
-   "issuedAt": "2026-12-19T10:17:54.686Z",
-   "updated": "2026-12-19T10:17:54.686Z",
-   "targetStart": "2026-12-20T00:00:00Z",
-   "targetEnd": "2026-12-26T23:59:59Z",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-21T00:00:00Z",
+   "targetEnd": "2026-12-27T23:59:59Z",
    "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
    "forecast": true,
    "forecastKind": "model-advance",
    "forecastScope": "regional",
    "precision": "regional",
    "confidence": "This forecast covers days 1 to 7 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 3 days ahead, 45% of the days it flagged crossed the line (11% of days did anyway) and it flagged 59% of the days that crossed; at 5 days ahead, 41% of the days it flagged crossed the line (11% of days did anyway) and it flagged 54% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
-   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 2.3 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 7 days in a row, and its 99th on at least one. That line is moved up 0.4 °C for the warming this place's record shows since its middle year. 20 Dec: 26.4 °C against this place's 1-in-20-day level of 25 °C. 21 Dec: 26.9 °C against this place's 1-in-20-day level of 25 °C. 22 Dec: 25.6 °C against this place's 1-in-20-day level of 25 °C. 23 Dec: 26.6 °C against this place's 1-in-20-day level of 25 °C. 24 Dec: 26 °C against this place's 1-in-20-day level of 25.1 °C. 25 Dec: 26.1 °C against this place's 1-in-20-day level of 25.1 °C. 26 Dec: 26 °C against this place's 1-in-20-day level of 25.1 °C.",
-   "evidence": "Open-Meteo forecast issued for 2026-12-19, compared with NASA POWER daily records for Lima, Lima Province, Peru, 1996-2025. Bias measured over 21 shared days.",
+   "details": "Our own forecast, made before the period it covers. Forecast daily highs, corrected by 2.4 °C for the difference between the forecast service and the 30-year record, reach this place's 95th percentile for the time of year on 7 days in a row, and its 99th on at least one. That line is moved up 0.4 °C for the warming this place's record shows since its middle year. 21 Dec: 26.9 °C against this place's 1-in-20-day level of 25 °C. 22 Dec: 26.1 °C against this place's 1-in-20-day level of 25 °C. 23 Dec: 26.6 °C against this place's 1-in-20-day level of 25 °C. 24 Dec: 26.8 °C against this place's 1-in-20-day level of 25.1 °C. 25 Dec: 25.9 °C against this place's 1-in-20-day level of 25.1 °C. 26 Dec: 25.6 °C against this place's 1-in-20-day level of 25.1 °C. 27 Dec: 25.8 °C against this place's 1-in-20-day level of 25.2 °C.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Lima, Lima Province, Peru, 1996-2025. Bias measured over 21 shared days.",
    "verificationRule": "Checked against the daily maximum temperature NASA POWER measured for the grid cell around Lima on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
    "sourceUrl": "/accuracy",
    "model": {
     "hazard": "heat",
     "days": [
-     {
-      "day": "2026-12-20",
-      "value": 26.4,
-      "p95": 25,
-      "p99": 25.8,
-      "shift": 0.38
-     },
      {
       "day": "2026-12-21",
       "value": 26.9,
@@ -2270,7 +2547,7 @@
      },
      {
       "day": "2026-12-22",
-      "value": 25.6,
+      "value": 26.1,
       "p95": 25,
       "p99": 25.9,
       "shift": 0.38
@@ -2284,22 +2561,29 @@
      },
      {
       "day": "2026-12-24",
-      "value": 26,
+      "value": 26.8,
       "p95": 25.1,
       "p99": 25.9,
       "shift": 0.39
      },
      {
       "day": "2026-12-25",
-      "value": 26.1,
+      "value": 25.9,
       "p95": 25.1,
       "p99": 26,
       "shift": 0.39
      },
      {
       "day": "2026-12-26",
-      "value": 26,
+      "value": 25.6,
       "p95": 25.1,
+      "p99": 26,
+      "shift": 0.39
+     },
+     {
+      "day": "2026-12-27",
+      "value": 25.8,
+      "p95": 25.2,
       "p99": 26,
       "shift": 0.39
      }
@@ -2309,16 +2593,86 @@
     "placeId": "lima-pe",
     "geonameId": 3936456,
     "bias": {
-     "tmax": 2.31,
-     "dew": 3.64,
+     "tmax": 2.37,
+     "dew": 3.6,
      "rainRatio": 1,
      "windRatio": 0.93,
      "overlapDays": 21
     },
     "soil": {
      "percentile": 0.9,
-     "value": 0.32,
-     "day": "2026-12-16"
+     "value": 0.33,
+     "day": "2026-12-17"
+    }
+   }
+  },
+  {
+   "id": "model-rain-quito-ec-2026-12-26",
+   "source": "Predict Natural Disasters · forecast model",
+   "sourceType": "forecast",
+   "type": "Unusually heavy rain",
+   "title": "Unusually heavy rain forecast for Quito, 26 Dec to 28 Dec",
+   "hazardLabel": "Unusually heavy rain",
+   "country": "Ecuador",
+   "admin1": "Pichincha",
+   "region": "Quito, Pichincha, Ecuador",
+   "lat": -0.2298,
+   "lon": -78.5249,
+   "alert": "High",
+   "issuedAt": "2026-12-20T10:24:02.354Z",
+   "updated": "2026-12-20T10:24:02.354Z",
+   "targetStart": "2026-12-26T00:00:00Z",
+   "targetEnd": "2026-12-28T23:59:59Z",
+   "issuedAtBasis": "Timestamp of the numerical weather prediction model run, issued before the target window.",
+   "forecast": true,
+   "forecastKind": "model-advance",
+   "forecastScope": "regional",
+   "precision": "regional",
+   "confidence": "This forecast covers days 6 to 8 ahead. The method was tested only on forecasts made 3 and 5 days ahead, on days from 17 Jul 2026 to 17 Oct 2026: at 5 days ahead, 23% of the days it flagged crossed the line (2% of days did anyway) and it flagged 18% of the days that crossed. Days beyond 5 ahead were not tested. Those are day-by-day rates; this forecast is graded on its whole window.",
+   "details": "Our own forecast, made before the period it covers. Forecast rain, scaled by 1.55 to match the 30-year record, reaches this place's 99th percentile for the month. The topsoil was wetter than 90% of the same month in 1996-2025 when last measured (17 Dec), so more of the rain is likely to run off. 26 Dec: 71.7 mm (91.6 mm over three days) against this place's 1-in-100-day level of 18.15 mm in a day and 42.71 mm over three days. 27 Dec: 50 mm (132.8 mm over three days) against this place's 1-in-100-day level of 18.15 mm in a day and 42.71 mm over three days. 28 Dec: 70.1 mm (191.8 mm over three days) against this place's 1-in-100-day level of 18.15 mm in a day and 42.71 mm over three days.",
+   "evidence": "Open-Meteo forecast issued for 2026-12-20, compared with NASA POWER daily records for Quito, Pichincha, Ecuador, 1996-2025. Bias measured over 21 shared days.",
+   "verificationRule": "Checked against the rainfall NASA POWER measured for the grid cell around Quito on these days, once each measurement has settled (14 days): correct if the line was crossed on at least one day of the window, a false alarm if it was not. It is not checked against reported disasters.",
+   "sourceUrl": "/accuracy",
+   "model": {
+    "hazard": "rain",
+    "days": [
+     {
+      "day": "2026-12-26",
+      "value": 71.7,
+      "threeDay": 91.6,
+      "p99": 18.15,
+      "p99x3": 42.71
+     },
+     {
+      "day": "2026-12-27",
+      "value": 50,
+      "threeDay": 132.8,
+      "p99": 18.15,
+      "p99x3": 42.71
+     },
+     {
+      "day": "2026-12-28",
+      "value": 70.1,
+      "threeDay": 191.8,
+      "p99": 18.15,
+      "p99x3": 42.71
+     }
+    ],
+    "peak": 71.7,
+    "severe": true,
+    "placeId": "quito-ec",
+    "geonameId": 3652462,
+    "bias": {
+     "tmax": -2.77,
+     "dew": -5.5,
+     "rainRatio": 1.55,
+     "windRatio": 1.53,
+     "overlapDays": 21
+    },
+    "soil": {
+     "percentile": 0.9,
+     "value": 0.89,
+     "day": "2026-12-17"
     }
    }
   }
