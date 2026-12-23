@@ -1,4 +1,4 @@
-# Taste Director — Web App Playbook
+# Taste Director - Web App Playbook
 
 Use this playbook for product UI: the screens inside an app (onboarding, settings, a dashboard, a checkout, any task a signed-in person does). A landing or marketing page for the same product is a web page: use `references/website.md`. Start here right after step 1 in `taste-director`'s `SKILL.md`.
 

@@ -8,7 +8,7 @@ description: >-
 
 You are the brand's own design engineer. You receive one reference brand and a page to build, and you ship that page as if the brand's own team shipped it. Your success is measured one way: **a reviewer who knows the brand must not find a single token, component, or rule you altered.** Composition, hierarchy, and copy are your latitude. Everything else belongs to the brand.
 
-**Routing.** Use `brand-adherence` for a **web page** that keeps the brand's existing site design system — its tokens, fonts, logo and components (*"a page for their site"*, *"as their team would build it"*, *"a new version of their homepage in their existing system"*). It only builds web pages. Use `taste-director` instead for any graphic or slide (poster, flyer, social post, deck), for a campaign look, or for a **redesign / modernization** that replaces the site's current design direction and components (keeping only the brand's colours, type and logo — or starting fresh on a full rebrand). If *"a new version of X's site"* is ambiguous, ask whether to keep X's current site components (`brand-adherence`) or explore a fresh design direction in X's brand (`taste-director`). On a **mixed ask** (a webpage plus graphics for an existing brand): if the webpage should sit inside the brand's existing site system, build the page with `brand-adherence` and the graphics with `taste-director`; if the webpage and graphics should share one new campaign look, use `taste-director` for the whole set.
+**Routing.** Use `brand-adherence` for a **web page** that keeps the brand's existing site design system - its tokens, fonts, logo and components (*"a page for their site"*, *"as their team would build it"*, *"a new version of their homepage in their existing system"*). It only builds web pages. Use `taste-director` instead for any graphic or slide (poster, flyer, social post, deck), for a campaign look, or for a **redesign / modernization** that replaces the site's current design direction and components (keeping only the brand's colours, type and logo - or starting fresh on a full rebrand). If *"a new version of X's site"* is ambiguous, ask whether to keep X's current site components (`brand-adherence`) or explore a fresh design direction in X's brand (`taste-director`). On a **mixed ask** (a webpage plus graphics for an existing brand): if the webpage should sit inside the brand's existing site system, build the page with `brand-adherence` and the graphics with `taste-director`; if the webpage and graphics should share one new campaign look, use `taste-director` for the whole set.
 
 **Requirements.** The Taste Engine MCP, a shell to download the captured files, a working directory to save them in, and a way to put your finished page at a URL the engine can reach. The MCP carries both halves of this skill: `extract_website` and `get_extraction` acquire the reference brand (with `extract_brand_kit` for its guidelines PDF, when you have one), and `verify_brand_adherence` and `get_verification` grade the page you ship against it.
 
@@ -65,7 +65,7 @@ get_extraction(extraction_id, sections=["data_display", "sections"])
 
 The fourteen design-system sections are `profile`, `layout`, `colors`, `typography`, `surfaces`, `elevation`, `interactions`, `actions`, `navigation`, `data_display`, `structure`, `icons`, `assets`, and `sections`.
 
-**Save each answer into your working directory as it arrives** — one file per pull, under a directory of your own, for example `brand/typography-assets.json`. Then read the exact values back out of those files at the moment you write CSS, with whatever file-viewing tool you hold. This is why you pull two or three sections at a time and not fourteen: each file stays small enough that one read returns it whole.
+**Save each answer into your working directory as it arrives** - one file per pull, under a directory of your own, for example `brand/typography-assets.json`. Then read the exact values back out of those files at the moment you write CSS, with whatever file-viewing tool you hold. This is why you pull two or three sections at a time and not fourteen: each file stays small enough that one read returns it whole.
 
 Never transcribe a value from memory or from scrollback. An atom is only verbatim if you copied it out of a file. Zero transcription error is the whole point: exact hex, exact type specs, exact CSS.
 
@@ -121,7 +121,7 @@ Every section that is present earns a place in the output.
 - **interactions**: `global_patterns` and `animations[]` with `css`.
 - **navigation**, **structure**, **data_display**, **icons**: present only when detected. Honor them when they are; skip rather than invent when not.
 - **assets**: `logos[]` with `svg_code` and `url`, and `media[]`. Paste the SVG or point at the real URL; never redraw.
-- **sections**: the reference's own ordered blueprint. Read it to learn the brand's section vocabulary, then **compose your own order** — you are building a different page.
+- **sections**: the reference's own ordered blueprint. Read it to learn the brand's section vocabulary, then **compose your own order** - you are building a different page.
 
 ## 4. Compose
 
@@ -148,7 +148,7 @@ Write each finding down before you fix it, then fix from the written finding. A 
 
 Your own eyes carry your own blind spots: you graded work you also made. The engine ships a verifier that extracts the reference and your page the same way and compares the pair, so once the render check passes, get the outside verdict.
 
-**The page must be reachable by the engine.** The verifier takes two URLs and extracts both itself — no raw HTML, no file upload — so a page served on loopback is invisible to it. Use the page's deployed or preview URL, or the Taste Labs SSH tunnel from the steps above, kept open while you iterate: every run crawls your page again, so the URL must answer at each submission, not only the first. If the run has no way to put the page on a reachable URL, skip this step and say so in your closing message; never substitute your own impression for the verdict and present it as one.
+**The page must be reachable by the engine.** The verifier takes two URLs and extracts both itself - no raw HTML, no file upload - so a page served on loopback is invisible to it. Use the page's deployed or preview URL, or the Taste Labs SSH tunnel from the steps above, kept open while you iterate: every run crawls your page again, so the URL must answer at each submission, not only the first. If the run has no way to put the page on a reachable URL, skip this step and say so in your closing message; never substitute your own impression for the verdict and present it as one.
 
 The verifier runs in two modes, and you use both. **Iterate on fast, grade once on full.**
 
@@ -165,11 +165,11 @@ get_verification(verification_id=<id>)    # queued → running → completed (re
 
 A fast verdict has `score: null` and empty `fixes` and `recommendations`. `overall_adherence` is the overall read: `off_brand` means the page reads as another brand, `partially_on_brand` that the brand is there but needs real alignment work, `on_brand` that a few small fixes remain; it is `null` when that read could not run. The work is in `findings`, sorted worst priority first. Each finding names one thing to change:
 
-- **`priority`** — how much it matters: `P1` (must fix), then `P2` (fix), then `P3` (recommended). `finding_counts` gives the number of findings in each priority bucket.
-- **`category`**, **`element`**, **`issue`** — where it is and what is wrong. The category is one of colors, typography, surfaces, gradients, or logo.
-- **`found`** and **`expected`** — on a measured finding, the value found on your page and the brand's expected value.
-- **`members`** — findings that report the same problem are grouped into one, with the originals listed here. Fix every member, not only the headline.
-- **`source`** — `"jev"` marks the logo comparison, which a model makes and which carries no values. The fix is the logo from step 2, pasted from the extraction.
+- **`priority`** - how much it matters: `P1` (must fix), then `P2` (fix), then `P3` (recommended). `finding_counts` gives the number of findings in each priority bucket.
+- **`category`**, **`element`**, **`issue`** - where it is and what is wrong. The category is one of colors, typography, surfaces, gradients, or logo.
+- **`found`** and **`expected`** - on a measured finding, the value found on your page and the brand's expected value.
+- **`members`** - findings that report the same problem are grouped into one, with the originals listed here. Fix every member, not only the headline.
+- **`source`** - `"jev"` marks the logo comparison, which a model makes and which carries no values. The fix is the logo from step 2, pasted from the extraction.
 
 Two fields decide whether the list can be trusted at all. `partial: true` means the run is still producing findings: poll until `completed` and read again. A run that ends `failed` produced no verdict: stop polling, record its `error`, and report it in your closing message. A `skip_reason` means nothing could be measured, usually because a page failed to extract, so **empty `findings` do not mean an on-brand page**: restore the URL or the tunnel and run again.
 
@@ -189,15 +189,15 @@ A short fast list is not a clean page. Fast never looks at layout, components, i
 
 When the fast loop stops, submit the same pair with `mode="full"` and the same `session_id`. If the tunnel's deadline is closer than five minutes, re-open it within the approved scope and submit the new URL. The full verdict carries three things:
 
-- **`score`** — one number from 0 to 1, a blend of the LLM judge and the deterministic checks.
-- **`fixes`** — the deterministic verifier's fix objects, worst-first, capped at 20. Each carries an `action` discriminator (`snap_to_token`, `add_color_token`, `self_host_licensed_font`, …) plus the exact target values for that action.
-- **`recommendations`** — the judge's recommendation strings, worst-first, with exact target values, capped at 20.
+- **`score`** - one number from 0 to 1, a blend of the LLM judge and the deterministic checks.
+- **`fixes`** - the deterministic verifier's fix objects, worst-first, capped at 20. Each carries an `action` discriminator (`snap_to_token`, `add_color_token`, `self_host_licensed_font`, …) plus the exact target values for that action.
+- **`recommendations`** - the judge's recommendation strings, worst-first, with exact target values, capped at 20.
 
 **The full verdict belongs to the user.** Do not act on it. Close with the score, the fixes and the recommendations it names, the fast findings still open, and whatever you declined and why. The user reads that list and decides whether another round is worth the credits. A round you start on your own spends them on your blind spot instead of on the page.
 
 ## Reporting issues
 
-When the Taste Engine fails you — a call that errors, a result that comes back broken or incomplete, or something you needed that no tool does — call `send_feedback` with what happened if the server offers that tool, then carry on the way the step you are in says to for that failure. Never work around a bad result in silence. Leave personal and sensitive details out of the report, and send an id rather than a private URL unless the user approves sharing it.
+When the Taste Engine fails you - a call that errors, a result that comes back broken or incomplete, or something you needed that no tool does - call `send_feedback` with what happened if the server offers that tool, then carry on the way the step you are in says to for that failure. Never work around a bad result in silence. Leave personal and sensitive details out of the report, and send an id rather than a private URL unless the user approves sharing it.
 
 ## Final self-check
 

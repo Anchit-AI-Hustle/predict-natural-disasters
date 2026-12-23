@@ -609,10 +609,10 @@ test('the page answers first, from both ledgers, and the sections under it agree
   const mv = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'model-verdicts.json'), 'utf8'));
   assert.doesNotMatch(lead, /do not have a track record of advance forecasts/,
     'the headline denies the advance forecasts the page grades below it');
-  assert.match(lead, new RegExp(modelLedger.length + ' forecasts in advance'));
-  assert.equal(text(r, 'aIssued'), String(modelLedger.length));
-  assert.equal(text(r, 'aCorrect'), String(mv.counts.correct));
-  assert.equal(text(r, 'aFalse'), String(mv.counts.falseAlarms));
+  assert.match(lead, new RegExp(modelLedger.length.toLocaleString('en-GB') + ' forecasts in advance'));
+  assert.equal(text(r, 'aIssued'), modelLedger.length.toLocaleString('en-GB'));
+  assert.equal(text(r, 'aCorrect'), mv.counts.correct.toLocaleString('en-GB'));
+  assert.equal(text(r, 'aFalse'), mv.counts.falseAlarms.toLocaleString('en-GB'));
   assert.equal(text(r, 'aMissed'), String(mv.counts.missedDays));
   /* The restated alerts at the top are the full record's own count of them,
      one per forecast. */

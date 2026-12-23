@@ -49,4 +49,4 @@ Give the user the page, the references used with links, what was taken from each
 
 ---
 
-The three Taste skills beside this one are copied unchanged from https://github.com/Taste-AI/skills (MIT, commit 2e76586, 21 Dec 2026). To update them: `npx skills add Taste-AI/skills`. Prices were read on 23 Dec 2026 at https://docs.tastelabs.com.
+The three Taste skills beside this one are copied, with long dashes changed to hyphens to pass this repo's check, from https://github.com/Taste-AI/skills (MIT, commit 2e76586, 21 Dec 2026). To update them: `npx skills add Taste-AI/skills`. Prices were read on 23 Dec 2026 at https://docs.tastelabs.com.

@@ -1,4 +1,4 @@
-# Taste Director — Web Page Playbook
+# Taste Director - Web Page Playbook
 
 Use this playbook for websites, homepages, landing pages, shops, portfolios and other scrolling, responsive web pages. Start here right after step 1 in `taste-director`'s `SKILL.md`.
 
@@ -7,7 +7,7 @@ Use this playbook for websites, homepages, landing pages, shops, portfolios and 
 Read the `taste-search` skill and follow it, carrying the `session_id` from the first call into every later call:
 
 - **Websites:** start with the first website query alone (`depth: "deep"`, `top_k: 3`), then go deeper from its results (see "Go deeper from a website result" in `taste-search`): cross out the results that fail the layout tests ("Layout list" in step 4), choose two seeds by chance, search from each (`top_k: 6`), and go one level deeper from each branch. Open and inspect every screenshot before the next query. The first query returns the same sites to everyone who asks for this kind of client; they stay candidates like any other, and the choice by chance in step 4 keeps them from winning every time.
-- **Graphic pieces:** `top_k: 6`, at least two queries after the first website search (unless a resolved client identity already fixes both colours and type — see below). Anchor at least one to a kept result from a deeper website search (not the first query) via `result_id` with `media_type="graphic_asset"`, and keep the other broader or anchored to a different result so the moodboard keeps distinct palettes and typefaces. The obvious kind of piece for this client (a book cover for a publisher, a menu for a restaurant) returns the same pieces to every run that asks: ask for it at most once, and make the other query a kind of piece from another field. Inspect the previews.
+- **Graphic pieces:** `top_k: 6`, at least two queries after the first website search (unless a resolved client identity already fixes both colours and type - see below). Anchor at least one to a kept result from a deeper website search (not the first query) via `result_id` with `media_type="graphic_asset"`, and keep the other broader or anchored to a different result so the moodboard keeps distinct palettes and typefaces. The obvious kind of piece for this client (a book cover for a publisher, a menu for a restaurant) returns the same pieces to every run that asks: ask for it at most once, and make the other query a kind of piece from another field. Inspect the previews.
 
 If the user supplied the references, skip this step, or search only for the source they left open.
 
@@ -60,7 +60,7 @@ Open its image at full size and work from what you see, not from an extraction o
 **If the layout source is a website, inspect its whole page** (not just the opening-screen preview).
 
 - **Use the search card's `full_page_screenshot_url` first:** download it straight to `research/refs/layout-full.png` (for example `curl -fsSL "<full_page_screenshot_url>" -o research/refs/layout-full.png`) without opening the live site.
-- **Fallbacks** (when the site was user-supplied, `full_page_screenshot_url` is `null`, or the downloaded capture shows an error page, a cookie wall, or blank or missing sections): take a full-page screenshot at 1440 px wide with whatever browser or screenshot tool your environment already has, or — with no browser tool or if the live site also fails — run `extract_website(url, sections=["colors"])` solely for its screenshot artifact (`artifacts.full_page_screenshot.url`, or `artifacts.screenshot.url` when null) from `get_extraction(extraction_id)`, ignoring the extraction data.
+- **Fallbacks** (when the site was user-supplied, `full_page_screenshot_url` is `null`, or the downloaded capture shows an error page, a cookie wall, or blank or missing sections): take a full-page screenshot at 1440 px wide with whatever browser or screenshot tool your environment already has, or - with no browser tool or if the live site also fails - run `extract_website(url, sections=["colors"])` solely for its screenshot artifact (`artifacts.full_page_screenshot.url`, or `artifacts.screenshot.url` when null) from `get_extraction(extraction_id)`, ignoring the extraction data.
 - Cut the tall image into screen-height pieces and look at each one, for example with Pillow: `im.crop((0, y, im.width, y + 900))`.
 - If none gives a usable full page, take the next one on the layout list. If none works, go on with the opening screen alone and say so in `decisions.json`.
 
@@ -117,7 +117,7 @@ Never shortlist Hanken Grotesk, Fraunces, Newsreader, Figtree, Italiana, IBM Ple
 
 From the reference's image, take how the letters are set: the case, weight and width, the tracking, and how tightly the lines are stacked. The sizes come from the layout source, and the line breaks from the client's words.
 
-**Body text must stay easy to read.** If the source gives only a display face, as most posters do, use that family's own text weights when they read well at 16–18 px. Otherwise choose one text face by the same comparison: with the source's small text, or, when that is too small to read, with the headline's kind (a sans for a sans, a serif for a serif). Record the fonts and their settings.
+**Body text must stay easy to read.** If the source gives only a display face, as most posters do, use that family's own text weights when they read well at 16-18 px. Otherwise choose one text face by the same comparison: with the source's small text, or, when that is too small to read, with the headline's kind (a sans for a sans, a serif for a serif). Record the fonts and their settings.
 
 ### Put colour and type together
 
@@ -134,14 +134,14 @@ Before deciding your layout transformations, plan the page on Material Design's 
 
 | Screen width | Margin | Body | Columns | Default gutter |
 |---|---|---|---|---|
-| 0–599 (phone) | 16 | scales | 4 | 16 |
-| 600–904 (tablet) | 32 | scales | 8 | 24 |
-| 905–1239 (tablet) | scales | 840, fixed | 12 | 24 |
-| 1240–1439 (laptop) | 200 | scales | 12 | 24 |
+| 0-599 (phone) | 16 | scales | 4 | 16 |
+| 600-904 (tablet) | 32 | scales | 8 | 24 |
+| 905-1239 (tablet) | scales | 840, fixed | 12 | 24 |
+| 1240-1439 (laptop) | 200 | scales | 12 | 24 |
 | 1440+ (desktop) | scales | 1040, fixed | 12 | 24 |
 
-- **Columns, gutters, margins:** column widths are percentages (or `fr` units) so content adapts smoothly; gutters stay fixed inside a breakpoint range (never as wide as a column — tighter gutters group items, wider gutters separate them); column count changes only at the breakpoints above.
-- **Per-block spans:** for every block of the page, record in `research/decisions.json` which columns it spans in each of the five ranges — keep each block's visual idea on phone and tablet instead of blindly stacking everything into one column.
+- **Columns, gutters, margins:** column widths are percentages (or `fr` units) so content adapts smoothly; gutters stay fixed inside a breakpoint range (never as wide as a column - tighter gutters group items, wider gutters separate them); column count changes only at the breakpoints above.
+- **Per-block spans:** for every block of the page, record in `research/decisions.json` which columns it spans in each of the five ranges - keep each block's visual idea on phone and tablet instead of blindly stacking everything into one column.
 - **Default, not a ceiling:** if the layout source bleeds edge-to-edge or uses a different desktop body width, margin or gutter at `1440+`, keep that departure and note why in `research/decisions.json`. The phone and tablet ranges are where the table matters most.
 
 ### Transform it: three small, named changes
@@ -150,14 +150,14 @@ Write the client's headline first. Then choose three transformations from this l
 
 - **Mirror:** flip an arrangement left to right. The image column moves to the other side, and the text moves with it. The navigation is not mirrored.
 - **Stretch:** change one proportion by one step. A split of half and half becomes 60 to 40, an image of 3:2 becomes 2:1 or 4:5, a column six twelfths wide becomes eight. The order of sizes stays the same.
-- **Round** *(or **Square off**)*: shift the page's corner language consistently — where the source is square, move containers, images and controls onto one coherent rounded scale (6–24 px; buttons no rounder than the containers around them, and never pills unless the source has them); where the source is rounded, square them off consistently. Never mix sharp and rounded variants of the same element family, or put harshly clashing corners on nested siblings.
+- **Round** *(or **Square off**)*: shift the page's corner language consistently - where the source is square, move containers, images and controls onto one coherent rounded scale (6-24 px; buttons no rounder than the containers around them, and never pills unless the source has them); where the source is rounded, square them off consistently. Never mix sharp and rounded variants of the same element family, or put harshly clashing corners on nested siblings.
 - **Smooth:** soften the source's hard divisions everywhere that division kind appears. A rule between sections or columns becomes space or a change of background; a bordered box becomes a borderless area on a palette colour. Only where the source has rules or borders.
 - **Translate:** move one element to another place on the same grid, by at least a quarter of the screen. The headline goes from the top of the opening screen to the bottom, the call to action from under the headline to beside it, the image from the side to across the top.
 - **Space out** *(or **Tighten**)*: shift the whole page's spacing rhythm by one step. Make the space between sections and between items about one and a half times larger (or put one item fewer in each row: four cards become three) across every section; or, on an already open page, tighten spacing by about a third (or put one item more in each row) without crowding.
 
-At least two of the three change the opening screen. If fewer than three moves fit the source (for example, a centred, borderless, single-column page), you may apply `Stretch` or `Translate` to a second, different element. **Apply every system-wide move (`Round`/`Square off`, `Smooth`, `Space out`/`Tighten`, and any repeating `Mirror`/`Stretch` pattern) as one unified rule across the entire page** — from header through lower sections, forms, cards, images and footer — never just on the opening screen or one band. Write each move down with its scope: which elements or repeating patterns it governs, from what to what, and by how much.
+At least two of the three change the opening screen. If fewer than three moves fit the source (for example, a centred, borderless, single-column page), you may apply `Stretch` or `Translate` to a second, different element. **Apply every system-wide move (`Round`/`Square off`, `Smooth`, `Space out`/`Tighten`, and any repeating `Mirror`/`Stretch` pattern) as one unified rule across the entire page** - from header through lower sections, forms, cards, images and footer - never just on the opening screen or one band. Write each move down with its scope: which elements or repeating patterns it governs, from what to what, and by how much.
 
-**Nothing else in the layout or chrome changes.** Everything you did not transform stays as the layout source has it: no rules, borders, boxes or frames where it has none, no numbered labels such as "No. 01 —", no oversized numerals as decoration, no badges or stamps. These are habits, and they make every page look alike. (That constraint is about layout structure and visual chrome — not interactivity or motion; the reference screenshot is only one frozen frame of a live site.)
+**Nothing else in the layout or chrome changes.** Everything you did not transform stays as the layout source has it: no rules, borders, boxes or frames where it has none, no numbered labels such as "No. 01 -", no oversized numerals as decoration, no badges or stamps. These are habits, and they make every page look alike. (That constraint is about layout structure and visual chrome - not interactivity or motion; the reference screenshot is only one frozen frame of a live site.)
 
 A transformation never breaks these: the navigation stays where a visitor expects it, the most important thing still has the most space, the way to act (reserve, buy, contact) is on the opening screen, and no text is cut off.
 
@@ -173,9 +173,9 @@ Before coding, check that `research/decisions.json` holds all of this: `client_i
 
 ## 6. Build
 
-Build what the request asks for (`index.html` and `style.css`, with `script.js` when the page needs behavior) as a real, live website — not a static screenshot. Build with the layout source's image and the moodboard open, and follow these without exception:
+Build what the request asks for (`index.html` and `style.css`, with `script.js` when the page needs behavior) as a real, live website - not a static screenshot. Build with the layout source's image and the moodboard open, and follow these without exception:
 
-- **Encode the responsive grid and system-wide transformations as shared `:root` CSS tokens first.** Implement column widths as percentages or `fr` units with fixed gutters per range and column-count changes only at the five responsive grid breakpoints above, and define variables for every page-wide move (`--radius-surface`, `--radius-control`, `--section-gap`, `--split-ratio`, etc.) at the top of `style.css` so every matching element from header to footer shares them — never hard-code conflicting one-off values in lower sections.
+- **Encode the responsive grid and system-wide transformations as shared `:root` CSS tokens first.** Implement column widths as percentages or `fr` units with fixed gutters per range and column-count changes only at the five responsive grid breakpoints above, and define variables for every page-wide move (`--radius-surface`, `--radius-control`, `--section-gap`, `--split-ratio`, etc.) at the top of `style.css` so every matching element from header to footer shares them - never hard-code conflicting one-off values in lower sections.
 - **Opening screen first.** Build the opening screen you planned: the layout source's composition and look with your three transformations, in the colours and type of the other two sources. Keep the layout source's proportions, its spacing and its scale of type against space.
 - **Then the sections below and the footer,** from your list of sections. Follow the layout source's sections in its order, with its spacing and its way of telling sections apart, fitted to the client's content: leave out a kind of section the client has nothing for, and use its list or grid kind for a group of like things. Carry your transformations through. The footer follows the layout source's footer.
 - **Only the palette,** in its roles and proportions: the extracted values (or the client's own colours), plus `rgba()` or `color-mix()` derivations where a tint, state or scrim is needed.
@@ -192,11 +192,11 @@ The common layouts are a centred headline with a button under it, text on one si
 
 Unless the brief explicitly requires one, keep every one of these off the page:
 
-- **Headings & typography:** never mix italic and upright styles or mix two fonts inside any heading or header text (especially the "sans + one italic serif word" trick), even if the type source does it. Never use predictable AI-default font pairings (`Inter` paired with `Space Grotesk`, `Instrument Serif`, or a plain system sans fallback), even if extracted from a type source (unless it is the client's own brand typeface): choose a more distinctive type source or open alternative instead. Keep body lines to a comfortable reading measure (~65–75 characters), never put washed-out grey text on coloured backgrounds (derive from the surface or ink colour instead), and give small-caps labels breathing room.
+- **Headings & typography:** never mix italic and upright styles or mix two fonts inside any heading or header text (especially the "sans + one italic serif word" trick), even if the type source does it. Never use predictable AI-default font pairings (`Inter` paired with `Space Grotesk`, `Instrument Serif`, or a plain system sans fallback), even if extracted from a type source (unless it is the client's own brand typeface): choose a more distinctive type source or open alternative instead. Keep body lines to a comfortable reading measure (~65-75 characters), never put washed-out grey text on coloured backgrounds (derive from the surface or ink colour instead), and give small-caps labels breathing room.
 - **Arrows, icons & imagery:** never use diagonal/inclined arrows (`↗`, `↘`, `↙`, `↖`) in buttons, links, pills or headings, and don't tack an arrow (`→`, `↓`) onto a button label unless the layout source's buttons carry one. Never use emojis as feature icons, floating abstract 3D blobs, or crude hand-coded SVG illustrations in place of real photography.
 - **Cards, chrome & filler:** no decorative gradients on buttons or text, no frosted glassmorphism cards, no thick one-sided accent stripes on cards, no nested cards inside cards, no uniform identical border-radius/padding/card-height slapped blindly across every element (vary scale and spacing intentionally for hierarchy), no decorative background grids or radial glow halos, no random/pulsing status dots, no uppercase "eyebrow" kicker labels above headings, and no useless numbering (`01`, `02`, `03`, `"No. 01"`).
-- **The default opening screen:** a 2–3-line headline ending in a full stop, then two or three sentences of paragraph, then a filled button and an outline button side by side (often pills), stacked in one column beside a photo or over a darkened one. Build the opening screen from the layout source's own parts instead: how many buttons it has (often one, or a text link), whether it has a paragraph at all, where the words sit and how its buttons are shaped. Don't turn the brief's own reasoning into the headline (a brief about seeing a laptop before paying for it became "…before you pay." on page after page): write it from something specific to this client.
-- **Scaffolds & copy:** no cookie-cutter 3- or 6-card SaaS grids with identical short blurbs, no fake round-number stat bars (`"99.9% uptime"`, `"10M+ users"`), no placeholder-feeling testimonials, no vague aspirational slogans (*"Build the future"*, *"Your all-in-one platform"*, *"Scale without limits"*, *"Seamlessly empowering..."*), no hedged or superlative marketing copy (*"may help you"*, *"best-in-class"*, *"cutting-edge"*), no scattered mid-sentence bolding for emphasis, and **no em dashes (`—`)** in page copy. Write specific, concrete headlines and descriptions that sound like a real founder or proprietor actually wrote them.
+- **The default opening screen:** a 2-3-line headline ending in a full stop, then two or three sentences of paragraph, then a filled button and an outline button side by side (often pills), stacked in one column beside a photo or over a darkened one. Build the opening screen from the layout source's own parts instead: how many buttons it has (often one, or a text link), whether it has a paragraph at all, where the words sit and how its buttons are shaped. Don't turn the brief's own reasoning into the headline (a brief about seeing a laptop before paying for it became "…before you pay." on page after page): write it from something specific to this client.
+- **Scaffolds & copy:** no cookie-cutter 3- or 6-card SaaS grids with identical short blurbs, no fake round-number stat bars (`"99.9% uptime"`, `"10M+ users"`), no placeholder-feeling testimonials, no vague aspirational slogans (*"Build the future"*, *"Your all-in-one platform"*, *"Scale without limits"*, *"Seamlessly empowering..."*), no hedged or superlative marketing copy (*"may help you"*, *"best-in-class"*, *"cutting-edge"*), no scattered mid-sentence bolding for emphasis, and **no em dashes** in page copy. Write specific, concrete headlines and descriptions that sound like a real founder or proprietor actually wrote them.
 
 ## 7. Images, last
 
@@ -204,7 +204,7 @@ Add images only once the layout, palette and type are set, in this order:
 
 1. **The user's own images:** use them as given.
 2. **The user's/project's instructions or connected image tools:** if the user or project specifies an image source or tool, or your environment already provides an image-search or image-generation tool, use that first.
-3. **Otherwise, use `scripts/find_images.py`** (only when you have no other image source or tool; needs Python with Pillow — fetch it via `get_skill(name="taste-director", path="scripts/find_images.py")` and save it to `scripts/find_images.py` when reading through the MCP). Do not search in a browser or on stock sites.
+3. **Otherwise, use `scripts/find_images.py`** (only when you have no other image source or tool; needs Python with Pillow - fetch it via `get_skill(name="taste-director", path="scripts/find_images.py")` and save it to `scripts/find_images.py` when reading through the MCP). Do not search in a browser or on stock sites.
    - Write `research/images/slots.json`: `[{"slot": "hero", "query": "potter hands clay", "orientation": "any", "kind": "photo"}, …]`. Use 2 to 3 concrete subject words (never style words like "moody" or "minimal"); `orientation` is `wide`, `tall`, `square` or `any` (prefer `any` when `object-fit: cover` handles cropping so narrow queries don't come back empty), `kind` is `photo` or `illustration`.
    - Run `python3 scripts/find_images.py search research/images/slots.json` to search Wikimedia Commons and Openverse and generate numbered contact sheets (`research/images/sheet-*.png`).
    - Open every sheet and pick cohesive, well-cropped candidates. For misses, re-run once with revised queries for only those slots (two searches at most); redesign any slot that still has nothing without a photo.
@@ -220,7 +220,7 @@ Add images only once the layout, palette and type are set, in this order:
 
 Inspect the built page (with all layout transformations and images in) using whatever browser or screenshot tool your environment provides (browser MCP, headless browser, or preview). If no browser or screenshot tool is available, run only the static CSS/HTML checks possible from source, mark runtime and rendered checks below as unverified, and say so when you deliver.
 
-1. **Automated / DOM & viewport check (Pass 1 — when a browser tool is available):** open `index.html` across the five responsive widths (`390, 768, 1024, 1280, 1440` px) and verify:
+1. **Automated / DOM & viewport check (Pass 1 - when a browser tool is available):** open `index.html` across the five responsive widths (`390, 768, 1024, 1280, 1440` px) and verify:
    - zero horizontal overflow (`scrollWidth <= clientWidth`) and no text running outside the viewport,
    - content sits cleanly on the columns, margins and gutters of each breakpoint range,
    - zero clipped text (`text_clipping`), zero overlapping text (`text_collisions`), and zero unintended empty vertical bands,
@@ -240,10 +240,10 @@ Inspect the built page (with all layout transformations and images in) using wha
    - **Reading:** no clipped/covered text, no broken mid-word wraps, no low-contrast text, no body under 16 px or label under 12 px.
    - **Skimming:** on every screen-height slice, one thing is clearly biggest and seen first, there is one order to read in, and the opening screen has one main action. Where several blocks compete, each with its own headline, give one the lead and let the others step back (smaller type, no headline of their own), keeping the source's look.
    - **AI tells:** confirm none of the tells listed under "Avoid AI tells" slipped in (no default opening screen of headline, paragraph and two buttons, no arrow on button labels or pill buttons the source doesn't have, no mixed italic/font headings, no diagonal arrows `↗`/`↘`, no em dashes in copy, no eyebrow kickers or useless `01/02` numbering, no glassmorphism/nested cards/one-sided accent stripes, no decorative grids/halos/status dots, no emoji icons or crude SVGs).
-3. **Single correction pass (exactly one retry — hard cap):**
+3. **Single correction pass (exactly one retry - hard cap):**
    - If Pass 1 found no violations or visual issues, record the check results in `research/decisions.json` and **stop** (0 retries).
    - If Pass 1 found issues, fix every item in **one** targeted correction pass, then re-verify the affected viewports and screenshots **exactly once more** (Pass 2).
-   - Record Pass 2's results in `research/decisions.json` and **stop — do not perform a second correction pass or any further retries beyond this single retry**, even if issues remain (list any remaining issues in step 9).
+   - Record Pass 2's results in `research/decisions.json` and **stop - do not perform a second correction pass or any further retries beyond this single retry**, even if issues remain (list any remaining issues in step 9).
 
 ## 9. Deliver
 

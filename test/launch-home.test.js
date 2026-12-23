@@ -163,7 +163,7 @@ test('A19: the track record states what has been graded, in /accuracy’s words,
   const plain = s => s.replace(/\s+/g, ' ');
   assert.ok(t.includes(plain(S.answer.lead)), t);
   const c = VERDICTS.counts;
-  assert.match(t, new RegExp(c.issued + ' forecasts in advance'));
+  assert.match(t, new RegExp(c.issued.toLocaleString('en-GB') + ' forecasts in advance'));
   assert.match(r.document.querySelector('.verification').textContent, /1 hand-written test case/);
   r.close();
 });
