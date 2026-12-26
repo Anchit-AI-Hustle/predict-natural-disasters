@@ -10298,7 +10298,7 @@
         "lon": 120,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -10389,6 +10389,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -10446,7 +10452,7 @@
         "lon": 117.4,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-10-01T01:59:46.333Z",
@@ -11065,6 +11071,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -11751,18 +11763,18 @@
       "hazardLabel": "Flood",
       "geography": {
         "country": "Nepal",
-        "region": null,
-        "lat": 27.2953,
-        "lon": 85.3649,
+        "region": "Bagmati Province · Rasuwagadhi · Bhote Koshi · Trishuli corridor",
+        "lat": 28.18,
+        "lon": 85.39,
         "locationPrecision": "regional"
       },
       "geometry": null,
       "onset": "2026-08-26T00:00:00.000Z",
       "end": null,
       "firstAuthoritativeReport": "2026-09-05T18:50:00.000Z",
-      "source": "GDACS",
+      "source": "GDACS verified snapshot",
       "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1104124&eventtype=FL",
-      "severity": "Severe",
+      "severity": "Extreme",
       "alert": "Red",
       "alertBasis": null,
       "deaths": 955,
@@ -11772,18 +11784,18 @@
       "displaced": 3458,
       "evacuated": null,
       "infrastructureImpact": null,
-      "impactLastUpdated": "2026-09-01T14:00:00.000Z",
-      "evidenceConfidence": "REPORTED",
+      "impactLastUpdated": "2026-09-05T18:50:00.000Z",
+      "evidenceConfidence": "CONFIRMED",
       "significant": true,
-      "significanceReason": "Raised to a red alert by the issuing authority.",
+      "significanceReason": "Deaths reported (955).",
       "matchedPredictionIds": null,
       "predictionCoverageStatus": null,
       "evidence": [
         {
           "id": "gdacs-FL-1104124",
-          "source": "GDACS",
+          "source": "GDACS verified snapshot",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1104124&eventtype=FL",
-          "updated": "2026-09-01T14:00:00.000Z",
+          "updated": "2026-09-05T18:50:00Z",
           "locationPrecision": "regional"
         }
       ],
@@ -18654,6 +18666,46 @@
           "from": 3458,
           "to": null,
           "note": "No longer reported upstream; the recorded figure is kept."
+        },
+        {
+          "at": "2026-12-26T09:55:35.655Z",
+          "observedAt": "2026-12-26T09:55:28.338Z",
+          "scanId": "scan-2026-12-26T09-55-28-338Z",
+          "field": "severity",
+          "from": "Severe",
+          "to": "Extreme"
+        },
+        {
+          "at": "2026-12-26T09:55:35.655Z",
+          "observedAt": "2026-12-26T09:55:28.338Z",
+          "scanId": "scan-2026-12-26T09-55-28-338Z",
+          "field": "impactLastUpdated",
+          "from": "2026-09-01T14:00:00.000Z",
+          "to": "2026-09-05T18:50:00.000Z"
+        },
+        {
+          "at": "2026-12-26T09:55:35.655Z",
+          "observedAt": "2026-12-26T09:55:28.338Z",
+          "scanId": "scan-2026-12-26T09-55-28-338Z",
+          "field": "evidenceConfidence",
+          "from": "REPORTED",
+          "to": "CONFIRMED"
+        },
+        {
+          "at": "2026-12-26T09:55:35.655Z",
+          "observedAt": "2026-12-26T09:55:28.338Z",
+          "scanId": "scan-2026-12-26T09-55-28-338Z",
+          "field": "source",
+          "from": "GDACS",
+          "to": "GDACS verified snapshot"
+        },
+        {
+          "at": "2026-12-26T09:55:35.655Z",
+          "observedAt": "2026-12-26T09:55:28.338Z",
+          "scanId": "scan-2026-12-26T09-55-28-338Z",
+          "field": "significanceReason",
+          "from": "Raised to a red alert by the issuing authority.",
+          "to": "Deaths reported (955)."
         }
       ]
     },
@@ -18711,7 +18763,7 @@
         "lon": -78.25,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -18796,6 +18848,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -19325,7 +19383,7 @@
         "lon": 90,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -19410,6 +19468,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -19467,7 +19531,7 @@
         "lon": 9,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -19552,6 +19616,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -20343,7 +20413,7 @@
         "lon": 120,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -20434,6 +20504,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -20549,7 +20625,7 @@
         "lon": -90.74152,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -20634,6 +20710,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -21165,7 +21247,7 @@
         "lon": -104.4,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-09-24T18:54:47.250Z",
@@ -21808,6 +21890,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "derivedIdHistory": [
@@ -22063,7 +22151,7 @@
         "lon": 83.7,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-09-23T20:02:54.928Z",
@@ -22694,6 +22782,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "revisions": [
@@ -23023,7 +23117,7 @@
         "lon": -84,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-10-12T21:47:56.268Z",
@@ -23588,6 +23682,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "derivedIdHistory": [
@@ -24693,7 +24793,7 @@
         "lon": 15.5,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -24784,6 +24884,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -24841,7 +24947,7 @@
         "lon": -80,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -24932,6 +25038,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -27710,7 +27822,7 @@
         "lon": -96.5,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-10-14T00:17:28.210Z",
@@ -28251,6 +28363,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "derivedIdHistory": [
@@ -29202,7 +29320,7 @@
         "lon": 161.2,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-10-14T17:09:28.297Z",
@@ -29755,6 +29873,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "revisions": [
@@ -31494,7 +31618,7 @@
         "lon": -108.6,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-10-15T04:37:13.765Z",
@@ -32047,6 +32171,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "derivedIdHistory": [
@@ -32629,7 +32759,7 @@
         "lon": -163.4,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-10-16T22:50:49.424Z",
@@ -33176,6 +33306,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "derivedIdHistory": [
@@ -35146,7 +35282,7 @@
         "lon": -72.29616,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -35237,6 +35373,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -36873,7 +37015,7 @@
         "lon": 89.1,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-10-26T06:11:59.454Z",
@@ -37384,6 +37526,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "derivedIdHistory": [
@@ -39149,7 +39297,7 @@
         "lon": -65,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -39240,6 +39388,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -39666,7 +39820,7 @@
         "lon": 84.8,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-11-01T13:22:10.962Z",
@@ -40105,6 +40259,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "derivedIdHistory": [
@@ -40809,7 +40969,7 @@
         "lon": -64,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -40906,6 +41066,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-26T02-58-39-702Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ]
     },
@@ -41734,23 +41900,23 @@
       ]
     },
     {
-      "eventId": "gdacs-FL-1104272",
+      "eventId": "reliefweb-https-reliefweb-int-disaster-ff-2026-000206-irq",
       "canonicalEventId": "OBS-flood-IRA-20261107T0000-n33e044",
       "hazard": "flood",
       "hazardLabel": "Flood",
       "geography": {
         "country": "Iraq",
-        "region": null,
-        "lat": 36.1912,
-        "lon": 44.0094,
-        "locationPrecision": "regional"
+        "region": "Iraq",
+        "lat": 33,
+        "lon": 44,
+        "locationPrecision": "country"
       },
       "geometry": null,
       "onset": "2026-11-07T00:00:00.000Z",
       "end": null,
       "firstAuthoritativeReport": "2026-11-07T00:00:00.000Z",
-      "source": "GDACS",
-      "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1104272&eventtype=FL",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/ff-2026-000206-irq",
       "severity": "Informational",
       "alert": "Green",
       "alertBasis": null,
@@ -41761,7 +41927,7 @@
       "displaced": null,
       "evacuated": null,
       "infrastructureImpact": null,
-      "impactLastUpdated": "2026-11-09T01:00:00.000Z",
+      "impactLastUpdated": "2026-11-07T00:00:00.000Z",
       "evidenceConfidence": "REPORTED",
       "significant": true,
       "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
@@ -41796,7 +41962,7 @@
         "lon": 44,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -41941,6 +42107,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "derivedIdHistory": [
@@ -42467,6 +42639,38 @@
           "field": "significanceReason",
           "from": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
           "to": "Declared a disaster by ReliefWeb / UN OCHA."
+        },
+        {
+          "at": "2026-12-26T09:55:35.655Z",
+          "observedAt": "2026-12-26T09:55:28.338Z",
+          "scanId": "scan-2026-12-26T09-55-28-338Z",
+          "field": "impactLastUpdated",
+          "from": "2026-11-09T01:00:00.000Z",
+          "to": "2026-11-07T00:00:00.000Z"
+        },
+        {
+          "at": "2026-12-26T09:55:35.655Z",
+          "observedAt": "2026-12-26T09:55:28.338Z",
+          "scanId": "scan-2026-12-26T09-55-28-338Z",
+          "field": "source",
+          "from": "GDACS",
+          "to": "ReliefWeb (UN OCHA)"
+        },
+        {
+          "at": "2026-12-26T09:55:35.655Z",
+          "observedAt": "2026-12-26T09:55:28.338Z",
+          "scanId": "scan-2026-12-26T09-55-28-338Z",
+          "field": "sourceUrl",
+          "from": "https://www.gdacs.org/report.aspx?eventid=1104272&eventtype=FL",
+          "to": "https://reliefweb.int/disaster/ff-2026-000206-irq"
+        },
+        {
+          "at": "2026-12-26T09:55:35.655Z",
+          "observedAt": "2026-12-26T09:55:28.338Z",
+          "scanId": "scan-2026-12-26T09-55-28-338Z",
+          "field": "eventId",
+          "from": "gdacs-FL-1104272",
+          "to": "reliefweb-https-reliefweb-int-disaster-ff-2026-000206-irq"
         }
       ]
     },
@@ -42945,7 +43149,7 @@
         "lon": 87.2,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-26T02:58:39.702Z",
+      "lastSeenAt": "2026-12-26T09:55:28.338Z",
       "sightings": [
         {
           "from": "2026-11-17T03:52:07.137Z",
@@ -43270,6 +43474,12 @@
           "to": "2026-12-26T02:58:39.702Z",
           "fromScan": "scan-2026-12-25T17-43-56-011Z",
           "toScan": "scan-2026-12-26T02-58-39-702Z"
+        },
+        {
+          "from": "2026-12-26T09:55:28.338Z",
+          "to": "2026-12-26T09:55:28.338Z",
+          "fromScan": "scan-2026-12-26T09-55-28-338Z",
+          "toScan": "scan-2026-12-26T09-55-28-338Z"
         }
       ],
       "derivedIdHistory": [
@@ -260808,7 +261018,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T02:58:48.941Z",
+  "updatedAt": "2026-12-26T09:55:35.655Z",
   "method": {
     "canonicalisation": "Provider records are grouped into one disaster when they share a hazard family and fall inside that hazard’s matching window. Where either record is placed at an area centre, kilometres between them say nothing, so the match is by country and time instead.",
     "significance": "An event enters this ledger when deaths or missing are reported, at least 1,000 people are displaced, at least 10,000 affected, an authority raised a red or orange alert, ReliefWeb declared a disaster, or an earthquake reached magnitude 6. Each row states which of those applied.",
@@ -260821,20 +261031,20 @@
     "observationsOnly": "Only a record whose evidence state is an observation is eligible. A forecast is not one, and neither is an official warning: a warning says severe weather is expected, and recording one as a disaster that happened would inflate the recall denominator and manufacture false negatives against forecasts that had nothing to miss. Each run states how many records it set aside on that ground, under lastRun.providerRecordsNotObservations."
   },
   "lastRun": {
-    "at": "2026-12-26T02:58:48.941Z",
-    "providerRecordsEvaluated": 866,
+    "at": "2026-12-26T09:55:35.655Z",
+    "providerRecordsEvaluated": 62,
     "providerRecordsNotObservations": {},
-    "canonicalEventsFound": 811,
-    "significant": 32,
-    "belowBarNotRecorded": 773,
-    "belowBarStillReconciled": 6,
-    "supportingObservationsKept": 4,
-    "sightingsWithheldFromRetainedSnapshots": 0,
+    "canonicalEventsFound": 61,
+    "significant": 21,
+    "belowBarNotRecorded": 37,
+    "belowBarStillReconciled": 3,
+    "supportingObservationsKept": 0,
+    "sightingsWithheldFromRetainedSnapshots": 1,
     "supportingObservationsHeld": 1977,
     "conditionalClaimsRead": 190,
     "supersededThisRun": 0,
     "reidentifiedThisRun": 0,
     "distinguishedFromCollidingIdThisRun": 0,
-    "belowSignificanceBar": 779
+    "belowSignificanceBar": 40
   }
 }
