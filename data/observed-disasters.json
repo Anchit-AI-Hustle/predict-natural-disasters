@@ -10842,7 +10842,7 @@
         "lon": 120,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T09:55:28.338Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -10939,6 +10939,12 @@
           "to": "2026-12-26T09:55:28.338Z",
           "fromScan": "scan-2026-12-26T09-55-28-338Z",
           "toScan": "scan-2026-12-26T09-55-28-338Z"
+        },
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ]
     },
@@ -10996,7 +11002,7 @@
         "lon": 117.4,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-10-01T01:59:46.333Z",
@@ -11666,9 +11672,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ]
     },
@@ -12355,18 +12361,18 @@
       "hazardLabel": "Flood",
       "geography": {
         "country": "Nepal",
-        "region": null,
-        "lat": 27.2953,
-        "lon": 85.3649,
+        "region": "Bagmati Province · Rasuwagadhi · Bhote Koshi · Trishuli corridor",
+        "lat": 28.18,
+        "lon": 85.39,
         "locationPrecision": "regional"
       },
       "geometry": null,
       "onset": "2026-08-26T00:00:00.000Z",
       "end": null,
       "firstAuthoritativeReport": "2026-09-05T18:50:00.000Z",
-      "source": "GDACS",
+      "source": "GDACS verified snapshot",
       "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1104124&eventtype=FL",
-      "severity": "Severe",
+      "severity": "Extreme",
       "alert": "Red",
       "alertBasis": null,
       "deaths": 955,
@@ -12376,18 +12382,18 @@
       "displaced": 3458,
       "evacuated": null,
       "infrastructureImpact": null,
-      "impactLastUpdated": "2026-09-01T14:00:00.000Z",
-      "evidenceConfidence": "REPORTED",
+      "impactLastUpdated": "2026-09-05T18:50:00.000Z",
+      "evidenceConfidence": "CONFIRMED",
       "significant": true,
-      "significanceReason": "Raised to a red alert by the issuing authority.",
+      "significanceReason": "Deaths reported (955).",
       "matchedPredictionIds": null,
       "predictionCoverageStatus": null,
       "evidence": [
         {
           "id": "gdacs-FL-1104124",
-          "source": "GDACS",
+          "source": "GDACS verified snapshot",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1104124&eventtype=FL",
-          "updated": "2026-09-01T14:00:00.000Z",
+          "updated": "2026-09-05T18:50:00Z",
           "locationPrecision": "regional"
         }
       ],
@@ -19602,6 +19608,46 @@
           "from": 3458,
           "to": null,
           "note": "No longer reported upstream; the recorded figure is kept."
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "severity",
+          "from": "Severe",
+          "to": "Extreme"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "impactLastUpdated",
+          "from": "2026-09-01T14:00:00.000Z",
+          "to": "2026-09-05T18:50:00.000Z"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "evidenceConfidence",
+          "from": "REPORTED",
+          "to": "CONFIRMED"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "source",
+          "from": "GDACS",
+          "to": "GDACS verified snapshot"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "significanceReason",
+          "from": "Raised to a red alert by the issuing authority.",
+          "to": "Deaths reported (955)."
         }
       ]
     },
@@ -20309,7 +20355,7 @@
         "lon": 90,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T09:55:28.338Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -20400,6 +20446,12 @@
           "to": "2026-12-26T09:55:28.338Z",
           "fromScan": "scan-2026-12-26T09-55-28-338Z",
           "toScan": "scan-2026-12-26T09-55-28-338Z"
+        },
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ]
     },
@@ -21387,7 +21439,7 @@
         "lon": 120,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T09:55:28.338Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -21484,6 +21536,12 @@
           "to": "2026-12-26T09:55:28.338Z",
           "fromScan": "scan-2026-12-26T09-55-28-338Z",
           "toScan": "scan-2026-12-26T09-55-28-338Z"
+        },
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ]
     },
@@ -21599,7 +21657,7 @@
         "lon": -90.74152,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T09:55:28.338Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -21690,6 +21748,12 @@
           "to": "2026-12-26T09:55:28.338Z",
           "fromScan": "scan-2026-12-26T09-55-28-338Z",
           "toScan": "scan-2026-12-26T09-55-28-338Z"
+        },
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ]
     },
@@ -22221,7 +22285,7 @@
         "lon": -104.4,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-09-24T18:54:47.250Z",
@@ -22915,9 +22979,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "derivedIdHistory": [
@@ -23173,7 +23237,7 @@
         "lon": 83.7,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-09-23T20:02:54.928Z",
@@ -23855,9 +23919,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "revisions": [
@@ -24187,7 +24251,7 @@
         "lon": -84,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-10-12T21:47:56.268Z",
@@ -24803,9 +24867,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "derivedIdHistory": [
@@ -25959,7 +26023,7 @@
         "lon": 15.5,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T09:55:28.338Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -26056,6 +26120,12 @@
           "to": "2026-12-26T09:55:28.338Z",
           "fromScan": "scan-2026-12-26T09-55-28-338Z",
           "toScan": "scan-2026-12-26T09-55-28-338Z"
+        },
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ]
     },
@@ -26113,7 +26183,7 @@
         "lon": -80,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T09:55:28.338Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -26210,6 +26280,12 @@
           "to": "2026-12-26T09:55:28.338Z",
           "fromScan": "scan-2026-12-26T09-55-28-338Z",
           "toScan": "scan-2026-12-26T09-55-28-338Z"
+        },
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ]
     },
@@ -27772,6 +27848,70 @@
       ]
     },
     {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-fl-2026-000229-pry",
+      "canonicalEventId": "OBS-flood-PAR-20261012T0000-s23w058",
+      "hazard": "flood",
+      "hazardLabel": "Flood",
+      "geography": {
+        "country": "Paraguay",
+        "region": "Paraguay",
+        "lat": -23.33333,
+        "lon": -58,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-10-12T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-10-12T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000229-pry",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-10-12T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-fl-2026-000229-pry",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000229-pry",
+          "updated": "2026-10-12T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-29T23:35:34.634Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Paraguay",
+        "region": "Paraguay",
+        "lat": -23.33333,
+        "lon": -58,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
+      "sightings": [
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
+        }
+      ]
+    },
+    {
       "eventId": "gdacs-EQ-1571219",
       "canonicalEventId": "OBS-earthquake-PAN-20261012T2320-n08w082",
       "hazard": "earthquake",
@@ -28988,7 +29128,7 @@
         "lon": -96.5,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-10-14T00:17:28.210Z",
@@ -29580,9 +29720,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "derivedIdHistory": [
@@ -30534,7 +30674,7 @@
         "lon": 161.2,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-10-14T17:09:28.297Z",
@@ -31138,9 +31278,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "revisions": [
@@ -32880,7 +33020,7 @@
         "lon": -108.6,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-10-15T04:37:13.765Z",
@@ -33484,9 +33624,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "derivedIdHistory": [
@@ -34069,7 +34209,7 @@
         "lon": -163.4,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-10-16T22:50:49.424Z",
@@ -34667,9 +34807,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "derivedIdHistory": [
@@ -36640,7 +36780,7 @@
         "lon": -72.29616,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T09:55:28.338Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -36737,6 +36877,12 @@
           "to": "2026-12-26T09:55:28.338Z",
           "fromScan": "scan-2026-12-26T09-55-28-338Z",
           "toScan": "scan-2026-12-26T09-55-28-338Z"
+        },
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ]
     },
@@ -38373,7 +38519,7 @@
         "lon": 89.1,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-10-26T06:11:59.454Z",
@@ -38935,9 +39081,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "derivedIdHistory": [
@@ -40703,7 +40849,7 @@
         "lon": -65,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-26T09:55:28.338Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -40800,6 +40946,12 @@
           "to": "2026-12-26T09:55:28.338Z",
           "fromScan": "scan-2026-12-26T09-55-28-338Z",
           "toScan": "scan-2026-12-26T09-55-28-338Z"
+        },
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ]
     },
@@ -41226,7 +41378,7 @@
         "lon": 84.8,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-11-01T13:22:10.962Z",
@@ -41716,9 +41868,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "derivedIdHistory": [
@@ -42423,7 +42575,7 @@
         "lon": -64,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-28T17:46:05.639Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -42532,6 +42684,76 @@
           "to": "2026-12-28T17:46:05.639Z",
           "fromScan": "scan-2026-12-28T17-46-05-639Z",
           "toScan": "scan-2026-12-28T17-46-05-639Z"
+        },
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
+        }
+      ]
+    },
+    {
+      "eventId": "reliefweb-https-reliefweb-int-disaster-fl-2026-000227-tza",
+      "canonicalEventId": "OBS-flood-TAN-20261103T0000-s06e035",
+      "hazard": "flood",
+      "hazardLabel": "Flood",
+      "geography": {
+        "country": "Tanzania",
+        "region": "Tanzania",
+        "lat": -6,
+        "lon": 35,
+        "locationPrecision": "country"
+      },
+      "geometry": null,
+      "onset": "2026-11-03T00:00:00.000Z",
+      "end": null,
+      "firstAuthoritativeReport": "2026-11-03T00:00:00.000Z",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000227-tza",
+      "severity": "Informational",
+      "alert": "Green",
+      "alertBasis": null,
+      "deaths": null,
+      "injuries": null,
+      "missing": null,
+      "affected": null,
+      "displaced": null,
+      "evacuated": null,
+      "infrastructureImpact": null,
+      "impactLastUpdated": "2026-11-03T00:00:00.000Z",
+      "evidenceConfidence": "REPORTED",
+      "significant": true,
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "matchedPredictionIds": null,
+      "predictionCoverageStatus": null,
+      "evidence": [
+        {
+          "id": "reliefweb-https-reliefweb-int-disaster-fl-2026-000227-tza",
+          "source": "ReliefWeb (UN OCHA)",
+          "sourceUrl": "https://reliefweb.int/disaster/fl-2026-000227-tza",
+          "updated": "2026-11-03T00:00:00.000Z",
+          "locationPrecision": "country"
+        }
+      ],
+      "mergeReasons": [],
+      "unattachedReason": null,
+      "firstRecordedAt": "2026-12-29T23:35:34.634Z",
+      "significanceAtEntry": "Declared a disaster by ReliefWeb / UN OCHA.",
+      "geographyAtFirstRecord": {
+        "country": "Tanzania",
+        "region": "Tanzania",
+        "lat": -6,
+        "lon": 35,
+        "locationPrecision": "country"
+      },
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
+      "sightings": [
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ]
     },
@@ -43360,23 +43582,23 @@
       ]
     },
     {
-      "eventId": "gdacs-FL-1104272",
+      "eventId": "reliefweb-https-reliefweb-int-disaster-ff-2026-000206-irq",
       "canonicalEventId": "OBS-flood-IRA-20261107T0000-n33e044",
       "hazard": "flood",
       "hazardLabel": "Flood",
       "geography": {
         "country": "Iraq",
-        "region": null,
-        "lat": 36.1912,
-        "lon": 44.0094,
-        "locationPrecision": "regional"
+        "region": "Iraq",
+        "lat": 33,
+        "lon": 44,
+        "locationPrecision": "country"
       },
       "geometry": null,
       "onset": "2026-11-07T00:00:00.000Z",
       "end": null,
       "firstAuthoritativeReport": "2026-11-07T00:00:00.000Z",
-      "source": "GDACS",
-      "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1104272&eventtype=FL",
+      "source": "ReliefWeb (UN OCHA)",
+      "sourceUrl": "https://reliefweb.int/disaster/ff-2026-000206-irq",
       "severity": "Informational",
       "alert": "Green",
       "alertBasis": null,
@@ -43387,10 +43609,10 @@
       "displaced": null,
       "evacuated": null,
       "infrastructureImpact": null,
-      "impactLastUpdated": "2026-11-09T01:00:00.000Z",
+      "impactLastUpdated": "2026-11-07T00:00:00.000Z",
       "evidenceConfidence": "REPORTED",
       "significant": true,
-      "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
+      "significanceReason": "Declared a disaster by ReliefWeb / UN OCHA.",
       "matchedPredictionIds": null,
       "predictionCoverageStatus": null,
       "evidence": [
@@ -43422,7 +43644,7 @@
         "lon": 44,
         "locationPrecision": "country"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-12T11:06:54.398Z",
@@ -43618,9 +43840,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "derivedIdHistory": [
@@ -44267,6 +44489,46 @@
           "field": "significanceReason",
           "from": "Declared a disaster by ReliefWeb / UN OCHA.",
           "to": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record."
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "impactLastUpdated",
+          "from": "2026-11-09T01:00:00.000Z",
+          "to": "2026-11-07T00:00:00.000Z"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "source",
+          "from": "GDACS",
+          "to": "ReliefWeb (UN OCHA)"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "sourceUrl",
+          "from": "https://www.gdacs.org/report.aspx?eventid=1104272&eventtype=FL",
+          "to": "https://reliefweb.int/disaster/ff-2026-000206-irq"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "eventId",
+          "from": "gdacs-FL-1104272",
+          "to": "reliefweb-https-reliefweb-int-disaster-ff-2026-000206-irq"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "significanceReason",
+          "from": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
+          "to": "Declared a disaster by ReliefWeb / UN OCHA."
         }
       ]
     },
@@ -44745,7 +45007,7 @@
         "lon": 87.2,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-11-17T03:52:07.137Z",
@@ -45121,9 +45383,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "derivedIdHistory": [
@@ -50159,7 +50421,7 @@
         "lon": 105.3684,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-16T12:22:01.842Z",
@@ -50307,9 +50569,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "revisions": [
@@ -50664,7 +50926,7 @@
         "lon": 147.6085,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-18T13:50:45.018Z",
@@ -50806,9 +51068,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -51244,7 +51506,7 @@
         "lon": 43.7259,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-20T00:55:46.139Z",
@@ -51374,9 +51636,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -51601,13 +51863,13 @@
       ]
     },
     {
-      "eventId": "usgs-us7000u8mq",
+      "eventId": "gdacs-EQ-1584449",
       "canonicalEventId": "OBS-earthquake-CHI-20261226T0858-n29e106",
       "hazard": "earthquake",
       "hazardLabel": "Earthquake",
       "geography": {
         "country": "China",
-        "region": "0 km WNW of Yunjin, China",
+        "region": null,
         "lat": 29.0843,
         "lon": 105.6369,
         "locationPrecision": "incident"
@@ -51616,8 +51878,8 @@
       "onset": "2026-12-26T08:58:07.116Z",
       "end": null,
       "firstAuthoritativeReport": "2026-12-26T13:34:22.047Z",
-      "source": "USGS",
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq",
+      "source": "GDACS",
+      "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584449&eventtype=EQ",
       "severity": "Moderate",
       "alert": "Orange",
       "alertBasis": "issued",
@@ -51628,7 +51890,7 @@
       "displaced": null,
       "evacuated": null,
       "infrastructureImpact": null,
-      "impactLastUpdated": "2026-12-26T13:34:22.047Z",
+      "impactLastUpdated": "2026-12-26T08:58:07.000Z",
       "evidenceConfidence": "REPORTED",
       "significant": true,
       "significanceReason": "Raised to an orange alert by the issuing authority.",
@@ -51647,8 +51909,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584449&eventtype=EQ",
           "updated": "2026-12-26T08:58:07.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8mq"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261226_0000113",
@@ -51670,7 +51931,7 @@
         "lon": 105.6369,
         "locationPrecision": "incident"
       },
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-26T16:22:42.742Z",
@@ -51716,9 +51977,43 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
+        }
+      ],
+      "revisions": [
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "impactLastUpdated",
+          "from": "2026-12-26T13:34:22.047Z",
+          "to": "2026-12-26T08:58:07.000Z"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "source",
+          "from": "USGS",
+          "to": "GDACS"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "sourceUrl",
+          "from": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq",
+          "to": "https://www.gdacs.org/report.aspx?eventid=1584449&eventtype=EQ"
+        },
+        {
+          "at": "2026-12-29T23:35:34.634Z",
+          "observedAt": "2026-12-29T23:35:29.533Z",
+          "scanId": "scan-2026-12-29T23-35-29-533Z",
+          "field": "eventId",
+          "from": "usgs-us7000u8mq",
+          "to": "gdacs-EQ-1584449"
         }
       ]
     }
@@ -230331,7 +230626,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -230497,9 +230792,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -230545,7 +230840,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -230711,9 +231006,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -230755,7 +231050,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -230915,9 +231210,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -230962,7 +231257,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -231128,9 +231423,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -231175,7 +231470,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -231341,9 +231636,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -231388,7 +231683,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -231554,9 +231849,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -231601,7 +231896,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -231767,9 +232062,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -231815,7 +232110,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -231975,9 +232270,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -232023,7 +232318,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -232177,9 +232472,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -232224,7 +232519,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -232390,9 +232685,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -232437,7 +232732,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -232609,9 +232904,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -232649,7 +232944,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -232803,9 +233098,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -232850,7 +233145,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -233016,9 +233311,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -233063,7 +233358,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -233229,9 +233524,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -233276,7 +233571,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-13T02:52:30.245Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-13T02:52:22.140Z",
@@ -233442,9 +233737,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -233490,7 +233785,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-14T07:50:56.289Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-14T07:50:51.157Z",
@@ -233644,9 +233939,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -234600,7 +234895,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-16T12:22:07.800Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-16T12:22:01.842Z",
@@ -234748,9 +235043,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -235621,7 +235916,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-16T12:22:07.800Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-16T12:22:01.842Z",
@@ -235769,9 +236064,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -236036,7 +236331,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-17T09:46:53.574Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-17T09:46:48.131Z",
@@ -236190,9 +236485,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -236267,7 +236562,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-17T09:46:53.574Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-17T09:46:48.131Z",
@@ -236421,9 +236716,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -236601,7 +236896,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-17T09:46:53.574Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-17T09:46:48.131Z",
@@ -236755,9 +237050,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -236795,7 +237090,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-17T21:12:16.891Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-17T21:12:12.165Z",
@@ -236925,9 +237220,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -236965,7 +237260,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-17T21:12:16.891Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-17T21:12:12.165Z",
@@ -237083,9 +237378,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -237138,7 +237433,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-17T21:12:16.891Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-17T21:12:12.165Z",
@@ -237286,9 +237581,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -237326,7 +237621,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-17T21:12:16.891Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-17T21:12:12.165Z",
@@ -237432,9 +237727,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -239147,7 +239442,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-18T06:33:28.093Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-18T06:33:23.911Z",
@@ -239295,9 +239590,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -239666,7 +239961,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-18T13:50:52.486Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-18T13:50:45.018Z",
@@ -239808,9 +240103,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -239867,7 +240162,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-19T02:07:48.577Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-19T02:07:43.475Z",
@@ -240003,9 +240298,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -240059,7 +240354,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-19T02:07:48.577Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-19T02:07:43.475Z",
@@ -240195,9 +240490,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -240243,7 +240538,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-19T02:07:48.577Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-19T02:07:43.475Z",
@@ -240325,9 +240620,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -240424,7 +240719,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-19T07:52:45.418Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-19T07:52:38.520Z",
@@ -240560,9 +240855,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -240619,7 +240914,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-19T07:52:45.418Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-19T07:52:38.520Z",
@@ -240755,9 +241050,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -240818,7 +241113,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-20T00:55:54.560Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-20T00:55:46.139Z",
@@ -240948,9 +241243,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -241003,7 +241298,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-20T00:55:54.560Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-20T00:55:46.139Z",
@@ -241133,9 +241428,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -246124,7 +246419,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-20T06:16:59.767Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-20T06:16:54.754Z",
@@ -246254,9 +246549,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -246665,7 +246960,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-20T06:16:59.767Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-20T06:16:54.754Z",
@@ -246795,9 +247090,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -246854,7 +247149,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-20T12:31:14.743Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-20T12:31:09.674Z",
@@ -246978,9 +247273,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -251101,7 +251396,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-21T17:54:23.531Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-21T17:54:19.044Z",
@@ -251207,9 +251502,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -251459,7 +251754,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-21T17:54:23.531Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-21T17:54:19.044Z",
@@ -251565,9 +251860,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -251616,7 +251911,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-21T17:54:23.531Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-21T17:54:19.044Z",
@@ -251722,9 +252017,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -253395,7 +253690,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-22T00:33:06.255Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-22T00:33:00.565Z",
@@ -253495,9 +253790,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -254092,7 +254387,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-22T00:33:06.255Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-22T00:33:00.565Z",
@@ -254192,9 +254487,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -255537,7 +255832,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-22T15:52:11.967Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-22T15:52:06.289Z",
@@ -255625,9 +255920,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -255952,7 +256247,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-22T15:52:11.967Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-22T15:52:06.289Z",
@@ -256040,9 +256335,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -257226,7 +257521,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-23T02:18:13.176Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-23T02:18:05.831Z",
@@ -257314,9 +257609,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -258811,8 +259106,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1583994&eventtype=EQ",
           "updated": "2026-12-23T12:02:52.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u82k"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261223_0000184",
@@ -258826,7 +259120,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-23T17:15:15.307Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-23T17:15:08.313Z",
@@ -258902,9 +259196,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -259343,7 +259637,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-23T17:15:15.307Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-23T17:15:08.313Z",
@@ -259419,9 +259713,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -263041,14 +263335,13 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584665&eventtype=EQ",
           "updated": "2026-12-23T13:01:43.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u86v"
+          "locationPrecision": "incident"
         }
       ],
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-23T21:57:00.108Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-23T21:56:55.974Z",
@@ -263124,9 +263417,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -264197,8 +264490,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584082&eventtype=EQ",
           "updated": "2026-12-23T20:58:29.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u86p"
+          "locationPrecision": "incident"
         },
         {
           "id": "usgs-us7000u86p",
@@ -264211,7 +264503,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-23T21:57:00.108Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-23T21:56:55.974Z",
@@ -264287,9 +264579,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -265017,14 +265309,13 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584114&eventtype=EQ",
           "updated": "2026-12-24T01:55:45.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u88z"
+          "locationPrecision": "incident"
         }
       ],
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-24T02:36:39.482Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-24T02:36:33.984Z",
@@ -265100,9 +265391,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -265141,14 +265432,13 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584115&eventtype=EQ",
           "updated": "2026-12-24T02:04:11.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u890"
+          "locationPrecision": "incident"
         }
       ],
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-24T02:36:39.482Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-24T02:36:33.984Z",
@@ -265224,9 +265514,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -265614,8 +265904,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584135&eventtype=EQ",
           "updated": "2026-12-24T04:06:29.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u89g"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261224_0000056",
@@ -265629,7 +265918,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-24T10:19:05.345Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-24T10:19:01.585Z",
@@ -265699,9 +265988,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -266585,8 +266874,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584190&eventtype=EQ",
           "updated": "2026-12-24T14:22:39.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8bi"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261224_0000202",
@@ -266600,7 +266888,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-24T17:42:55.975Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-24T17:42:50.622Z",
@@ -266664,9 +266952,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -267916,8 +268204,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584235&eventtype=EQ",
           "updated": "2026-12-24T23:00:23.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8dl"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261224_0000319",
@@ -267931,7 +268218,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-25T03:04:36.101Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-25T03:04:32.027Z",
@@ -267995,9 +268282,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -270563,7 +270850,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-25T17:44:01.746Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-25T17:43:56.011Z",
@@ -270615,9 +270902,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -270756,8 +271043,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584342&eventtype=EQ",
           "updated": "2026-12-25T15:18:16.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8i2"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261225_0000219",
@@ -270771,7 +271057,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-25T17:44:01.746Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-25T17:43:56.011Z",
@@ -270823,9 +271109,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -272347,8 +272633,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584383&eventtype=EQ",
           "updated": "2026-12-25T21:52:23.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8jv"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261225_0000313",
@@ -272362,7 +272647,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-25T22:52:36.395Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-25T22:52:32.520Z",
@@ -272414,9 +272699,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -272431,6 +272716,10 @@
         {
           "claim": "OUT-aftershock-usgs-us7000u8jv|Earthquake aftershock sequence|2026-12-25T21:52:23.612Z|2027-01-01T21:52:23.612Z|Indonesia|199 km N of Palu, Indonesia|0.893|119.930|event|-",
           "subject": "usgs-us7000u8jv"
+        },
+        {
+          "claim": "OUT-aftershock-gdacs-EQ-1584383|Earthquake aftershock sequence|2026-12-25T21:52:23.000Z|2027-01-01T21:52:23.000Z|Indonesia|Earthquake in Indonesia|0.893|119.930|event|-",
+          "subject": "gdacs-EQ-1584383"
         }
       ]
     },
@@ -274641,8 +274930,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584496&eventtype=EQ",
           "updated": "2026-12-26T21:08:37.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8pf"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261226_0000234",
@@ -274656,7 +274944,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-27T00:45:08.725Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-27T00:45:04.470Z",
@@ -274702,9 +274990,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -274715,6 +275003,10 @@
         {
           "claim": "OUT-aftershock-usgs-us7000u8pf|Earthquake aftershock sequence|2026-12-26T21:08:37.510Z|2027-01-02T21:08:37.510Z|Indonesia|190 km SSE of Baubau, Indonesia|-6.954|123.466|event|-",
           "subject": "usgs-us7000u8pf"
+        },
+        {
+          "claim": "OUT-aftershock-gdacs-EQ-1584496|Earthquake aftershock sequence|2026-12-26T21:08:37.000Z|2027-01-02T21:08:37.000Z|Indonesia|Earthquake in Indonesia|-6.954|123.466|event|-",
+          "subject": "gdacs-EQ-1584496"
         }
       ]
     },
@@ -274848,7 +275140,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-27T00:45:08.725Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-27T00:45:04.470Z",
@@ -274894,9 +275186,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -275253,14 +275545,13 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584512&eventtype=EQ",
           "updated": "2026-12-26T00:25:22.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8kr"
+          "locationPrecision": "incident"
         }
       ],
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-27T07:12:23.073Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-27T07:12:17.842Z",
@@ -275300,9 +275591,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -275509,8 +275800,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584547&eventtype=EQ",
           "updated": "2026-12-27T04:03:08.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8rs"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261227_0000055",
@@ -275524,7 +275814,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-27T07:12:23.073Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-27T07:12:17.842Z",
@@ -275564,9 +275854,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -275689,8 +275979,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584556&eventtype=EQ",
           "updated": "2026-12-27T04:49:56.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8ry"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261227_0000068",
@@ -275704,7 +275993,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-27T07:12:23.073Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-27T07:12:17.842Z",
@@ -275744,9 +276033,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -278277,7 +278566,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-27T23:50:50.457Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-27T23:50:44.915Z",
@@ -278311,9 +278600,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -278430,8 +278719,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584676&eventtype=EQ",
           "updated": "2026-12-27T21:29:19.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8wj"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261227_0000307",
@@ -278453,8 +278741,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584679&eventtype=EQ",
           "updated": "2026-12-27T21:43:33.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8wl"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261227_0000312",
@@ -278468,7 +278755,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-27T23:50:50.457Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-27T23:50:44.915Z",
@@ -278496,9 +278783,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -278513,6 +278800,14 @@
         {
           "claim": "OUT-aftershock-usgs-us7000u8wj|Earthquake aftershock sequence|2026-12-27T21:29:19.461Z|2027-01-03T21:29:19.461Z|Papua New Guinea|216 km SE of Lorengau, Papua New Guinea|-3.324|148.733|event|-",
           "subject": "usgs-us7000u8wj"
+        },
+        {
+          "claim": "OUT-aftershock-gdacs-EQ-1584676|Earthquake aftershock sequence|2026-12-27T21:29:19.000Z|2027-01-03T21:29:19.000Z|Bismarck Sea|Earthquake in Bismarck Sea|-3.317|148.684|event|-",
+          "subject": "gdacs-EQ-1584676"
+        },
+        {
+          "claim": "OUT-aftershock-gdacs-EQ-1584679|Earthquake aftershock sequence|2026-12-27T21:43:33.000Z|2027-01-03T21:43:33.000Z|Papua New Guinea|Earthquake in Papua New Guinea|-3.504|148.899|event|-",
+          "subject": "gdacs-EQ-1584679"
         }
       ]
     },
@@ -279345,14 +279640,13 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584060&eventtype=EQ",
           "updated": "2026-12-23T19:45:57.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u85g"
+          "locationPrecision": "incident"
         }
       ],
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-28T17:46:11.533Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-28T17:46:05.639Z",
@@ -279374,9 +279668,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -279844,8 +280138,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584752&eventtype=EQ",
           "updated": "2026-12-28T07:08:44.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u8z1"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261228_0000088",
@@ -279859,7 +280152,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-28T17:46:11.533Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-28T17:46:05.639Z",
@@ -279881,15 +280174,19 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
         {
           "claim": "OUT-aftershock-usgs-us7000u8z1|Earthquake aftershock sequence|2026-12-28T07:08:44.591Z|2027-01-04T07:08:44.591Z|Fiji|295 km E of Levuka, Fiji|-17.994|-177.896|event|-",
           "subject": "usgs-us7000u8z1"
+        },
+        {
+          "claim": "OUT-aftershock-gdacs-EQ-1584752|Earthquake aftershock sequence|2026-12-28T07:08:44.000Z|2027-01-04T07:08:44.000Z|Fiji|Earthquake in Fiji|-17.994|-177.896|event|-",
+          "subject": "gdacs-EQ-1584752"
         }
       ]
     },
@@ -280801,8 +281098,7 @@
           "source": "GDACS",
           "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584865&eventtype=EQ",
           "updated": "2026-12-28T18:45:33.000Z",
-          "locationPrecision": null,
-          "mergedUpstream": "usgs-us7000u91t"
+          "locationPrecision": "incident"
         },
         {
           "id": "emsc-20261228_0000270",
@@ -280816,7 +281112,7 @@
       "significant": false,
       "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
       "firstRecordedAt": "2026-12-29T01:52:28.637Z",
-      "lastSeenAt": "2026-12-29T17:58:47.537Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
       "sightings": [
         {
           "from": "2026-12-29T01:52:22.967Z",
@@ -280832,9 +281128,9 @@
         },
         {
           "from": "2026-12-29T17:58:47.537Z",
-          "to": "2026-12-29T17:58:47.537Z",
+          "to": "2026-12-29T23:35:29.533Z",
           "fromScan": "scan-2026-12-29T17-58-47-537Z",
-          "toScan": "scan-2026-12-29T17-58-47-537Z"
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
         }
       ],
       "keptFor": [
@@ -281156,9 +281452,161 @@
           "subject": "usgs-us7000u7qu"
         }
       ]
+    },
+    {
+      "canonicalEventId": "OBS-earthquake-IND-20261224T1437-n06e126",
+      "hazard": "earthquake",
+      "hazardLabel": "Earthquake",
+      "onset": "2026-12-24T14:37:12.000Z",
+      "end": null,
+      "geography": {
+        "country": "Indonesia",
+        "region": null,
+        "lat": 5.6923,
+        "lon": 126.344,
+        "locationPrecision": "incident"
+      },
+      "magnitude": null,
+      "source": "GDACS",
+      "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584191&eventtype=EQ",
+      "evidence": [
+        {
+          "id": "gdacs-EQ-1584191",
+          "source": "GDACS",
+          "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584191&eventtype=EQ",
+          "updated": "2026-12-24T14:37:12.000Z",
+          "locationPrecision": "incident"
+        }
+      ],
+      "significant": false,
+      "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
+      "firstRecordedAt": "2026-12-29T23:35:34.634Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
+      "sightings": [
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
+        }
+      ],
+      "keptFor": [
+        {
+          "claim": "OUT-aftershock-gdacs-EQ-1583169|Earthquake aftershock sequence|2026-12-18T07:06:48.000Z|2026-12-25T07:06:48.000Z|Indonesia|Earthquake in Indonesia|-9.487|121.398|event|-",
+          "subject": "gdacs-EQ-1583169"
+        },
+        {
+          "claim": "OUT-aftershock-usgs-us7000u6yx|Earthquake aftershock sequence|2026-12-18T07:06:48.168Z|2026-12-25T07:06:48.168Z|Indonesia|76 km SSW of Ende, Indonesia|-9.487|121.398|event|-",
+          "subject": "usgs-us7000u6yx"
+        },
+        {
+          "claim": "OUT-aftershock-gdacs-EQ-1583318|Earthquake aftershock sequence|2026-12-19T06:03:01.000Z|2026-12-26T06:03:01.000Z|Indonesia|Earthquake in Indonesia|-5.059|130.419|event|-",
+          "subject": "gdacs-EQ-1583318"
+        },
+        {
+          "claim": "OUT-aftershock-usgs-us7000u78j|Earthquake aftershock sequence|2026-12-19T06:03:01.622Z|2026-12-26T06:03:01.622Z|Indonesia|252 km SE of Masohi, Indonesia|-5.059|130.419|event|-",
+          "subject": "usgs-us7000u78j"
+        }
+      ]
+    },
+    {
+      "canonicalEventId": "OBS-earthquake-IND-20261227T0159-s07e128",
+      "hazard": "earthquake",
+      "hazardLabel": "Earthquake",
+      "onset": "2026-12-27T01:59:25.000Z",
+      "end": null,
+      "geography": {
+        "country": "Indonesia",
+        "region": null,
+        "lat": -7.3514,
+        "lon": 127.6472,
+        "locationPrecision": "incident"
+      },
+      "magnitude": null,
+      "source": "GDACS",
+      "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584531&eventtype=EQ",
+      "evidence": [
+        {
+          "id": "gdacs-EQ-1584531",
+          "source": "GDACS",
+          "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584531&eventtype=EQ",
+          "updated": "2026-12-27T01:59:25.000Z",
+          "locationPrecision": "incident"
+        }
+      ],
+      "significant": false,
+      "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
+      "firstRecordedAt": "2026-12-29T23:35:34.634Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
+      "sightings": [
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
+        }
+      ],
+      "keptFor": [
+        {
+          "claim": "OUT-aftershock-usgs-us7000u8jv|Earthquake aftershock sequence|2026-12-25T21:52:23.612Z|2027-01-01T21:52:23.612Z|Indonesia|199 km N of Palu, Indonesia|0.893|119.930|event|-",
+          "subject": "usgs-us7000u8jv"
+        },
+        {
+          "claim": "OUT-aftershock-usgs-us7000u8pf|Earthquake aftershock sequence|2026-12-26T21:08:37.510Z|2027-01-02T21:08:37.510Z|Indonesia|190 km SSE of Baubau, Indonesia|-6.954|123.466|event|-",
+          "subject": "usgs-us7000u8pf"
+        }
+      ]
+    },
+    {
+      "canonicalEventId": "OBS-earthquake-IND-20261227T0230-n05e127",
+      "hazard": "earthquake",
+      "hazardLabel": "Earthquake",
+      "onset": "2026-12-27T02:30:34.000Z",
+      "end": null,
+      "geography": {
+        "country": "Indonesia",
+        "region": null,
+        "lat": 5.326,
+        "lon": 126.5033,
+        "locationPrecision": "incident"
+      },
+      "magnitude": null,
+      "source": "GDACS",
+      "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584536&eventtype=EQ",
+      "evidence": [
+        {
+          "id": "gdacs-EQ-1584536",
+          "source": "GDACS",
+          "sourceUrl": "https://www.gdacs.org/report.aspx?eventid=1584536&eventtype=EQ",
+          "updated": "2026-12-27T02:30:34.000Z",
+          "locationPrecision": "incident"
+        }
+      ],
+      "significant": false,
+      "significanceReason": "No reported casualties, displacement or authority alert level that would make this a disaster rather than a hazard record.",
+      "firstRecordedAt": "2026-12-29T23:35:34.634Z",
+      "lastSeenAt": "2026-12-29T23:35:29.533Z",
+      "sightings": [
+        {
+          "from": "2026-12-29T23:35:29.533Z",
+          "to": "2026-12-29T23:35:29.533Z",
+          "fromScan": "scan-2026-12-29T23-35-29-533Z",
+          "toScan": "scan-2026-12-29T23-35-29-533Z"
+        }
+      ],
+      "keptFor": [
+        {
+          "claim": "OUT-aftershock-usgs-us7000u8jv|Earthquake aftershock sequence|2026-12-25T21:52:23.612Z|2027-01-01T21:52:23.612Z|Indonesia|199 km N of Palu, Indonesia|0.893|119.930|event|-",
+          "subject": "usgs-us7000u8jv"
+        },
+        {
+          "claim": "OUT-aftershock-usgs-us7000u8pf|Earthquake aftershock sequence|2026-12-26T21:08:37.510Z|2027-01-02T21:08:37.510Z|Indonesia|190 km SSE of Baubau, Indonesia|-6.954|123.466|event|-",
+          "subject": "usgs-us7000u8pf"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-29T17:58:52.985Z",
+  "updatedAt": "2026-12-29T23:35:34.634Z",
   "method": {
     "canonicalisation": "Provider records are grouped into one disaster when they share a hazard family and fall inside that hazard’s matching window. Where either record is placed at an area centre, kilometres between them say nothing, so the match is by country and time instead.",
     "significance": "An event enters this ledger when deaths or missing are reported, at least 1,000 people are displaced, at least 10,000 affected, an authority raised a red or orange alert, ReliefWeb declared a disaster, or an earthquake reached magnitude 6. Each row states which of those applied.",
@@ -281171,22 +281619,20 @@
     "observationsOnly": "Only a record whose evidence state is an observation is eligible. A forecast is not one, and neither is an official warning: a warning says severe weather is expected, and recording one as a disaster that happened would inflate the recall denominator and manufacture false negatives against forecasts that had nothing to miss. Each run states how many records it set aside on that ground, under lastRun.providerRecordsNotObservations."
   },
   "lastRun": {
-    "at": "2026-12-29T17:58:52.985Z",
-    "providerRecordsEvaluated": 1042,
-    "providerRecordsNotObservations": {
-      "official-warning": 25
-    },
-    "canonicalEventsFound": 856,
-    "significant": 21,
-    "belowBarNotRecorded": 829,
-    "belowBarStillReconciled": 6,
-    "supportingObservationsKept": 1,
-    "sightingsWithheldFromRetainedSnapshots": 0,
-    "supportingObservationsHeld": 2089,
-    "conditionalClaimsRead": 195,
+    "at": "2026-12-29T23:35:34.634Z",
+    "providerRecordsEvaluated": 357,
+    "providerRecordsNotObservations": {},
+    "canonicalEventsFound": 341,
+    "significant": 24,
+    "belowBarNotRecorded": 313,
+    "belowBarStillReconciled": 4,
+    "supportingObservationsKept": 3,
+    "sightingsWithheldFromRetainedSnapshots": 1,
+    "supportingObservationsHeld": 2092,
+    "conditionalClaimsRead": 200,
     "supersededThisRun": 0,
     "reidentifiedThisRun": 0,
     "distinguishedFromCollidingIdThisRun": 0,
-    "belowSignificanceBar": 835
+    "belowSignificanceBar": 317
   }
 }
