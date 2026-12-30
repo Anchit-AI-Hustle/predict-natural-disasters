@@ -24001,6 +24001,86 @@
           "failureReason": "did not answer in time: no answer within 3 s"
         }
       ]
+    },
+    {
+      "scanId": "scan-2026-12-30T15-06-36-909Z",
+      "scanTimestamp": "2026-12-30T15:06:36.909Z",
+      "engineVersion": "scan-1.0.0",
+      "providerVersion": "9c77e423650d",
+      "providers": [
+        {
+          "provider": "gdacs",
+          "status": "INCOMPLETE_SCAN",
+          "success": true,
+          "recordsEvaluated": 780,
+          "recordsServed": 706,
+          "dataFreshness": "2026-12-30T03:48:10.000Z",
+          "failureReason": "GDACS was not read in full for drought, earthquake, wildfire: the search failed or every page asked for came back full."
+        },
+        {
+          "provider": "usgs",
+          "status": "SCANNED",
+          "success": true,
+          "recordsEvaluated": 353,
+          "recordsServed": 333,
+          "dataFreshness": "2026-12-30T15:01:20.406Z",
+          "failureReason": null
+        },
+        {
+          "provider": "emsc",
+          "status": "DATA_UNAVAILABLE",
+          "success": false,
+          "recordsEvaluated": 0,
+          "recordsServed": 0,
+          "dataFreshness": null,
+          "failureReason": "did not answer in time: no answer within 3 s"
+        },
+        {
+          "provider": "eonet",
+          "status": "DATA_UNAVAILABLE",
+          "success": false,
+          "recordsEvaluated": 0,
+          "recordsServed": 0,
+          "dataFreshness": null,
+          "failureReason": "did not answer in time: no answer within 3 s"
+        },
+        {
+          "provider": "nhc",
+          "status": "SCANNED",
+          "success": true,
+          "recordsEvaluated": 0,
+          "recordsServed": 0,
+          "dataFreshness": null,
+          "failureReason": null
+        },
+        {
+          "provider": "nws",
+          "status": "INCOMPLETE_SCAN",
+          "success": true,
+          "recordsEvaluated": 5,
+          "recordsServed": 5,
+          "dataFreshness": "2026-12-30T14:36:00.000Z",
+          "failureReason": "124 alert(s) could not be placed and were left out."
+        },
+        {
+          "provider": "reliefweb",
+          "status": "DATA_UNAVAILABLE",
+          "success": false,
+          "recordsEvaluated": 0,
+          "recordsServed": 0,
+          "dataFreshness": null,
+          "failureReason": "Too many subrequests by single Worker invocation. To configure this limit, refer to https://developers.cloudflare.com/workers/wrangler/configuration/#limits"
+        },
+        {
+          "provider": "usgs_volcano",
+          "status": "SCANNED",
+          "success": true,
+          "recordsEvaluated": 0,
+          "recordsServed": 0,
+          "dataFreshness": null,
+          "failureReason": null
+        }
+      ]
     }
   ],
   "engineVersion": "scan-1.0.0",
@@ -24729,70 +24809,70 @@
   },
   "providerVersionNote": "Each scan records the provider definitions in force when it ran, under providerVersions. A definition is never applied backwards: widening a provider’s scope or calling it exhaustive changes what future scans can establish, never what past ones did.",
   "aggregate": {
-    "scansRecorded": 300,
+    "scansRecorded": 301,
     "byProvider": {
       "gdacs": {
-        "scans": 300,
+        "scans": 301,
         "byStatus": {
           "SCANNED": 21,
-          "INCOMPLETE_SCAN": 269,
+          "INCOMPLETE_SCAN": 270,
           "DATA_UNAVAILABLE": 10
         },
-        "recordsEvaluated": 205264
+        "recordsEvaluated": 206044
       },
       "usgs": {
-        "scans": 300,
+        "scans": 301,
         "byStatus": {
-          "SCANNED": 274,
+          "SCANNED": 275,
           "DATA_UNAVAILABLE": 26
         },
-        "recordsEvaluated": 100114
+        "recordsEvaluated": 100467
       },
       "emsc": {
-        "scans": 300,
+        "scans": 301,
         "byStatus": {
           "SCANNED": 261,
-          "DATA_UNAVAILABLE": 39
+          "DATA_UNAVAILABLE": 40
         },
         "recordsEvaluated": 20880
       },
       "eonet": {
-        "scans": 300,
+        "scans": 301,
         "byStatus": {
           "SCANNED": 245,
-          "DATA_UNAVAILABLE": 55
+          "DATA_UNAVAILABLE": 56
         },
         "recordsEvaluated": 73500
       },
       "nhc": {
-        "scans": 300,
+        "scans": 301,
         "byStatus": {
-          "SCANNED": 273,
+          "SCANNED": 274,
           "DATA_UNAVAILABLE": 27
         },
         "recordsEvaluated": 273
       },
       "nws": {
-        "scans": 300,
+        "scans": 301,
         "byStatus": {
-          "INCOMPLETE_SCAN": 191,
+          "INCOMPLETE_SCAN": 192,
           "SCANNED": 79,
           "DATA_UNAVAILABLE": 30
         },
-        "recordsEvaluated": 4750
+        "recordsEvaluated": 4755
       },
       "reliefweb": {
-        "scans": 300,
+        "scans": 301,
         "byStatus": {
-          "DATA_UNAVAILABLE": 263,
+          "DATA_UNAVAILABLE": 264,
           "INCOMPLETE_SCAN": 37
         },
         "recordsEvaluated": 263
       },
       "usgs_volcano": {
-        "scans": 300,
+        "scans": 301,
         "byStatus": {
-          "SCANNED": 264,
+          "SCANNED": 265,
           "DATA_UNAVAILABLE": 36
         },
         "recordsEvaluated": 925
@@ -24800,10 +24880,10 @@
     }
   },
   "retention": {
-    "detailedScansRetained": 300,
+    "detailedScansRetained": 301,
     "retainLimit": 2000,
     "detailFrom": "2026-09-23T11:08:51.550Z",
     "note": "Per-scan detail is held for the most recent 2000 scans. Coverage before detailFrom cannot be established from this ledger and must be reported as DATA_UNAVAILABLE, never as scanned or unscanned."
   },
-  "updatedAt": "2026-12-30T06:21:45.379Z"
+  "updatedAt": "2026-12-30T15:06:36.909Z"
 }
