@@ -2,313 +2,6 @@
   "schemaVersion": 1,
   "runs": [
     {
-      "at": "2026-10-24T23:12:56.223Z",
-      "sinceHours": 2.41,
-      "active": 65,
-      "baseline": false,
-      "added": [
-        {
-          "id": "OUT-0-fc78fc47ee3e21e40ad08c905260dacc9bae01b7-001-1",
-          "type": "Severe Storm",
-          "title": "Severe Storm risk in Dona Ana, New Mexico and 1 nearby area, United States - 2-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-24T23:09:00.000Z",
-          "targetEnd": "2026-10-26T23:09:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-0-c02b7279bf9e5230d767240886fb0a84fa8a3195-001-1",
-          "type": "Flood",
-          "title": "Flood risk in Lincoln, New Mexico, United States - 3-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-24T23:04:00.000Z",
-          "targetEnd": "2026-10-27T23:04:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-0-8883571d9d5e3909e67ac344c6655db25115b0da-028-1",
-          "type": "Storm Warning",
-          "title": "Storm Warning risk in Kiska to Attu Bering Side, United States - 2-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-24T22:19:00.000Z",
-          "targetEnd": "2026-10-26T22:19:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-aftershock-usgs-us6000u4mn",
-          "type": "Earthquake aftershock sequence",
-          "title": "Aftershock risk near Bouvet Island region - 7-day forecast",
-          "country": "Bouvet Island region",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-24T15:24:19.882Z",
-          "targetEnd": "2026-10-31T15:24:19.882Z",
-          "provider": "usgs"
-        },
-        {
-          "id": "OUT-eonet-EONET_25339",
-          "type": "Tropical Cyclone",
-          "title": "Storm risk from Super Typhoon Champi - 5-day forecast",
-          "country": "western North Pacific",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-24T18:00:00.000Z",
-          "targetEnd": "2026-10-29T18:00:00.000Z",
-          "provider": "eonet"
-        },
-        {
-          "id": "OUT-gdacs-WF-1033170",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Australia - 3-day forecast",
-          "country": "Australia",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-24T00:00:00.000Z",
-          "targetEnd": "2026-10-27T00:00:00.000Z",
-          "provider": "gdacs"
-        }
-      ],
-      "raised": [],
-      "lowered": [],
-      "windowMoved": [
-        {
-          "id": "OUT-gdacs-WF-1033087",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Russia - 3-day forecast",
-          "country": "Russia",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-24T00:00:00.000Z",
-          "targetEnd": "2026-10-27T00:00:00.000Z",
-          "provider": "gdacs",
-          "fromEnd": "2026-10-26T00:00:00.000Z",
-          "toEnd": "2026-10-27T00:00:00.000Z"
-        }
-      ],
-      "gone": [
-        {
-          "id": "OUT-gdacs-TC-1001338",
-          "type": "Tropical Cyclone",
-          "title": "Storm risk from Super Typhoon Champi - 5-day forecast",
-          "country": "Philippines, Guam, Northern Mariana Islands, Japan",
-          "alert": "High",
-          "rank": 3,
-          "targetStart": "2026-10-23T00:00:00.000Z",
-          "targetEnd": "2026-10-28T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-aftershock-emsc-20261024_0000373",
-          "type": "Earthquake aftershock sequence",
-          "title": "Aftershock risk near Near East Coast of Kamchatka - 7-day forecast",
-          "country": "NEAR EAST COAST OF KAMCHATKA",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-24T20:34:58.590Z",
-          "targetEnd": "2026-10-31T20:34:58.590Z",
-          "provider": "emsc"
-        },
-        {
-          "id": "OUT-0-69f8324b7c1f87a5da813ed0c60377c45a12b9a4-001-1",
-          "type": "Flood",
-          "title": "Flood risk in Upper Tularosa Valley and 5 nearby areas, United States - 3-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-24T19:29:00.000Z",
-          "targetEnd": "2026-10-27T19:29:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-0-9b4429da659d28db00fb08fc0e3ae6fa5f792a9a-001-1",
-          "type": "Severe Storm",
-          "title": "Severe Storm risk in Western Arctic Coast, United States - 2-day forecast",
-          "country": "United States",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-24T17:49:00.000Z",
-          "targetEnd": "2026-10-26T17:49:00.000Z",
-          "provider": "nws"
-        },
-        {
-          "id": "OUT-aftershock-gdacs-EQ-1573640",
-          "type": "Earthquake aftershock sequence",
-          "title": "Aftershock risk near Bouvet Island region - 7-day forecast",
-          "country": "Bouvet Island Region",
-          "alert": "Moderate",
-          "rank": 2,
-          "targetStart": "2026-10-24T15:24:19.000Z",
-          "targetEnd": "2026-10-31T15:24:19.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1033146",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Australia - 3-day forecast",
-          "country": "Australia",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-24T00:00:00.000Z",
-          "targetEnd": "2026-10-27T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1033035",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Zambia and Zimbabwe - 3-day forecast",
-          "country": "Zambia, Zimbabwe",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-24T00:00:00.000Z",
-          "targetEnd": "2026-10-27T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1033034",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Tanzania and Malawi - 3-day forecast",
-          "country": "Tanzania, Malawi",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-24T00:00:00.000Z",
-          "targetEnd": "2026-10-27T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1033032",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Namibia and Angola - 3-day forecast",
-          "country": "Namibia, Angola",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-24T00:00:00.000Z",
-          "targetEnd": "2026-10-27T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1033101",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Mauritania and Mali - 3-day forecast",
-          "country": "Mauritania, Mali",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-23T00:00:00.000Z",
-          "targetEnd": "2026-10-26T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1033127",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Senegal - 3-day forecast",
-          "country": "Senegal",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-23T00:00:00.000Z",
-          "targetEnd": "2026-10-26T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1033052",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Papua New Guinea - 3-day forecast",
-          "country": "Papua New Guinea",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-23T00:00:00.000Z",
-          "targetEnd": "2026-10-26T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1033043",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Nigeria and Cameroon - 3-day forecast",
-          "country": "Nigeria, Cameroon",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-23T00:00:00.000Z",
-          "targetEnd": "2026-10-26T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-TC-1001342",
-          "type": "Tropical Cyclone",
-          "title": "Storm risk from Tropical Cyclone Josephine - 5-day forecast",
-          "country": "United States, Canada, Saint Pierre and Miquelon",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-22T21:00:00.000Z",
-          "targetEnd": "2026-10-27T21:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-FL-1104243",
-          "type": "Flood",
-          "title": "Flood risk in France - 3-day forecast",
-          "country": "France",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-22T01:00:00.000Z",
-          "targetEnd": "2026-10-25T01:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-FL-1104220",
-          "type": "Flood",
-          "title": "Flood risk in Italy - 3-day forecast",
-          "country": "Italy",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-22T01:00:00.000Z",
-          "targetEnd": "2026-10-25T01:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1033042",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Mozambique and Zimbabwe - 3-day forecast",
-          "country": "Mozambique, Zimbabwe",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-22T00:00:00.000Z",
-          "targetEnd": "2026-10-25T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1032988",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Zimbabwe and Mozambique - 3-day forecast",
-          "country": "Zimbabwe, Mozambique",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-22T00:00:00.000Z",
-          "targetEnd": "2026-10-25T00:00:00.000Z",
-          "provider": "gdacs"
-        },
-        {
-          "id": "OUT-gdacs-WF-1032975",
-          "type": "Wildfire",
-          "title": "Wildfire risk in Namibia - 3-day forecast",
-          "country": "Namibia",
-          "alert": "Watch",
-          "rank": 1,
-          "targetStart": "2026-10-22T00:00:00.000Z",
-          "targetEnd": "2026-10-25T00:00:00.000Z",
-          "provider": "gdacs"
-        }
-      ],
-      "expired": [],
-      "unavailable": [],
-      "sourcesDown": [
-        "reliefweb"
-      ]
-    },
-    {
       "at": "2026-10-25T01:16:42.167Z",
       "sinceHours": 2.06,
       "active": 77,
@@ -84138,9 +83831,507 @@
         "emsc",
         "reliefweb"
       ]
+    },
+    {
+      "at": "2027-01-01T08:16:10.425Z",
+      "sinceHours": 7.73,
+      "active": 42,
+      "baseline": false,
+      "added": [
+        {
+          "id": "OUT-0-624db49e55b6835071108d0c306764945fbe0db7-001-1",
+          "type": "Severe Storm",
+          "title": "Severe Storm risk in East Santa Barbara Channel from Pt. Conception to Pt. Mugu CA including Santa Cruz Island and 1 nearby area, United States - 2-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2027-01-01T07:58:00.000Z",
+          "targetEnd": "2027-01-03T07:58:00.000Z",
+          "provider": "nws"
+        },
+        {
+          "id": "OUT-0-f2cd4e41d3dc1d67a4b25f68a4cd6c54a3970bcd-001-1",
+          "type": "Flood",
+          "title": "Flood risk in Hamilton, Florida and 1 nearby area, United States - 3-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2027-01-01T02:08:00.000Z",
+          "targetEnd": "2027-01-04T02:08:00.000Z",
+          "provider": "nws"
+        },
+        {
+          "id": "OUT-0-8433a3c620b6da2c33b6982d6f7b648d519b94fe-003-1",
+          "type": "Storm Warning",
+          "title": "Storm Warning risk in Bering Sea Offshore 171W to 180 and North of 56N, United States - 2-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-31T23:59:00.000Z",
+          "targetEnd": "2027-01-02T23:59:00.000Z",
+          "provider": "nws"
+        },
+        {
+          "id": "OUT-0-95946d4c1094d24ccb78058df42075dfa2b4c830-032-1",
+          "type": "Heavy Freezing Spray Warning",
+          "title": "Heavy Freezing Spray Warning risk in Bristol Bay from Port Heiden to Cape Chichagof out to 15 nautical miles, United States - 3-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-31T23:59:00.000Z",
+          "targetEnd": "2027-01-03T23:59:00.000Z",
+          "provider": "nws"
+        },
+        {
+          "id": "OUT-usgs-volcano-311120",
+          "type": "Volcano",
+          "title": "Volcano risk in Alaska, United States - 7-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-25T19:49:56.000Z",
+          "targetEnd": "2027-01-01T19:49:56.000Z",
+          "provider": "usgs_volcano"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034827",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Australia - 3-day forecast",
+          "country": "Australia",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2027-01-01T00:00:00.000Z",
+          "targetEnd": "2027-01-04T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034825",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Ghana and Burkina Faso - 3-day forecast",
+          "country": "Ghana, Burkina Faso",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2027-01-01T00:00:00.000Z",
+          "targetEnd": "2027-01-04T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-FL-1104305",
+          "type": "Flood",
+          "title": "Flood risk in Argentina - 3-day forecast",
+          "country": "Argentina",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T01:00:00.000Z",
+          "targetEnd": "2027-01-03T01:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034826",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Brazil - 3-day forecast",
+          "country": "Brazil",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T00:00:00.000Z",
+          "targetEnd": "2027-01-03T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034824",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Nigeria - 3-day forecast",
+          "country": "Nigeria",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T00:00:00.000Z",
+          "targetEnd": "2027-01-03T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034822",
+          "type": "Wildfire",
+          "title": "Wildfire risk in South Sudan - 3-day forecast",
+          "country": "South Sudan",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T00:00:00.000Z",
+          "targetEnd": "2027-01-03T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034820",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Ethiopia and South Sudan - 3-day forecast",
+          "country": "Ethiopia, South Sudan",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T00:00:00.000Z",
+          "targetEnd": "2027-01-03T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034818",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Central African Republic - 3-day forecast",
+          "country": "Central African Republic",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T00:00:00.000Z",
+          "targetEnd": "2027-01-03T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034817",
+          "type": "Wildfire",
+          "title": "Wildfire risk in South Sudan and Central African Republic - 3-day forecast",
+          "country": "South Sudan, Central African Republic",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T00:00:00.000Z",
+          "targetEnd": "2027-01-03T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034810",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Argentina - 3-day forecast",
+          "country": "Argentina",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T00:00:00.000Z",
+          "targetEnd": "2027-01-03T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034799",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Central African Republic and South Sudan - 3-day forecast",
+          "country": "Central African Republic, South Sudan",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T00:00:00.000Z",
+          "targetEnd": "2027-01-03T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034778",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Ghana - 3-day forecast",
+          "country": "Ghana",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T00:00:00.000Z",
+          "targetEnd": "2027-01-03T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034777",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Côte d'Ivoire - 3-day forecast",
+          "country": "Côte d'Ivoire",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T00:00:00.000Z",
+          "targetEnd": "2027-01-03T00:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-WF-1034809",
+          "type": "Wildfire",
+          "title": "Wildfire risk in Central African Republic and Chad - 3-day forecast",
+          "country": "Central African Republic, Chad",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-02T00:00:00.000Z",
+          "provider": "gdacs"
+        }
+      ],
+      "raised": [],
+      "lowered": [],
+      "windowMoved": [
+        {
+          "id": "OUT-gdacs-DR-1027450",
+          "type": "Drought",
+          "title": "Drought risk in Democratic Republic of Congo, Cameroon and 9 other countries - 30-day forecast",
+          "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1027449",
+          "type": "Drought",
+          "title": "Drought risk in Belize, Costa Rica and 7 other countries - 30-day forecast",
+          "country": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1023877",
+          "type": "Drought",
+          "title": "Drought risk in Aruba, Bolivia and 9 other countries - 30-day forecast",
+          "country": "Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1018545",
+          "type": "Drought",
+          "title": "Drought risk in Brunei, Indonesia and 6 other countries - 30-day forecast",
+          "country": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1028333",
+          "type": "Drought",
+          "title": "Drought risk in Algeria - 30-day forecast",
+          "country": "Algeria",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1027737",
+          "type": "Drought",
+          "title": "Drought risk in New Zealand - 30-day forecast",
+          "country": "New Zealand",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1027462",
+          "type": "Drought",
+          "title": "Drought risk in Bangladesh, Bhutan and 5 other countries - 30-day forecast",
+          "country": "Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1027575",
+          "type": "Drought",
+          "title": "Drought risk in India - 30-day forecast",
+          "country": "India",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1027491",
+          "type": "Drought",
+          "title": "Drought risk in China, Kazakhstan and Mongolia - 30-day forecast",
+          "country": "China, Kazakhstan, Mongolia",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1018546",
+          "type": "Drought",
+          "title": "Drought risk in United States - 30-day forecast",
+          "country": "United States",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1018431",
+          "type": "Drought",
+          "title": "Drought risk in Madagascar - 30-day forecast",
+          "country": "Madagascar",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1018332",
+          "type": "Drought",
+          "title": "Drought risk in Austria, Switzerland and 6 other countries - 30-day forecast",
+          "country": "Austria, Switzerland, Germany, Denmark, Spain, France, Italy, Sweden",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        },
+        {
+          "id": "OUT-gdacs-DR-1018344",
+          "type": "Drought",
+          "title": "Drought risk in Angola, Democratic Republic of Congo and 7 other countries - 30-day forecast",
+          "country": "Angola, Democratic Republic of Congo, Central African Republic, Republic of Congo, Cameroon, Gabon, Equatorial Guinea, Nigeria, Chad",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-30T00:00:00.000Z",
+          "targetEnd": "2027-01-29T00:00:00.000Z",
+          "provider": "gdacs",
+          "fromEnd": "2027-01-28T00:00:00.000Z",
+          "toEnd": "2027-01-29T00:00:00.000Z"
+        }
+      ],
+      "gone": [
+        {
+          "id": "OUT-gdacs-FL-1104290",
+          "type": "Flood",
+          "title": "Flood risk in United States - 3-day forecast",
+          "country": "United States",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-31T01:00:00.000Z",
+          "targetEnd": "2027-01-03T01:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-0-7f1ae69d238f7d4374a25c366a3a889e5ee8cb4b-001-1",
+          "type": "Severe Storm",
+          "title": "Severe Storm risk in Central Washington and 1 nearby area, United States - 2-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-30T20:49:00.000Z",
+          "targetEnd": "2027-01-01T20:49:00.000Z",
+          "provider": "nws"
+        },
+        {
+          "id": "OUT-0-e04977c410d3be2cc8e5dbdb9e65af5c550a698c-001-1",
+          "type": "Flood",
+          "title": "Flood risk in Rockingham, New Hampshire and 1 nearby area, United States - 3-day forecast",
+          "country": "United States",
+          "alert": "Moderate",
+          "rank": 2,
+          "targetStart": "2026-12-30T16:35:00.000Z",
+          "targetEnd": "2027-01-02T16:35:00.000Z",
+          "provider": "nws"
+        }
+      ],
+      "expired": [
+        {
+          "id": "OUT-gdacs-FL-1104340",
+          "type": "Flood",
+          "title": "Flood risk in Türkiye - 3-day forecast",
+          "country": "Türkiye",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-29T01:00:00.000Z",
+          "targetEnd": "2027-01-01T01:00:00.000Z",
+          "provider": "gdacs"
+        },
+        {
+          "id": "OUT-gdacs-FL-1104332",
+          "type": "Flood",
+          "title": "Flood risk in Brazil - 3-day forecast",
+          "country": "Brazil",
+          "alert": "Watch",
+          "rank": 1,
+          "targetStart": "2026-12-29T01:00:00.000Z",
+          "targetEnd": "2027-01-01T01:00:00.000Z",
+          "provider": "gdacs"
+        }
+      ],
+      "unavailable": [],
+      "sourcesDown": [
+        "eonet",
+        "emsc"
+      ]
     }
   ],
   "snapshot": {
+    "OUT-0-624db49e55b6835071108d0c306764945fbe0db7-001-1": {
+      "id": "OUT-0-624db49e55b6835071108d0c306764945fbe0db7-001-1",
+      "type": "Severe Storm",
+      "title": "Severe Storm risk in East Santa Barbara Channel from Pt. Conception to Pt. Mugu CA including Santa Cruz Island and 1 nearby area, United States - 2-day forecast",
+      "country": "United States",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2027-01-01T07:58:00.000Z",
+      "targetEnd": "2027-01-03T07:58:00.000Z",
+      "provider": "nws"
+    },
+    "OUT-0-f2cd4e41d3dc1d67a4b25f68a4cd6c54a3970bcd-001-1": {
+      "id": "OUT-0-f2cd4e41d3dc1d67a4b25f68a4cd6c54a3970bcd-001-1",
+      "type": "Flood",
+      "title": "Flood risk in Hamilton, Florida and 1 nearby area, United States - 3-day forecast",
+      "country": "United States",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2027-01-01T02:08:00.000Z",
+      "targetEnd": "2027-01-04T02:08:00.000Z",
+      "provider": "nws"
+    },
+    "OUT-0-8433a3c620b6da2c33b6982d6f7b648d519b94fe-003-1": {
+      "id": "OUT-0-8433a3c620b6da2c33b6982d6f7b648d519b94fe-003-1",
+      "type": "Storm Warning",
+      "title": "Storm Warning risk in Bering Sea Offshore 171W to 180 and North of 56N, United States - 2-day forecast",
+      "country": "United States",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-31T23:59:00.000Z",
+      "targetEnd": "2027-01-02T23:59:00.000Z",
+      "provider": "nws"
+    },
+    "OUT-0-95946d4c1094d24ccb78058df42075dfa2b4c830-032-1": {
+      "id": "OUT-0-95946d4c1094d24ccb78058df42075dfa2b4c830-032-1",
+      "type": "Heavy Freezing Spray Warning",
+      "title": "Heavy Freezing Spray Warning risk in Bristol Bay from Port Heiden to Cape Chichagof out to 15 nautical miles, United States - 3-day forecast",
+      "country": "United States",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-31T23:59:00.000Z",
+      "targetEnd": "2027-01-03T23:59:00.000Z",
+      "provider": "nws"
+    },
     "OUT-aftershock-usgs-us7000u9hv": {
       "id": "OUT-aftershock-usgs-us7000u9hv",
       "type": "Earthquake aftershock sequence",
@@ -84163,17 +84354,6 @@
       "targetEnd": "2027-01-06T13:08:41.538Z",
       "provider": "usgs"
     },
-    "OUT-gdacs-DR-1023877": {
-      "id": "OUT-gdacs-DR-1023877",
-      "type": "Drought",
-      "title": "Drought risk in Aruba, Bolivia and 9 other countries - 30-day forecast",
-      "country": "Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
-      "alert": "Moderate",
-      "rank": 2,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
-      "provider": "gdacs"
-    },
     "OUT-gdacs-DR-1027450": {
       "id": "OUT-gdacs-DR-1027450",
       "type": "Drought",
@@ -84181,8 +84361,8 @@
       "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
       "alert": "Moderate",
       "rank": 2,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
       "provider": "gdacs"
     },
     "OUT-gdacs-DR-1027449": {
@@ -84192,8 +84372,19 @@
       "country": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
       "alert": "Moderate",
       "rank": 2,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-DR-1023877": {
+      "id": "OUT-gdacs-DR-1023877",
+      "type": "Drought",
+      "title": "Drought risk in Aruba, Bolivia and 9 other countries - 30-day forecast",
+      "country": "Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
       "provider": "gdacs"
     },
     "OUT-gdacs-DR-1018545": {
@@ -84203,8 +84394,8 @@
       "country": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
       "alert": "Moderate",
       "rank": 2,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
       "provider": "gdacs"
     },
     "OUT-aftershock-usgs-us7000u8z1": {
@@ -84262,6 +84453,39 @@
       "targetEnd": "2027-01-01T21:52:23.612Z",
       "provider": "usgs"
     },
+    "OUT-usgs-volcano-311120": {
+      "id": "OUT-usgs-volcano-311120",
+      "type": "Volcano",
+      "title": "Volcano risk in Alaska, United States - 7-day forecast",
+      "country": "United States",
+      "alert": "Moderate",
+      "rank": 2,
+      "targetStart": "2026-12-25T19:49:56.000Z",
+      "targetEnd": "2027-01-01T19:49:56.000Z",
+      "provider": "usgs_volcano"
+    },
+    "OUT-gdacs-WF-1034827": {
+      "id": "OUT-gdacs-WF-1034827",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Australia - 3-day forecast",
+      "country": "Australia",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2027-01-01T00:00:00.000Z",
+      "targetEnd": "2027-01-04T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-WF-1034825": {
+      "id": "OUT-gdacs-WF-1034825",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Ghana and Burkina Faso - 3-day forecast",
+      "country": "Ghana, Burkina Faso",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2027-01-01T00:00:00.000Z",
+      "targetEnd": "2027-01-04T00:00:00.000Z",
+      "provider": "gdacs"
+    },
     "OUT-gdacs-FL-1104253": {
       "id": "OUT-gdacs-FL-1104253",
       "type": "Flood",
@@ -84273,11 +84497,11 @@
       "targetEnd": "2027-01-03T01:00:00.000Z",
       "provider": "gdacs"
     },
-    "OUT-gdacs-FL-1104290": {
-      "id": "OUT-gdacs-FL-1104290",
+    "OUT-gdacs-FL-1104305": {
+      "id": "OUT-gdacs-FL-1104305",
       "type": "Flood",
-      "title": "Flood risk in United States - 3-day forecast",
-      "country": "United States",
+      "title": "Flood risk in Argentina - 3-day forecast",
+      "country": "Argentina",
       "alert": "Watch",
       "rank": 1,
       "targetStart": "2026-12-31T01:00:00.000Z",
@@ -84295,6 +84519,116 @@
       "targetEnd": "2027-01-03T01:00:00.000Z",
       "provider": "gdacs"
     },
+    "OUT-gdacs-WF-1034826": {
+      "id": "OUT-gdacs-WF-1034826",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Brazil - 3-day forecast",
+      "country": "Brazil",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-31T00:00:00.000Z",
+      "targetEnd": "2027-01-03T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-WF-1034824": {
+      "id": "OUT-gdacs-WF-1034824",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Nigeria - 3-day forecast",
+      "country": "Nigeria",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-31T00:00:00.000Z",
+      "targetEnd": "2027-01-03T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-WF-1034822": {
+      "id": "OUT-gdacs-WF-1034822",
+      "type": "Wildfire",
+      "title": "Wildfire risk in South Sudan - 3-day forecast",
+      "country": "South Sudan",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-31T00:00:00.000Z",
+      "targetEnd": "2027-01-03T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-WF-1034820": {
+      "id": "OUT-gdacs-WF-1034820",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Ethiopia and South Sudan - 3-day forecast",
+      "country": "Ethiopia, South Sudan",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-31T00:00:00.000Z",
+      "targetEnd": "2027-01-03T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-WF-1034818": {
+      "id": "OUT-gdacs-WF-1034818",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Central African Republic - 3-day forecast",
+      "country": "Central African Republic",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-31T00:00:00.000Z",
+      "targetEnd": "2027-01-03T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-WF-1034817": {
+      "id": "OUT-gdacs-WF-1034817",
+      "type": "Wildfire",
+      "title": "Wildfire risk in South Sudan and Central African Republic - 3-day forecast",
+      "country": "South Sudan, Central African Republic",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-31T00:00:00.000Z",
+      "targetEnd": "2027-01-03T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-WF-1034810": {
+      "id": "OUT-gdacs-WF-1034810",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Argentina - 3-day forecast",
+      "country": "Argentina",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-31T00:00:00.000Z",
+      "targetEnd": "2027-01-03T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-WF-1034799": {
+      "id": "OUT-gdacs-WF-1034799",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Central African Republic and South Sudan - 3-day forecast",
+      "country": "Central African Republic, South Sudan",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-31T00:00:00.000Z",
+      "targetEnd": "2027-01-03T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-WF-1034778": {
+      "id": "OUT-gdacs-WF-1034778",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Ghana - 3-day forecast",
+      "country": "Ghana",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-31T00:00:00.000Z",
+      "targetEnd": "2027-01-03T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-WF-1034777": {
+      "id": "OUT-gdacs-WF-1034777",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Côte d'Ivoire - 3-day forecast",
+      "country": "Côte d'Ivoire",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-31T00:00:00.000Z",
+      "targetEnd": "2027-01-03T00:00:00.000Z",
+      "provider": "gdacs"
+    },
     "OUT-gdacs-FL-1104341": {
       "id": "OUT-gdacs-FL-1104341",
       "type": "Flood",
@@ -84306,103 +84640,15 @@
       "targetEnd": "2027-01-02T01:00:00.000Z",
       "provider": "gdacs"
     },
-    "OUT-gdacs-FL-1104340": {
-      "id": "OUT-gdacs-FL-1104340",
-      "type": "Flood",
-      "title": "Flood risk in Türkiye - 3-day forecast",
-      "country": "Türkiye",
+    "OUT-gdacs-WF-1034809": {
+      "id": "OUT-gdacs-WF-1034809",
+      "type": "Wildfire",
+      "title": "Wildfire risk in Central African Republic and Chad - 3-day forecast",
+      "country": "Central African Republic, Chad",
       "alert": "Watch",
       "rank": 1,
-      "targetStart": "2026-12-29T01:00:00.000Z",
-      "targetEnd": "2027-01-01T01:00:00.000Z",
-      "provider": "gdacs"
-    },
-    "OUT-gdacs-FL-1104332": {
-      "id": "OUT-gdacs-FL-1104332",
-      "type": "Flood",
-      "title": "Flood risk in Brazil - 3-day forecast",
-      "country": "Brazil",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-29T01:00:00.000Z",
-      "targetEnd": "2027-01-01T01:00:00.000Z",
-      "provider": "gdacs"
-    },
-    "OUT-gdacs-DR-1018546": {
-      "id": "OUT-gdacs-DR-1018546",
-      "type": "Drought",
-      "title": "Drought risk in United States - 30-day forecast",
-      "country": "United States",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
-      "provider": "gdacs"
-    },
-    "OUT-gdacs-DR-1027491": {
-      "id": "OUT-gdacs-DR-1027491",
-      "type": "Drought",
-      "title": "Drought risk in China, Kazakhstan and Mongolia - 30-day forecast",
-      "country": "China, Kazakhstan, Mongolia",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
-      "provider": "gdacs"
-    },
-    "OUT-gdacs-DR-1027575": {
-      "id": "OUT-gdacs-DR-1027575",
-      "type": "Drought",
-      "title": "Drought risk in India - 30-day forecast",
-      "country": "India",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
-      "provider": "gdacs"
-    },
-    "OUT-gdacs-DR-1018344": {
-      "id": "OUT-gdacs-DR-1018344",
-      "type": "Drought",
-      "title": "Drought risk in Angola, Democratic Republic of Congo and 7 other countries - 30-day forecast",
-      "country": "Angola, Democratic Republic of Congo, Central African Republic, Republic of Congo, Cameroon, Gabon, Equatorial Guinea, Nigeria, Chad",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
-      "provider": "gdacs"
-    },
-    "OUT-gdacs-DR-1018431": {
-      "id": "OUT-gdacs-DR-1018431",
-      "type": "Drought",
-      "title": "Drought risk in Madagascar - 30-day forecast",
-      "country": "Madagascar",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
-      "provider": "gdacs"
-    },
-    "OUT-gdacs-DR-1018332": {
-      "id": "OUT-gdacs-DR-1018332",
-      "type": "Drought",
-      "title": "Drought risk in Austria, Switzerland and 6 other countries - 30-day forecast",
-      "country": "Austria, Switzerland, Germany, Denmark, Spain, France, Italy, Sweden",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
-      "provider": "gdacs"
-    },
-    "OUT-gdacs-DR-1027462": {
-      "id": "OUT-gdacs-DR-1027462",
-      "type": "Drought",
-      "title": "Drought risk in Bangladesh, Bhutan and 5 other countries - 30-day forecast",
-      "country": "Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
-      "alert": "Watch",
-      "rank": 1,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-02T00:00:00.000Z",
       "provider": "gdacs"
     },
     "OUT-gdacs-DR-1028333": {
@@ -84412,8 +84658,8 @@
       "country": "Algeria",
       "alert": "Watch",
       "rank": 1,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
       "provider": "gdacs"
     },
     "OUT-gdacs-DR-1027737": {
@@ -84423,37 +84669,92 @@
       "country": "New Zealand",
       "alert": "Watch",
       "rank": 1,
-      "targetStart": "2026-12-29T00:00:00.000Z",
-      "targetEnd": "2027-01-28T00:00:00.000Z",
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
       "provider": "gdacs"
     },
-    "OUT-0-7f1ae69d238f7d4374a25c366a3a889e5ee8cb4b-001-1": {
-      "id": "OUT-0-7f1ae69d238f7d4374a25c366a3a889e5ee8cb4b-001-1",
-      "type": "Severe Storm",
-      "title": "Severe Storm risk in Central Washington and 1 nearby area, United States - 2-day forecast",
-      "country": "United States",
-      "alert": "Moderate",
-      "rank": 2,
-      "targetStart": "2026-12-30T20:49:00.000Z",
-      "targetEnd": "2027-01-01T20:49:00.000Z",
-      "provider": "nws"
+    "OUT-gdacs-DR-1027462": {
+      "id": "OUT-gdacs-DR-1027462",
+      "type": "Drought",
+      "title": "Drought risk in Bangladesh, Bhutan and 5 other countries - 30-day forecast",
+      "country": "Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
+      "provider": "gdacs"
     },
-    "OUT-0-e04977c410d3be2cc8e5dbdb9e65af5c550a698c-001-1": {
-      "id": "OUT-0-e04977c410d3be2cc8e5dbdb9e65af5c550a698c-001-1",
-      "type": "Flood",
-      "title": "Flood risk in Rockingham, New Hampshire and 1 nearby area, United States - 3-day forecast",
+    "OUT-gdacs-DR-1027575": {
+      "id": "OUT-gdacs-DR-1027575",
+      "type": "Drought",
+      "title": "Drought risk in India - 30-day forecast",
+      "country": "India",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-DR-1027491": {
+      "id": "OUT-gdacs-DR-1027491",
+      "type": "Drought",
+      "title": "Drought risk in China, Kazakhstan and Mongolia - 30-day forecast",
+      "country": "China, Kazakhstan, Mongolia",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-DR-1018546": {
+      "id": "OUT-gdacs-DR-1018546",
+      "type": "Drought",
+      "title": "Drought risk in United States - 30-day forecast",
       "country": "United States",
-      "alert": "Moderate",
-      "rank": 2,
-      "targetStart": "2026-12-30T16:35:00.000Z",
-      "targetEnd": "2027-01-02T16:35:00.000Z",
-      "provider": "nws"
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-DR-1018431": {
+      "id": "OUT-gdacs-DR-1018431",
+      "type": "Drought",
+      "title": "Drought risk in Madagascar - 30-day forecast",
+      "country": "Madagascar",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-DR-1018332": {
+      "id": "OUT-gdacs-DR-1018332",
+      "type": "Drought",
+      "title": "Drought risk in Austria, Switzerland and 6 other countries - 30-day forecast",
+      "country": "Austria, Switzerland, Germany, Denmark, Spain, France, Italy, Sweden",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
+      "provider": "gdacs"
+    },
+    "OUT-gdacs-DR-1018344": {
+      "id": "OUT-gdacs-DR-1018344",
+      "type": "Drought",
+      "title": "Drought risk in Angola, Democratic Republic of Congo and 7 other countries - 30-day forecast",
+      "country": "Angola, Democratic Republic of Congo, Central African Republic, Republic of Congo, Cameroon, Gabon, Equatorial Guinea, Nigeria, Chad",
+      "alert": "Watch",
+      "rank": 1,
+      "targetStart": "2026-12-30T00:00:00.000Z",
+      "targetEnd": "2027-01-29T00:00:00.000Z",
+      "provider": "gdacs"
     }
   },
-  "updatedAt": "2027-01-01T00:32:30.814Z",
+  "updatedAt": "2027-01-01T08:16:10.425Z",
   "observedCadenceHours": {
     "runs": 201,
-    "median": 6.8,
+    "median": 6.94,
     "min": 2.06,
     "max": 138
   }
